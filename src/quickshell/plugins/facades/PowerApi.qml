@@ -4,7 +4,7 @@ import "../../"
 
 QtObject {
     function run(script) {
-        Quickshell.execDetached(["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/" + script]);
+        Quickshell.execDetached(["bash", Caching.serpantinumDir + "/scripts/" + script]);
     }
 
     function lock() { run("lock.sh"); }

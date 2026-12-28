@@ -53,7 +53,8 @@
       "general_weather": "Vrijeme",
       "notifications_main": "Obavijesti",
       "notifications_styles": "Stilovi",
-      "plugins": "Dodaci"
+      "plugins": "Dodaci",
+      "plugins_installed": "Instalirani"
     },
     "launcher": {
       "position": {
@@ -269,7 +270,11 @@
     "welcome": {
       "by_author": "autor: @{author}",
       "about": "O programu",
-      "start_tutorial": "Pokreni vodič"
+      "start_tutorial": "Pokreni vodič",
+      "plugins": {
+        "title": "Isprobajte dodatke zajednice",
+        "desc": "Dodajte module trake, widgete i još mnogo toga što su izradili drugi"
+      }
     },
     "tutorial": {
       "start": "Pokreni"
@@ -1350,7 +1355,7 @@
         "overall_limit": "Ukupno dnevno ograničenje",
         "off": "Isključeno",
         "app_limits": "Ograničenja korištenja aplikacija",
-        "app_limits_desc": "Postavite najveće dopušteno dnevno vrijeme za svaku aplikaciju",
+        "app_limits_desc": "Prikaži zaslon za pauzu kada dnevno korištenje aplikacije dosegne ograničenje",
         "excluded_apps": "Isključene aplikacije",
         "excluded_apps_desc": "Isključi aplikacije iz budućeg ukupnog praćenja",
         "overall_limit_desc": "Obavijesti me kada ukupno vrijeme pred zaslonom dosegne ovu vrijednost",
@@ -1359,13 +1364,15 @@
         "picker_search": "Pretraži aplikacije...",
         "picker_empty": "Nema odgovarajućih aplikacija",
         "picker_apply": "Primijeni",
-        "picker_cancel": "Odustani"
+        "picker_cancel": "Odustani",
+        "picker_limit_title": "Dodaj ograničenje aplikacije",
+        "picker_exclude_title": "Izuzmi aplikaciju",
+        "removed_limit": "Uklonjeno ograničenje za {app}",
+        "removed_excluded": "Vraćeno praćenje za {app}",
+        "undo": "Poništi"
       },
       "day": "Dan",
       "week": "Tjedan",
-      "less_than_prev": "{time} manje nego prethodnog dana",
-      "more_than_prev": "{time} više nego prethodnog dana",
-      "same_as_prev": "Isto kao prethodnog dana",
       "limit_progress": "{used} od dnevnog ograničenja {limit}",
       "limit_reached": "Dosegnuto je dnevno ograničenje od {limit}",
       "peak_hour": "Vršni sat",
@@ -1378,7 +1385,15 @@
       "limit_overlay": {
         "title": "Dosegnuto je dnevno ograničenje",
         "hold": "Drži za nastavak"
-      }
+      },
+      "unit_min": " min",
+      "load_error": "Nije moguće učitati podatke o vremenu zaslona",
+      "retry": "Pokušaj ponovno",
+      "empty_day_hint": "Aktivnost će se pojaviti ovdje čim se zabilježi vrijeme zaslona za ovaj dan",
+      "empty_week_hint": "Nema zabilježenog vremena zaslona za ovaj tjedan",
+      "app_limit": "Dnevno ograničenje",
+      "app_limit_desc": "Prikaži zaslon za pauzu kada dnevno korištenje ove aplikacije dosegne ograničenje",
+      "app_excluded_note": "Izuzeto iz praćenja"
     },
     "update_available": "Dostupno je ažuriranje",
     "osd": {
@@ -1725,6 +1740,7 @@
         "popups": "Skočni prozori",
         "launcher": "Pružatelji pokretača",
         "quickActions": "Brze radnje",
+        "settingsTabs": "Kartice postavki",
         "menuItems": "Stavke izbornika",
         "ipc": "IPC metode"
       },

@@ -53,7 +53,8 @@
       "general_weather": "Weather",
       "notifications_main": "Notifications",
       "notifications_styles": "Styles",
-      "plugins": "Plugins"
+      "plugins": "Plugins",
+      "plugins_installed": "Installed"
     },
     "launcher": {
       "position": {
@@ -269,7 +270,11 @@
     "welcome": {
       "by_author": "by @{author}",
       "about": "About",
-      "start_tutorial": "Start tutorial"
+      "start_tutorial": "Start tutorial",
+      "plugins": {
+        "title": "Try community plugins",
+        "desc": "Add bar modules, widgets and more made by other people"
+      }
     },
     "tutorial": {
       "start": "Start"
@@ -1311,7 +1316,7 @@
     },
     "wellbeing": {
       "desktop": "Desktop",
-      "not_available": "N/a",
+      "not_available": "N/A",
       "am": "AM",
       "pm": "PM",
       "today": "Today",
@@ -1350,7 +1355,7 @@
         "overall_limit": "Overall daily limit",
         "off": "Off",
         "app_limits": "App usage limits",
-        "app_limits_desc": "Set maximum daily allowance per application",
+        "app_limits_desc": "Show a pause overlay when daily usage for an app reaches its limit",
         "excluded_apps": "Excluded apps",
         "excluded_apps_desc": "Exclude apps from overall tracking going forward",
         "overall_limit_desc": "Notify me when total screen time reaches this amount",
@@ -1359,13 +1364,15 @@
         "picker_search": "Search apps...",
         "picker_empty": "No matching applications",
         "picker_apply": "Apply",
-        "picker_cancel": "Cancel"
+        "picker_cancel": "Cancel",
+        "picker_limit_title": "Add app limit",
+        "picker_exclude_title": "Exclude app",
+        "removed_limit": "Removed limit for {app}",
+        "removed_excluded": "Restored tracking for {app}",
+        "undo": "Undo"
       },
       "day": "Day",
       "week": "Week",
-      "less_than_prev": "{time} less than the day before",
-      "more_than_prev": "{time} more than the day before",
-      "same_as_prev": "Same as the day before",
       "limit_progress": "{used} of {limit} daily limit",
       "limit_reached": "Daily limit of {limit} reached",
       "peak_hour": "Peak hour",
@@ -1378,7 +1385,15 @@
       "limit_overlay": {
         "title": "Daily limit reached",
         "hold": "Hold to continue"
-      }
+      },
+      "unit_min": " min",
+      "load_error": "Could not load screen time data",
+      "retry": "Retry",
+      "empty_day_hint": "Activity appears here once screen time is recorded for this day",
+      "empty_week_hint": "No screen time recorded for this week",
+      "app_limit": "Daily limit",
+      "app_limit_desc": "Show a pause overlay when daily usage for this app reaches this limit",
+      "app_excluded_note": "Excluded from tracking"
     },
     "update_available": "Update available",
     "osd": {
@@ -1725,6 +1740,7 @@
         "popups": "Popups",
         "launcher": "Launcher providers",
         "quickActions": "Quick actions",
+        "settingsTabs": "Settings tabs",
         "menuItems": "Menu items",
         "ipc": "IPC methods"
       },

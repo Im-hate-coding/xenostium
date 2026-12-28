@@ -178,7 +178,7 @@ Item {
             property color l2: Qt.lighter(Festive.green, 1.2)
             property color l3: Qt.lighter(Festive.blue, 1.2)
 
-            fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/effects/festive_bulbs.frag.qsb"
+            fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/effects/festive_bulbs.frag.qsb"
         }
     }
 
@@ -232,7 +232,7 @@ Item {
             property color l2: l0
             property color l3: l0
 
-            fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/effects/festive_bulbs.frag.qsb"
+            fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/effects/festive_bulbs.frag.qsb"
         }
     }
 

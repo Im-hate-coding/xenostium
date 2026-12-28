@@ -1,25 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-  <g transform="translate(100, 102) scale(1.05) translate(-100, -100)">
-    <g transform="rotate(-18 100 100)">
-      <!-- Vòm kính UFO phía trên -->
-      <path d="M66 86 C66 58, 134 58, 134 86" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-      <path d="M80 80 C83 68, 96 64, 106 66" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
-      <!-- Viền thân đĩa bay (tách đoạn trên để không cắt ngang vòm kính) -->
-      <path d="M66 86 C42 89, 30 94, 30 98 C30 109, 61 117, 100 117 C139 117, 170 109, 170 98 C170 94, 158 89, 134 86" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-      <path d="M58 88 C75 93, 125 93, 142 88" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
-      <!-- 4 đèn tròn trên thân -->
-      <circle cx="60" cy="100" r="4" fill="#ffffff"/>
-      <circle cx="86" cy="104" r="4.5" fill="#ffffff"/>
-      <circle cx="114" cy="104" r="4.5" fill="#ffffff"/>
-      <circle cx="140" cy="100" r="4" fill="#ffffff"/>
-      <!-- Đế gầm bên dưới -->
-      <path d="M74 117 C82 128, 118 128, 126 117" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <g transform="translate(102, 102) scale(1.06) translate(-100, -100)">
+    <g transform="rotate(-18 100 100)" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M66 86 C66 58, 134 58, 134 86" stroke-width="7"/>
+      <path d="M80 80 C83 68, 96 64, 106 66" stroke-width="4"/>
+      <path d="M66 86 C42 89, 30 94, 30 98 C30 109, 61 117, 100 117 C139 117, 170 109, 170 98 C170 94, 158 89, 134 86" stroke-width="7"/>
+      <path d="M58 88 C75 93, 125 93, 142 88" stroke-width="5"/>
+      <circle cx="60" cy="100" r="4" fill="#ffffff" stroke="none"/>
+      <circle cx="86" cy="104" r="4.5" fill="#ffffff" stroke="none"/>
+      <circle cx="114" cy="104" r="4.5" fill="#ffffff" stroke="none"/>
+      <circle cx="140" cy="100" r="4" fill="#ffffff" stroke="none"/>
+      <path d="M74 117 C82 128, 118 128, 126 117" stroke-width="6"/>
     </g>
-    <!-- Các ngôi sao 4 cánh cân đối xung quanh -->
-    <path d="M148 34 L151 42 L159 45 L151 48 L148 56 L145 48 L137 45 L145 42 Z" fill="#ffffff"/>
-    <path d="M168 62 L170 67 L175 69 L170 71 L168 76 L166 71 L161 69 L166 67 Z" fill="#ffffff"/>
-    <path d="M42 62 L44 68 L50 70 L44 72 L42 78 L40 72 L34 70 L40 68 Z" fill="#ffffff"/>
-    <path d="M62 146 L64 152 L70 154 L64 156 L62 162 L60 156 L54 154 L60 152 Z" fill="#ffffff"/>
-    <path d="M148 138 L151 145 L158 148 L151 151 L148 158 L145 151 L138 148 L145 145 Z" fill="#ffffff"/>
+    <g fill="#ffffff" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M148 35 L151 42 L158 45 L151 48 L148 55 L145 48 L138 45 L145 42 Z"/>
+      <path d="M168 63 L170 67 L174 69 L170 71 L168 75 L166 71 L162 69 L166 67 Z"/>
+      <path d="M42 63 L44 68 L49 70 L44 72 L42 77 L40 72 L35 70 L40 68 Z"/>
+      <path d="M62 147 L64 152 L69 154 L64 156 L62 161 L60 156 L55 154 L60 152 Z"/>
+      <path d="M148 139 L151 145 L157 148 L151 151 L148 157 L145 151 L139 148 L145 145 Z"/>
+    </g>
   </g>
 </svg>

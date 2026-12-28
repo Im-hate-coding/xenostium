@@ -243,7 +243,7 @@ Item {
                 : pacmanFaceRoot.pacmanColor
             property color eyeColor: (ThemeBackend && ThemeBackend.crust) ? ThemeBackend.crust : "#11111b"
 
-            fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/widgets/pacman.frag.qsb"
+            fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/widgets/pacman.frag.qsb"
         }
     }
 }

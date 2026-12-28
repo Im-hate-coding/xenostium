@@ -153,7 +153,7 @@ PopoutMenuWindow {
 
     function lockScreen() {
         DesktopMenuController.hide();
-        let dir = (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? (Quickshell.env("HOME") + "/.local/share/xenostium/src") : "";
+        let dir = Caching.serpantinumDir ? Caching.serpantinumDir : "";
         let scriptPath = dir ? (dir + "/scripts/lock.sh") : "lock.sh";
         Quickshell.execDetached(["bash", scriptPath]);
     }

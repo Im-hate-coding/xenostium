@@ -152,8 +152,8 @@ Item {
 
     FontLoader {
         id: fontLoader
-        source: ((Quickshell.env("HOME") + "/.local/share/xenostium/src") && (Quickshell.env("HOME") + "/.local/share/xenostium/src") !== "")
-            ? ("file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/fonts/GoogleSansFlex.ttf")
+        source: (Caching.serpantinumDir && Caching.serpantinumDir !== "")
+            ? ("file://" + Caching.serpantinumDir + "/assets/fonts/GoogleSansFlex.ttf")
             : Qt.resolvedUrl("../../../assets/fonts/GoogleSansFlex.ttf")
     }
 

@@ -509,7 +509,7 @@ HostedPanel {
                                     interval: 150
                                     onTriggered: {
                                         ShellRouter.close("system");
-                                        Quickshell.execDetached(["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/system/exit.sh"]);
+                                        Quickshell.execDetached(["bash", Caching.serpantinumDir + "/scripts/system/exit.sh"]);
                                     }
                                 }
 

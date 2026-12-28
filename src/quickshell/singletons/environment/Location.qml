@@ -74,14 +74,14 @@ Item {
     }
 
     function detectAuto() {
-        if (!(Quickshell.env("HOME") + "/.local/share/xenostium/src")) return;
+        if (!Caching.serpantinumDir) return;
         root.isDetecting = true;
         autoProcess.running = false;
         autoProcess.running = true;
     }
 
     function setManual(lat, lon) {
-        if (!(Quickshell.env("HOME") + "/.local/share/xenostium/src")) return;
+        if (!Caching.serpantinumDir) return;
         root.isDetecting = true;
         manualProcess.lat = lat.toString();
         manualProcess.lon = lon.toString();
@@ -91,7 +91,7 @@ Item {
 
     Process {
         id: autoProcess
-        command: ["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/location.sh", "--refresh"]
+        command: ["bash", Caching.serpantinumDir + "/scripts/location.sh", "--refresh"]
         onExited: {
             root.isDetecting = false;
         }
@@ -101,7 +101,7 @@ Item {
         id: manualProcess
         property string lat: ""
         property string lon: ""
-        command: ["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/location_manual.sh", String(lat), String(lon)]
+        command: ["bash", Caching.serpantinumDir + "/scripts/location_manual.sh", String(lat), String(lon)]
         onExited: {
             root.isDetecting = false;
         }

@@ -19,7 +19,7 @@ HostedPanel {
         window.refreshForDisplay();
     }
 
-    readonly property string scriptDir: (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/wallpaper"
+    readonly property string scriptDir: Caching.serpantinumDir + "/scripts/wallpaper"
 
     property string widgetArg: ""
     property string targetWallName: ""

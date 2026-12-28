@@ -327,13 +327,13 @@ Item {
     }
 
     function lockSession(isStatic) {
-        let cmd = ["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/lock.sh"];
+        let cmd = ["bash", Caching.serpantinumDir + "/scripts/lock.sh"];
         if (isStatic === true) cmd.push("--static");
         Quickshell.execDetached(cmd);
     }
 
     function reauthLockSession() {
-        Quickshell.execDetached(["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/lock.sh", "--reauth"]);
+        Quickshell.execDetached(["bash", Caching.serpantinumDir + "/scripts/lock.sh", "--reauth"]);
     }
 
     function performLock() {

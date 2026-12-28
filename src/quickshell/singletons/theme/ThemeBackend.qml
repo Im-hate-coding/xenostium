@@ -78,8 +78,8 @@ Item {
 
     FontLoader {
         id: iconFontLoader
-        source: ((Quickshell.env("HOME") + "/.local/share/xenostium/src") && (Quickshell.env("HOME") + "/.local/share/xenostium/src") !== "")
-            ? ("file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/fonts/SymbolsNerdFontMono-Regular.ttf")
+        source: (Caching.serpantinumDir && Caching.serpantinumDir !== "")
+            ? ("file://" + Caching.serpantinumDir + "/assets/fonts/SymbolsNerdFontMono-Regular.ttf")
             : ""
     }
 
@@ -162,7 +162,7 @@ Item {
         printErrors: false
         onLoaded: {
             let txt = typeof text === "function" ? text() : text;
-            let sys = (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/fonts") : "";
+            let sys = Caching.serpantinumDir ? (Caching.serpantinumDir + "/assets/fonts") : "";
             let valid = Boolean(txt && txt.trim().length > 0 && (sys === "" || txt.indexOf("|" + sys + "/") !== -1));
             if (valid) {
                 root.applyFontListText(txt);
@@ -178,7 +178,7 @@ Item {
         property bool forceRescan: false
 
         command: {
-            let sys = (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/fonts") : "";
+            let sys = Caching.serpantinumDir ? (Caching.serpantinumDir + "/assets/fonts") : "";
             let usr = Caching.stateDir + "/fonts";
             let cacheFile = Caching.stateDir + "/fonts_cache.txt";
             let force = forceRescan ? "true" : "false";

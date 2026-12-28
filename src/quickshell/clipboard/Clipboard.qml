@@ -846,7 +846,7 @@ ShellOverlayWindow {
                                 property real expandProgress: imgHost.hostLoader ? imgHost.hostLoader.expandProgress : 0
                                 property real fitMargin: clipboardWindow.s(6) * expandProgress
                                 property real dpr: Screen.devicePixelRatio || 1
-                                fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/ui/rounded_image.frag.qsb"
+                                fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/ui/rounded_image.frag.qsb"
                             }
 
                             Rectangle {

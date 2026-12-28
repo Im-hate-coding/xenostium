@@ -359,7 +359,7 @@ Item {
                 AppMatcher.execDetached(["bash", "-c", "if command -v ski >/dev/null 2>&1; then exec ski \"$1\"; else exec xdg-open \"$1\"; fi", "_", dir + "/"]);
             }
         } else if (id.startsWith("open-settings:")) {
-            Quickshell.execDetached(["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/settings.sh", "open", id.substring(14)]);
+            Quickshell.execDetached(["bash", Caching.serpantinumDir + "/scripts/settings.sh", "open", id.substring(14)]);
         }
     }
 

@@ -53,7 +53,8 @@
       "general_weather": "Météo",
       "notifications_main": "Notifications",
       "notifications_styles": "Styles",
-      "plugins": "Plugins"
+      "plugins": "Plugins",
+      "plugins_installed": "Installés"
     },
     "launcher": {
       "position": {
@@ -269,7 +270,11 @@
     "welcome": {
       "by_author": "par @{author}",
       "about": "À propos",
-      "start_tutorial": "Démarrer le tutoriel"
+      "start_tutorial": "Démarrer le tutoriel",
+      "plugins": {
+        "title": "Essayez les plugins de la communauté",
+        "desc": "Ajoutez des modules de barre, des widgets et plus créés par d'autres"
+      }
     },
     "tutorial": {
       "start": "Commencer"
@@ -1350,7 +1355,7 @@
         "overall_limit": "Limite quotidienne globale",
         "off": "Désactivé",
         "app_limits": "Limites d'utilisation des applications",
-        "app_limits_desc": "Définir la durée quotidienne maximale par application",
+        "app_limits_desc": "Afficher un écran de pause lorsque l'utilisation quotidienne d'une application atteint sa limite",
         "excluded_apps": "Applications exclues",
         "excluded_apps_desc": "Exclure des applications du suivi global à l'avenir",
         "overall_limit_desc": "Me prévenir lorsque le temps d'écran total atteint cette durée",
@@ -1359,7 +1364,12 @@
         "picker_search": "Rechercher des applications...",
         "picker_empty": "Aucune application correspondante",
         "picker_apply": "Appliquer",
-        "picker_cancel": "Annuler"
+        "picker_cancel": "Annuler",
+        "picker_limit_title": "Ajouter une limite d'application",
+        "picker_exclude_title": "Exclure une application",
+        "removed_limit": "Limite supprimée pour {app}",
+        "removed_excluded": "Suivi rétabli pour {app}",
+        "undo": "Annuler"
       },
       "notify": {
         "title": "Bien-être numérique"
@@ -1370,15 +1380,20 @@
       },
       "day": "Jour",
       "less": "Moins",
-      "less_than_prev": "{time} de moins que la veille",
       "limit_progress": "{used} sur {limit} de limite quotidienne",
       "limit_reached": "Limite quotidienne de {limit} atteinte",
       "more": "Plus",
-      "more_than_prev": "{time} de plus que la veille",
       "peak_hour": "Heure de pointe",
-      "same_as_prev": "Identique à la veille",
       "week": "Semaine",
-      "week_total": "Total de la semaine"
+      "week_total": "Total de la semaine",
+      "unit_min": " min",
+      "load_error": "Impossible de charger les données de temps d'écran",
+      "retry": "Réessayer",
+      "empty_day_hint": "L'activité apparaît ici dès que du temps d'écran est enregistré pour ce jour",
+      "empty_week_hint": "Aucun temps d'écran enregistré pour cette semaine",
+      "app_limit": "Limite quotidienne",
+      "app_limit_desc": "Afficher un écran de pause lorsque l'utilisation quotidienne de cette application atteint cette limite",
+      "app_excluded_note": "Exclue du suivi"
     },
     "update_available": "Mise à jour disponible",
     "osd": {
@@ -1725,6 +1740,7 @@
         "popups": "Popups",
         "launcher": "Fournisseurs du lanceur",
         "quickActions": "Actions rapides",
+        "settingsTabs": "Onglets des paramètres",
         "menuItems": "Éléments de menu",
         "ipc": "Méthodes IPC"
       },

@@ -1,4 +1,4 @@
-# Xenostium plugin template
+# Serpantinum plugin template
 
 A small counter: a bar module, a popup, a desktop widget, settings and terminal commands. It asks
 for no permissions and imports only `qs.sdk`.

@@ -75,13 +75,13 @@ GuideTab {
 
                         Item {
                             Layout.alignment: Qt.AlignHCenter
-                            width: rootObj.s(190)
+                            width: rootObj.s(185)
                             height: width
 
                             Image {
                                 id: aboutLogo
                                 anchors.fill: parent
-                                source: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/logo.svg"
+                                source: "file://" + (Caching.serpantinumDir ? Caching.serpantinumDir : (rootObj && rootObj.appPaths ? rootObj.appPaths.serpantinumDir : "")) + "/assets/logo.svg"
                                 sourceSize: Qt.size(512, 512)
                                 mipmap: true
                                 fillMode: Image.PreserveAspectFit

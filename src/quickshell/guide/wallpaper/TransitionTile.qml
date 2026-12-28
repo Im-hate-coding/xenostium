@@ -266,7 +266,7 @@ Rectangle {
                         property vector4d params: Qt.vector4d(tile.typeIndex === 8 ? tile.hexSize : (tile.vertical ? 1.0 : 0.0), tile.direction, tile.seed, 0.0)
                         property color tint: "transparent"
 
-                        fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/transitions/wallpaper_transition.frag.qsb"
+                        fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/transitions/wallpaper_transition.frag.qsb"
                     }
                 }
 
@@ -282,7 +282,7 @@ Rectangle {
                         property vector4d params: Qt.vector4d(tile.typeIndex === 8 ? tile.hexSize : (tile.vertical ? 1.0 : 0.0), tile.direction, tile.seed, 1.0)
                         property color tint: ThemeBackend.mauve
 
-                        fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/transitions/wallpaper_transition.frag.qsb"
+                        fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/transitions/wallpaper_transition.frag.qsb"
                     }
                 }
             }

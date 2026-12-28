@@ -7,7 +7,7 @@ import "../../"
 Item {
     id: root
 
-    readonly property string soundsDir: (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/sounds/"
+    readonly property string soundsDir: Caching.serpantinumDir + "/assets/sounds/"
 
     property var activeHandles: ({})
     property int nextHandleId: 1

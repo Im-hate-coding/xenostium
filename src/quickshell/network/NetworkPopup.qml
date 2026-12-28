@@ -1765,7 +1765,7 @@ HostedPanel {
                                     onTriggered: nodeLinesCanvas.updateBeams()
                                 }
 
-                                fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/vfx/node_beams_clipped.frag.qsb"
+                                fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/vfx/node_beams_clipped.frag.qsb"
                             }
                         }
                     }

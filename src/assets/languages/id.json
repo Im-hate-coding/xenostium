@@ -53,7 +53,8 @@
       "general_weather": "Cuaca",
       "notifications_main": "Notifikasi",
       "notifications_styles": "Gaya",
-      "plugins": "Plugin"
+      "plugins": "Plugin",
+      "plugins_installed": "Terpasang"
     },
     "launcher": {
       "position": {
@@ -269,7 +270,11 @@
     "welcome": {
       "by_author": "oleh @{author}",
       "about": "Tentang",
-      "start_tutorial": "Mulai tutorial"
+      "start_tutorial": "Mulai tutorial",
+      "plugins": {
+        "title": "Coba plugin komunitas",
+        "desc": "Tambahkan modul bar, widget, dan lainnya buatan orang lain"
+      }
     },
     "tutorial": {
       "start": "Mulai"
@@ -1350,7 +1355,7 @@
         "overall_limit": "Batas harian keseluruhan",
         "off": "Mati",
         "app_limits": "Batas penggunaan aplikasi",
-        "app_limits_desc": "Tetapkan batas harian maksimum per aplikasi",
+        "app_limits_desc": "Tampilkan layar jeda saat penggunaan harian aplikasi mencapai batasnya",
         "excluded_apps": "Aplikasi yang dikecualikan",
         "excluded_apps_desc": "Kecualikan aplikasi dari pelacakan keseluruhan ke depan",
         "overall_limit_desc": "Beri tahu saya saat total waktu layar mencapai batas ini",
@@ -1359,7 +1364,12 @@
         "picker_search": "Cari aplikasi...",
         "picker_empty": "Tidak ada aplikasi yang cocok",
         "picker_apply": "Terapkan",
-        "picker_cancel": "Batal"
+        "picker_cancel": "Batal",
+        "picker_limit_title": "Tambah batas aplikasi",
+        "picker_exclude_title": "Kecualikan aplikasi",
+        "removed_limit": "Batas untuk {app} dihapus",
+        "removed_excluded": "Pelacakan untuk {app} dipulihkan",
+        "undo": "Urungkan"
       },
       "notify": {
         "title": "Kesejahteraan digital"
@@ -1370,15 +1380,20 @@
       },
       "day": "Hari",
       "less": "Lebih sedikit",
-      "less_than_prev": "{time} lebih sedikit dari hari sebelumnya",
       "limit_progress": "{used} dari batas harian {limit}",
       "limit_reached": "Batas harian {limit} tercapai",
       "more": "Lebih banyak",
-      "more_than_prev": "{time} lebih banyak dari hari sebelumnya",
       "peak_hour": "Jam puncak",
-      "same_as_prev": "Sama dengan hari sebelumnya",
       "week": "Minggu",
-      "week_total": "Total minggu ini"
+      "week_total": "Total minggu ini",
+      "unit_min": " mnt",
+      "load_error": "Tidak dapat memuat data waktu layar",
+      "retry": "Coba lagi",
+      "empty_day_hint": "Aktivitas akan muncul di sini setelah waktu layar tercatat untuk hari ini",
+      "empty_week_hint": "Tidak ada waktu layar yang tercatat untuk minggu ini",
+      "app_limit": "Batas harian",
+      "app_limit_desc": "Tampilkan layar jeda saat penggunaan harian aplikasi ini mencapai batas",
+      "app_excluded_note": "Dikecualikan dari pelacakan"
     },
     "update_available": "Pembaruan tersedia",
     "osd": {
@@ -1725,6 +1740,7 @@
         "popups": "Popup",
         "launcher": "Penyedia peluncur",
         "quickActions": "Aksi cepat",
+        "settingsTabs": "Tab pengaturan",
         "menuItems": "Item menu",
         "ipc": "Metode IPC"
       },

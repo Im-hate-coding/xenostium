@@ -428,7 +428,7 @@ Item {
                             root.s(30)
                         )
 
-                        fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/vfx/eq_lightning.frag.qsb"
+                        fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/vfx/eq_lightning.frag.qsb"
                     }
                 }
             }

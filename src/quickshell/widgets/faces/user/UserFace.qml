@@ -153,7 +153,7 @@ Item {
                             textColor: Festive.decorations ? Festive.gold : ThemeBackend.mauve
 
                             onClicked: {
-                                Quickshell.execDetached(["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/lock.sh"]);
+                                Quickshell.execDetached(["bash", Caching.serpantinumDir + "/scripts/lock.sh"]);
                             }
                         }
 
@@ -216,7 +216,7 @@ Item {
                             repeat: false
                             onTriggered: {
                                 let cmd = actionCapsule.modelData.cmd;
-                                let scriptPath = (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/system/" + (cmd === "sleep" ? "suspend.sh" : cmd + ".sh");
+                                let scriptPath = Caching.serpantinumDir + "/scripts/system/" + (cmd === "sleep" ? "suspend.sh" : cmd + ".sh");
                                 Quickshell.execDetached(["bash", scriptPath]);
                             }
                         }

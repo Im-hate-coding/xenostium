@@ -25,7 +25,7 @@ Notification {
                 }
             }
         }
-        Quickshell.execDetached(["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/settings.sh", "open", "about"]);
+        Quickshell.execDetached(["bash", Caching.serpantinumDir + "/scripts/settings.sh", "open", "about"]);
         doClose();
     }
 
@@ -54,6 +54,7 @@ Notification {
             Layout.fillWidth: true
             horizontalAlignment: I18n.textAlignment
             text: model ? (model.displayName || model.appName || "Xenostium Updater") : "Xenostium Updater"
+            textFormat: Text.PlainText
             font.family: ThemeBackend.fontFamily
             font.weight: Font.Bold
             font.pixelSize: s(11)

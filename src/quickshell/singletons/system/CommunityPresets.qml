@@ -17,11 +17,11 @@ Item {
     readonly property string browseUrl: root.siteBase + "/presets"
     readonly property bool devApi: /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(root.apiBase)
 
-    readonly property string assetsDir: (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets") : (Caching.qsDir ? (Caching.qsDir + "/../assets") : "")
+    readonly property string assetsDir: Caching.serpantinumDir ? (Caching.serpantinumDir + "/assets") : (Caching.qsDir ? (Caching.qsDir + "/../assets") : "")
     readonly property string communityDir: Caching.dataDir + "/community-presets"
     readonly property string starredFile: root.communityDir + "/starred.txt"
-    readonly property string handlerScript: (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/preset_url.sh") : ""
-    readonly property string versionFile: (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/version.txt") : ""
+    readonly property string handlerScript: Caching.serpantinumDir ? (Caching.serpantinumDir + "/scripts/preset_url.sh") : ""
+    readonly property string versionFile: Caching.serpantinumDir ? (Caching.serpantinumDir + "/version.txt") : ""
 
     readonly property var urlPrefixes: {
         let list = [
@@ -826,7 +826,7 @@ Item {
         let base = doc.name.replace(/[\/\\:*?"<>|\x00-\x1f\x7f]/g, "").replace(/^[\s.]+/, "").trim().replace(/\s+/g, "_").slice(0, 80) || String(preset.id);
         let fontFamily = String(((preset.settings || {}).theme || {}).fontFamily || "");
         let fontPath = fontFamily !== "" ? String((ThemeBackend.availableFontPaths || {})[fontFamily.toLowerCase()] || "") : "";
-        let bundledFonts = (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/fonts") : "";
+        let bundledFonts = Caching.serpantinumDir ? (Caching.serpantinumDir + "/assets/fonts") : "";
         shareProc.command = ["python3", "-I", "-c", root.bundleScript, base, JSON.stringify(doc), JSON.stringify(files), wall, fontFamily, fontPath, bundledFonts];
         shareProc.running = true;
     }

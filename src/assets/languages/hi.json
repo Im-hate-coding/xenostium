@@ -53,7 +53,8 @@
       "general_weather": "मौसम",
       "notifications_main": "सूचनाएँ",
       "notifications_styles": "शैलियाँ",
-      "plugins": "प्लगइन"
+      "plugins": "प्लगइन",
+      "plugins_installed": "इंस्टॉल किए गए"
     },
     "launcher": {
       "position": {
@@ -269,7 +270,11 @@
     "welcome": {
       "by_author": "@{author} द्वारा",
       "about": "के बारे में",
-      "start_tutorial": "ट्यूटोरियल शुरू करें"
+      "start_tutorial": "ट्यूटोरियल शुरू करें",
+      "plugins": {
+        "title": "समुदाय प्लगइन आज़माएँ",
+        "desc": "दूसरों के बनाए बार मॉड्यूल, विजेट और बहुत कुछ जोड़ें"
+      }
     },
     "tutorial": {
       "start": "शुरू करें"
@@ -1350,7 +1355,7 @@
         "overall_limit": "समग्र दैनिक सीमा",
         "off": "बंद",
         "app_limits": "ऐप उपयोग सीमाएं",
-        "app_limits_desc": "प्रति एप्लिकेशन अधिकतम दैनिक सीमा निर्धारित करें",
+        "app_limits_desc": "किसी ऐप का दैनिक उपयोग उसकी सीमा तक पहुँचने पर पॉज़ ओवरले दिखाएँ",
         "excluded_apps": "बहिष्कृत ऐप्स",
         "excluded_apps_desc": "भविष्य में समग्र ट्रैकिंग से ऐप्स को बाहर रखें",
         "overall_limit_desc": "कुल स्क्रीन समय इस सीमा तक पहुँचने पर मुझे सूचित करें",
@@ -1359,7 +1364,12 @@
         "picker_search": "ऐप खोजें...",
         "picker_empty": "कोई मेल खाता ऐप नहीं",
         "picker_apply": "लागू करें",
-        "picker_cancel": "रद्द करें"
+        "picker_cancel": "रद्द करें",
+        "picker_limit_title": "ऐप सीमा जोड़ें",
+        "picker_exclude_title": "ऐप बाहर करें",
+        "removed_limit": "{app} की सीमा हटाई गई",
+        "removed_excluded": "{app} की ट्रैकिंग बहाल की गई",
+        "undo": "पूर्ववत करें"
       },
       "notify": {
         "title": "डिजिटल वेलबीइंग"
@@ -1370,15 +1380,20 @@
       },
       "day": "दिन",
       "less": "कम",
-      "less_than_prev": "पिछले दिन से {time} कम",
       "limit_progress": "{limit} दैनिक सीमा में से {used}",
       "limit_reached": "{limit} की दैनिक सीमा पूरी हो गई",
       "more": "अधिक",
-      "more_than_prev": "पिछले दिन से {time} अधिक",
       "peak_hour": "व्यस्ततम घंटा",
-      "same_as_prev": "पिछले दिन के बराबर",
       "week": "सप्ताह",
-      "week_total": "सप्ताह का कुल"
+      "week_total": "सप्ताह का कुल",
+      "unit_min": " मि",
+      "load_error": "स्क्रीन समय डेटा लोड नहीं हो सका",
+      "retry": "पुनः प्रयास करें",
+      "empty_day_hint": "इस दिन का स्क्रीन समय दर्ज होने पर गतिविधि यहाँ दिखाई देगी",
+      "empty_week_hint": "इस सप्ताह के लिए कोई स्क्रीन समय दर्ज नहीं है",
+      "app_limit": "दैनिक सीमा",
+      "app_limit_desc": "इस ऐप का दैनिक उपयोग सीमा तक पहुँचने पर पॉज़ ओवरले दिखाएँ",
+      "app_excluded_note": "ट्रैकिंग से बाहर"
     },
     "update_available": "अपडेट उपलब्ध है",
     "osd": {
@@ -1725,6 +1740,7 @@
         "popups": "पॉपअप",
         "launcher": "लॉन्चर प्रदाता",
         "quickActions": "त्वरित क्रियाएँ",
+        "settingsTabs": "सेटिंग्स टैब",
         "menuItems": "मेनू आइटम",
         "ipc": "IPC मेथड"
       },

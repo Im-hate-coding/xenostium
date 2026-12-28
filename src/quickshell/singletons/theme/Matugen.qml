@@ -14,9 +14,9 @@ Item {
     property string matugenBaseDir: {
         let dir = "";
         if (Caching.qsDir) {
-            dir = (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/matugen";
-        } else if ((Quickshell.env("HOME") + "/.local/share/xenostium/src")) {
-            dir = (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/src/assets/matugen";
+            dir = Caching.serpantinumDir + "/assets/matugen";
+        } else if (Caching.serpantinumDir) {
+            dir = Caching.serpantinumDir + "/src/assets/matugen";
         } else {
             dir = Caching.dataDir + "/current/src/assets/matugen";
         }
@@ -24,8 +24,8 @@ Item {
     }
     property string configPath: matugenBaseDir + "/config.toml"
     readonly property string generateScriptPath: {
-        if ((Quickshell.env("HOME") + "/.local/share/xenostium/src")) {
-            return (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/theming/matugen_generate.py";
+        if (Caching.serpantinumDir) {
+            return Caching.serpantinumDir + "/scripts/theming/matugen_generate.py";
         }
         let resolved = Qt.resolvedUrl("../../../scripts/theming/matugen_generate.py").toString();
         if (resolved.indexOf("file://") === 0) {

@@ -144,7 +144,7 @@ Scope {
 
     Process {
         id: noFpPamBuilder
-        command: ["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/system/pam_without_fingerprint.sh", root.defaultPamDir, root.noFpPamDir, "serpantinum"]
+        command: ["bash", Caching.serpantinumDir + "/scripts/system/pam_without_fingerprint.sh", root.defaultPamDir, root.noFpPamDir, "serpantinum"]
         onExited: (exitCode) => root.noFpPamReady = exitCode === 0
     }
 
@@ -575,7 +575,7 @@ Scope {
 
     Process {
         id: suspendProcess
-        command: ["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/system/suspend.sh"]
+        command: ["bash", Caching.serpantinumDir + "/scripts/system/suspend.sh"]
         onExited: {
             SystemInfo.fetch();
             KeyboardLayout.refresh();
@@ -586,12 +586,12 @@ Scope {
 
     Process {
         id: poweroffProcess
-        command: ["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/system/poweroff.sh"]
+        command: ["bash", Caching.serpantinumDir + "/scripts/system/poweroff.sh"]
     }
 
     Process {
         id: reloadProcess
-        command: ["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/system/reboot.sh"]
+        command: ["bash", Caching.serpantinumDir + "/scripts/system/reboot.sh"]
     }
 
     WlSessionLock {

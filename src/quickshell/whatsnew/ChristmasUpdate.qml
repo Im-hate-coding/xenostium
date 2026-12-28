@@ -14,7 +14,7 @@ Item {
     signal accepted()
 
     readonly property real u: Scaler.s(1)
-    readonly property string assetsDir: (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets"
+    readonly property string assetsDir: Caching.serpantinumDir + "/assets"
 
     implicitHeight: content.implicitHeight
 

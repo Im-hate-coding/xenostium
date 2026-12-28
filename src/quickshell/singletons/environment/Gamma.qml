@@ -94,8 +94,8 @@ Item {
         let keys = Object.keys(pendingTargets);
         if (keys.length === 0) return;
 
-        let scriptPath = (Quickshell.env("HOME") + "/.local/share/xenostium/src")
-            ? (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/gamma.sh"
+        let scriptPath = Caching.serpantinumDir
+            ? Caching.serpantinumDir + "/scripts/gamma.sh"
             : "";
 
         if (!scriptPath) {

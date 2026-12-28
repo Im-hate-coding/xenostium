@@ -73,7 +73,7 @@ Item {
             property color rayColor: Festive.gold
             property color coreColor: Festive.cream
 
-            fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/effects/festive_star.frag.qsb"
+            fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/effects/festive_star.frag.qsb"
         }
     }
 }

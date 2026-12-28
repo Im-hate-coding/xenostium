@@ -1,6 +1,6 @@
-# Xenostium update engine contract
+# Serpantinum update engine contract
 
-This document describes the frozen contract between a running Xenostium release and any future release it downloads. Everything outside this contract may evolve freely in later releases because the running version bootstraps the new release's own update engine to stage and classify the update.
+This document describes the frozen contract between a running Serpantinum release and any future release it downloads. Everything outside this contract may evolve freely in later releases because the running version bootstraps the new release's own update engine to stage and classify the update.
 
 ## Frozen bootstrap contract
 
