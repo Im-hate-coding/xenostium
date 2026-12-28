@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Loading...",
       "unknown": "Unknown",
-      "version_by": "{author}",
+      "version_by": "v{version} • {author}",
       "hardware": {
         "device_name": "Device name",
         "processor": "Processor",
@@ -20,7 +20,7 @@
         "uptime": "Uptime",
         "default_os": "Linux"
       },
-      "github_repo": "Im_hate_coding/serpantinum"
+      "github_repo": "Im-hate-coding/xenostium"
     },
     "tabs": {
       "welcome": "Welcome",
