@@ -75,7 +75,8 @@ GuideTab {
 
                         Item {
                             Layout.alignment: Qt.AlignHCenter
-                            width: rootObj.s(185)
+                            Layout.alignment: Qt.AlignHCenter
+                                width: rootObj.s(185)
                             height: width
 
                             Image {
