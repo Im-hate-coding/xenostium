@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Učitavanje...",
       "unknown": "Nepoznato",
-      "version_by": "v{version} • autor: {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Naziv uređaja",
         "processor": "Procesor",

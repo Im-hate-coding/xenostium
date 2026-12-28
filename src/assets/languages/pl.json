@@ -1453,7 +1453,7 @@
       "title": "Xenostium",
       "loading": "Ładowanie...",
       "unknown": "Nieznany",
-      "version_by": "v{version} • stworzone przez {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Nazwa urządzenia",
         "processor": "Procesor",

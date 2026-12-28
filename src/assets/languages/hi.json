@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "लोड हो रहा है...",
       "unknown": "अज्ञात",
-      "version_by": "v{version} • {author} द्वारा",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "डिवाइस का नाम",
         "processor": "प्रोसेसर",

@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Yüklənir...",
       "unknown": "Naməlum",
-      "version_by": "v{version} • müəllif: {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Cihazın adı",
         "processor": "Prosessor",

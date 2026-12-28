@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Đang tải...",
       "unknown": "Không rõ",
-      "version_by": "v{version} • bởi {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Tên thiết bị",
         "processor": "Bộ xử lý",

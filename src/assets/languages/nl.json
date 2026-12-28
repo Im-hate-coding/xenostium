@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Laden...",
       "unknown": "Onbekend",
-      "version_by": "v{version} • door {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Apparaatnaam",
         "processor": "Processor",

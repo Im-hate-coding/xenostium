@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "불러오는 중...",
       "unknown": "알 수 없음",
-      "version_by": "v{version} • {author} 제작",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "장치 이름",
         "processor": "프로세서",

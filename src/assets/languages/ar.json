@@ -485,7 +485,7 @@
       },
       "title": "Xenostium",
       "unknown": "غير معروف",
-      "version_by": "الإصدار {version} بواسطة @{author}"
+      "version_by": "{author}"
     },
     "autostart": {},
     "bar": {

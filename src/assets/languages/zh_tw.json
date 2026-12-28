@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "載入中...",
       "unknown": "未知",
-      "version_by": "v{version} • 由 {author} 製作",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "裝置名稱",
         "processor": "處理器",

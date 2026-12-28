@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Учитавање...",
       "unknown": "Непознато",
-      "version_by": "v{version} • аутор: {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Назив уређаја",
         "processor": "Процесор",

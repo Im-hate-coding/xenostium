@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Բեռնվում է...",
       "unknown": "Անհայտ",
-      "version_by": "v{version} • հեղինակ՝ {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Սարքի անուն",
         "processor": "Պրոցեսոր",

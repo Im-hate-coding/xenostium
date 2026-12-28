@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Laden...",
       "unknown": "Unbekannt",
-      "version_by": "v{version} • von {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Gerätename",
         "processor": "Prozessor",

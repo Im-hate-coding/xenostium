@@ -4,7 +4,7 @@
       "title": "Xenostium",
       "loading": "Зареждане...",
       "unknown": "Неизвестно",
-      "version_by": "v{version} • от {author}",
+      "version_by": "{author}",
       "hardware": {
         "device_name": "Име на устройството",
         "processor": "Процесор",
