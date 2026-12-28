@@ -3,7 +3,17 @@
   <h1>🛸 Xenostium</h1>
   <p>Custom Hyprland & Quickshell desktop environment and dotfiles for Arch Linux.</p>
   <br />
-  <img src="assets/preview.png" alt="Xenostium Desktop Preview" width="850" />
+
+  <table>
+    <tr>
+      <td align="center"><b>🖥️ Desktop Overview</b></td>
+      <td align="center"><b>✨ Welcome Screen</b></td>
+    </tr>
+    <tr>
+      <td><img src="assets/preview.png" alt="Xenostium Desktop Preview" width="420" /></td>
+      <td><img src="assets/welcome.png" alt="Xenostium Welcome Screen" width="420" /></td>
+    </tr>
+  </table>
 </div>
 
 ## ✨ Features
