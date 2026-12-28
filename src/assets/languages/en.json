@@ -20,7 +20,7 @@
         "uptime": "Uptime",
         "default_os": "Linux"
       },
-      "github_repo": "lenguyentrongnhan42-ops/xenostium"
+      "github_repo": "Im-hate-coding/xenostium"
     },
     "tabs": {
       "welcome": "Welcome",
@@ -3141,8 +3141,8 @@
       "up_to_date": "-> Xenostium audio engine {version} is already installed.",
       "installed": "Installed the Xenostium audio engine {version}",
       "building": "No prebuilt audio engine for this system, building it from source...",
-      "install_failed": "Failed to install the Xenostium audio engine. The equalizer will not work until it is installed from github.com/lenguyentrongnhan42-ops/xenostium-audio.",
-      "download_failed": "Could not download the Xenostium audio engine, skipping. You can install it later from github.com/lenguyentrongnhan42-ops/xenostium-audio.",
+      "install_failed": "Failed to install the Xenostium audio engine. The equalizer will not work until it is installed from github.com/Im-hate-coding/xenostium-audio.",
+      "download_failed": "Could not download the Xenostium audio engine, skipping. You can install it later from github.com/Im-hate-coding/xenostium-audio.",
       "checksum_failed": "The audio engine download failed its checksum check, skipping."
     },
     "deploy": {
@@ -3161,8 +3161,8 @@
       "installing": "Installing the Xenostium blue light filter...",
       "up_to_date": "-> Xenostium blue light filter {version} is already installed.",
       "installed": "Installed the Xenostium blue light filter {version}",
-      "install_failed": "Failed to install the Xenostium blue light filter. It will not work until it is installed from github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
-      "download_failed": "Could not download the Xenostium blue light filter, skipping. You can install it later from github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
+      "install_failed": "Failed to install the Xenostium blue light filter. It will not work until it is installed from github.com/Im-hate-coding/xenostium-gamma.",
+      "download_failed": "Could not download the Xenostium blue light filter, skipping. You can install it later from github.com/Im-hate-coding/xenostium-gamma.",
       "checksum_failed": "The blue light filter download failed its checksum check, skipping.",
       "unsupported_arch": "Prebuilt blue light filter packages exist only for x86_64, skipping."
     },
@@ -3170,8 +3170,8 @@
       "installing": "Installing the Xenostium core services...",
       "up_to_date": "-> Xenostium core services {version} are already installed.",
       "installed": "Installed the Xenostium core services {version}",
-      "install_failed": "Failed to install the Xenostium core services. System usage, keyboard lock indicators and the clipboard will not work until they are installed from github.com/lenguyentrongnhan42-ops/xenostium-core.",
-      "download_failed": "Could not download the Xenostium core services, skipping. You can install them later from github.com/lenguyentrongnhan42-ops/xenostium-core.",
+      "install_failed": "Failed to install the Xenostium core services. System usage, keyboard lock indicators and the clipboard will not work until they are installed from github.com/Im-hate-coding/xenostium-core.",
+      "download_failed": "Could not download the Xenostium core services, skipping. You can install them later from github.com/Im-hate-coding/xenostium-core.",
       "checksum_failed": "The core services download failed its checksum check, skipping.",
       "unsupported_arch": "Prebuilt core services packages exist only for x86_64, skipping."
     },

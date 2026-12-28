@@ -20,7 +20,7 @@
         "uptime": "Време на работа",
         "default_os": "Linux"
       },
-      "github_repo": "lenguyentrongnhan42-ops/xenostium"
+      "github_repo": "Im-hate-coding/xenostium"
     },
     "tabs": {
       "welcome": "Добре дошли",
@@ -3142,17 +3142,17 @@
     "audio": {
       "building": "Няма предварително компилиран аудио двигател за тази система, компилиране от изходния код...",
       "checksum_failed": "Изтегленият аудио двигател не премина проверката на контролната сума, пропуска се.",
-      "download_failed": "Аудио двигателят на Xenostium не можа да бъде изтеглен, пропуска се. Можете да го инсталирате по-късно от github.com/lenguyentrongnhan42-ops/xenostium-audio.",
+      "download_failed": "Аудио двигателят на Xenostium не можа да бъде изтеглен, пропуска се. Можете да го инсталирате по-късно от github.com/Im-hate-coding/xenostium-audio.",
       "installed": "Аудио двигателят на Xenostium {version} е инсталиран",
-      "install_failed": "Аудио двигателят на Xenostium не можа да бъде инсталиран. Еквалайзерът няма да работи, докато не бъде инсталиран от github.com/lenguyentrongnhan42-ops/xenostium-audio.",
+      "install_failed": "Аудио двигателят на Xenostium не можа да бъде инсталиран. Еквалайзерът няма да работи, докато не бъде инсталиран от github.com/Im-hate-coding/xenostium-audio.",
       "installing": "Инсталиране на аудио двигателя на Xenostium...",
       "up_to_date": "-> Аудио двигателят на Xenostium {version} вече е инсталиран."
     },
     "core": {
       "checksum_failed": "Изтеглените основни услуги не преминаха проверката на контролната сума, пропуска се.",
-      "download_failed": "Основните услуги на Xenostium не можаха да бъдат изтеглени, пропуска се. Можете да ги инсталирате по-късно от github.com/lenguyentrongnhan42-ops/xenostium-core.",
+      "download_failed": "Основните услуги на Xenostium не можаха да бъдат изтеглени, пропуска се. Можете да ги инсталирате по-късно от github.com/Im-hate-coding/xenostium-core.",
       "installed": "Основните услуги на Xenostium {version} са инсталирани",
-      "install_failed": "Основните услуги на Xenostium не можаха да бъдат инсталирани. Използването на системата, индикаторите за заключване на клавиатурата и клипбордът няма да работят, докато не бъдат инсталирани от github.com/lenguyentrongnhan42-ops/xenostium-core.",
+      "install_failed": "Основните услуги на Xenostium не можаха да бъдат инсталирани. Използването на системата, индикаторите за заключване на клавиатурата и клипбордът няма да работят, докато не бъдат инсталирани от github.com/Im-hate-coding/xenostium-core.",
       "installing": "Инсталиране на основните услуги на Xenostium...",
       "unsupported_arch": "Предварително компилирани пакети за основните услуги има само за x86_64, пропуска се.",
       "up_to_date": "-> Основните услуги на Xenostium {version} вече са инсталирани."
@@ -3167,9 +3167,9 @@
     },
     "gamma": {
       "checksum_failed": "Изтегленият филтър за синя светлина не премина проверката на контролната сума, пропуска се.",
-      "download_failed": "Филтърът за синя светлина на Xenostium не можа да бъде изтеглен, пропуска се. Можете да го инсталирате по-късно от github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
+      "download_failed": "Филтърът за синя светлина на Xenostium не можа да бъде изтеглен, пропуска се. Можете да го инсталирате по-късно от github.com/Im-hate-coding/xenostium-gamma.",
       "installed": "Филтърът за синя светлина на Xenostium {version} е инсталиран",
-      "install_failed": "Филтърът за синя светлина на Xenostium не можа да бъде инсталиран. Няма да работи, докато не бъде инсталиран от github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
+      "install_failed": "Филтърът за синя светлина на Xenostium не можа да бъде инсталиран. Няма да работи, докато не бъде инсталиран от github.com/Im-hate-coding/xenostium-gamma.",
       "installing": "Инсталиране на филтъра за синя светлина на Xenostium...",
       "unsupported_arch": "Предварително компилирани пакети за филтъра за синя светлина има само за x86_64, пропуска се.",
       "up_to_date": "-> Филтърът за синя светлина на Xenostium {version} вече е инсталиран."

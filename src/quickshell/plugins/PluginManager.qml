@@ -21,7 +21,7 @@ Singleton {
     readonly property bool busy: _busy
     readonly property string lastError: _lastError
     readonly property var updates: _updates
-    readonly property string registrySource: Quickshell.env("SERPANTINUM_PLUGIN_REGISTRY") ? Quickshell.env("SERPANTINUM_PLUGIN_REGISTRY") : "https://raw.githubusercontent.com/lenguyentrongnhan42-ops/xenostium-plugins/HEAD/registry.json"
+    readonly property string registrySource: Quickshell.env("SERPANTINUM_PLUGIN_REGISTRY") ? Quickshell.env("SERPANTINUM_PLUGIN_REGISTRY") : "https://raw.githubusercontent.com/Im-hate-coding/xenostium-plugins/HEAD/registry.json"
 
     signal operationFinished(string op, string id, bool ok, string message)
 

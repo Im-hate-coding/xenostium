@@ -1385,17 +1385,17 @@
     "audio": {
       "building": "このシステム用のビルド済みオーディオエンジンがないため、ソースからビルドしています...",
       "checksum_failed": "オーディオエンジンのダウンロードがチェックサム検証に失敗したため、スキップします。",
-      "download_failed": "Xenostium オーディオエンジンをダウンロードできなかったため、スキップします。後で github.com/lenguyentrongnhan42-ops/xenostium-audio からインストールできます。",
+      "download_failed": "Xenostium オーディオエンジンをダウンロードできなかったため、スキップします。後で github.com/Im-hate-coding/xenostium-audio からインストールできます。",
       "installed": "Xenostium オーディオエンジン {version} をインストールしました",
-      "install_failed": "Xenostium オーディオエンジンのインストールに失敗しました。github.com/lenguyentrongnhan42-ops/xenostium-audio からインストールするまでイコライザーは動作しません。",
+      "install_failed": "Xenostium オーディオエンジンのインストールに失敗しました。github.com/Im-hate-coding/xenostium-audio からインストールするまでイコライザーは動作しません。",
       "installing": "Xenostium オーディオエンジンをインストールしています...",
       "up_to_date": "-> Xenostium オーディオエンジン {version} は既にインストールされています。"
     },
     "core": {
       "checksum_failed": "コアサービスのダウンロードがチェックサム検証に失敗したため、スキップします。",
-      "download_failed": "Xenostium コアサービスをダウンロードできなかったため、スキップします。後で github.com/lenguyentrongnhan42-ops/xenostium-core からインストールできます。",
+      "download_failed": "Xenostium コアサービスをダウンロードできなかったため、スキップします。後で github.com/Im-hate-coding/xenostium-core からインストールできます。",
       "installed": "Xenostium コアサービス {version} をインストールしました",
-      "install_failed": "Xenostium コアサービスのインストールに失敗しました。github.com/lenguyentrongnhan42-ops/xenostium-core からインストールするまで、システム使用状況、キーボードロック表示、クリップボードは動作しません。",
+      "install_failed": "Xenostium コアサービスのインストールに失敗しました。github.com/Im-hate-coding/xenostium-core からインストールするまで、システム使用状況、キーボードロック表示、クリップボードは動作しません。",
       "installing": "Xenostium コアサービスをインストールしています...",
       "unsupported_arch": "ビルド済みのコアサービスパッケージは x86_64 のみ提供されているため、スキップします。",
       "up_to_date": "-> Xenostium コアサービス {version} は既にインストールされています。"
@@ -1410,9 +1410,9 @@
     },
     "gamma": {
       "checksum_failed": "ブルーライトフィルターのダウンロードがチェックサム検証に失敗したため、スキップします。",
-      "download_failed": "Xenostium ブルーライトフィルターをダウンロードできなかったため、スキップします。後で github.com/lenguyentrongnhan42-ops/xenostium-gamma からインストールできます。",
+      "download_failed": "Xenostium ブルーライトフィルターをダウンロードできなかったため、スキップします。後で github.com/Im-hate-coding/xenostium-gamma からインストールできます。",
       "installed": "Xenostium ブルーライトフィルター {version} をインストールしました",
-      "install_failed": "Xenostium ブルーライトフィルターのインストールに失敗しました。github.com/lenguyentrongnhan42-ops/xenostium-gamma からインストールするまで動作しません。",
+      "install_failed": "Xenostium ブルーライトフィルターのインストールに失敗しました。github.com/Im-hate-coding/xenostium-gamma からインストールするまで動作しません。",
       "installing": "Xenostium ブルーライトフィルターをインストールしています...",
       "unsupported_arch": "ビルド済みのブルーライトフィルターパッケージは x86_64 のみ提供されているため、スキップします。",
       "up_to_date": "-> Xenostium ブルーライトフィルター {version} は既にインストールされています。"
@@ -1469,7 +1469,7 @@
         "uptime": "稼働時間",
         "default_os": "Linux"
       },
-      "github_repo": "lenguyentrongnhan42-ops/xenostium"
+      "github_repo": "Im-hate-coding/xenostium"
     },
     "tabs": {
       "welcome": "ようこそ",

@@ -20,7 +20,7 @@
         "uptime": "Waktu aktif",
         "default_os": "Linux"
       },
-      "github_repo": "lenguyentrongnhan42-ops/xenostium"
+      "github_repo": "Im-hate-coding/xenostium"
     },
     "tabs": {
       "welcome": "Selamat Datang",
@@ -3124,17 +3124,17 @@
     "audio": {
       "building": "Tidak ada mesin audio prakompilasi untuk sistem ini, membangun dari sumber...",
       "checksum_failed": "Unduhan mesin audio gagal pemeriksaan checksum, dilewati.",
-      "download_failed": "Tidak dapat mengunduh mesin audio Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/lenguyentrongnhan42-ops/xenostium-audio.",
+      "download_failed": "Tidak dapat mengunduh mesin audio Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/Im-hate-coding/xenostium-audio.",
       "installed": "Mesin audio Xenostium {version} terpasang",
-      "install_failed": "Gagal memasang mesin audio Xenostium. Equalizer tidak akan berfungsi sampai dipasang dari github.com/lenguyentrongnhan42-ops/xenostium-audio.",
+      "install_failed": "Gagal memasang mesin audio Xenostium. Equalizer tidak akan berfungsi sampai dipasang dari github.com/Im-hate-coding/xenostium-audio.",
       "installing": "Memasang mesin audio Xenostium...",
       "up_to_date": "-> Mesin audio Xenostium {version} sudah terpasang."
     },
     "core": {
       "checksum_failed": "Unduhan layanan inti gagal pemeriksaan checksum, dilewati.",
-      "download_failed": "Tidak dapat mengunduh layanan inti Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/lenguyentrongnhan42-ops/xenostium-core.",
+      "download_failed": "Tidak dapat mengunduh layanan inti Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/Im-hate-coding/xenostium-core.",
       "installed": "Layanan inti Xenostium {version} terpasang",
-      "install_failed": "Gagal memasang layanan inti Xenostium. Penggunaan sistem, indikator kunci keyboard, dan papan klip tidak akan berfungsi sampai dipasang dari github.com/lenguyentrongnhan42-ops/xenostium-core.",
+      "install_failed": "Gagal memasang layanan inti Xenostium. Penggunaan sistem, indikator kunci keyboard, dan papan klip tidak akan berfungsi sampai dipasang dari github.com/Im-hate-coding/xenostium-core.",
       "installing": "Memasang layanan inti Xenostium...",
       "unsupported_arch": "Paket prakompilasi layanan inti hanya tersedia untuk x86_64, dilewati.",
       "up_to_date": "-> Layanan inti Xenostium {version} sudah terpasang."
@@ -3149,9 +3149,9 @@
     },
     "gamma": {
       "checksum_failed": "Unduhan filter cahaya biru gagal pemeriksaan checksum, dilewati.",
-      "download_failed": "Tidak dapat mengunduh filter cahaya biru Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
+      "download_failed": "Tidak dapat mengunduh filter cahaya biru Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/Im-hate-coding/xenostium-gamma.",
       "installed": "Filter cahaya biru Xenostium {version} terpasang",
-      "install_failed": "Gagal memasang filter cahaya biru Xenostium. Filter tidak akan berfungsi sampai dipasang dari github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
+      "install_failed": "Gagal memasang filter cahaya biru Xenostium. Filter tidak akan berfungsi sampai dipasang dari github.com/Im-hate-coding/xenostium-gamma.",
       "installing": "Memasang filter cahaya biru Xenostium...",
       "unsupported_arch": "Paket prakompilasi filter cahaya biru hanya tersedia untuk x86_64, dilewati.",
       "up_to_date": "-> Filter cahaya biru Xenostium {version} sudah terpasang."

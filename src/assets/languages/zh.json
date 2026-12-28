@@ -20,7 +20,7 @@
         "uptime": "运行时间",
         "default_os": "Linux"
       },
-      "github_repo": "lenguyentrongnhan42-ops/xenostium"
+      "github_repo": "Im-hate-coding/xenostium"
     },
     "tabs": {
       "welcome": "欢迎",
@@ -3124,17 +3124,17 @@
     "audio": {
       "building": "此系统没有预编译的音频引擎，正在从源代码构建...",
       "checksum_failed": "音频引擎下载未通过校验和检查，已跳过。",
-      "download_failed": "无法下载 Xenostium 音频引擎，已跳过。您可以稍后从 github.com/lenguyentrongnhan42-ops/xenostium-audio 安装。",
+      "download_failed": "无法下载 Xenostium 音频引擎，已跳过。您可以稍后从 github.com/Im-hate-coding/xenostium-audio 安装。",
       "installed": "已安装 Xenostium 音频引擎 {version}",
-      "install_failed": "安装 Xenostium 音频引擎失败。在从 github.com/lenguyentrongnhan42-ops/xenostium-audio 安装之前，均衡器将无法使用。",
+      "install_failed": "安装 Xenostium 音频引擎失败。在从 github.com/Im-hate-coding/xenostium-audio 安装之前，均衡器将无法使用。",
       "installing": "正在安装 Xenostium 音频引擎...",
       "up_to_date": "-> Xenostium 音频引擎 {version} 已安装。"
     },
     "core": {
       "checksum_failed": "核心服务下载未通过校验和检查，已跳过。",
-      "download_failed": "无法下载 Xenostium 核心服务，已跳过。您可以稍后从 github.com/lenguyentrongnhan42-ops/xenostium-core 安装。",
+      "download_failed": "无法下载 Xenostium 核心服务，已跳过。您可以稍后从 github.com/Im-hate-coding/xenostium-core 安装。",
       "installed": "已安装 Xenostium 核心服务 {version}",
-      "install_failed": "安装 Xenostium 核心服务失败。在从 github.com/lenguyentrongnhan42-ops/xenostium-core 安装之前，系统使用情况、键盘锁定指示器和剪贴板将无法使用。",
+      "install_failed": "安装 Xenostium 核心服务失败。在从 github.com/Im-hate-coding/xenostium-core 安装之前，系统使用情况、键盘锁定指示器和剪贴板将无法使用。",
       "installing": "正在安装 Xenostium 核心服务...",
       "unsupported_arch": "预编译的核心服务包仅提供 x86_64 版本，已跳过。",
       "up_to_date": "-> Xenostium 核心服务 {version} 已安装。"
@@ -3149,9 +3149,9 @@
     },
     "gamma": {
       "checksum_failed": "蓝光过滤器下载未通过校验和检查，已跳过。",
-      "download_failed": "无法下载 Xenostium 蓝光过滤器，已跳过。您可以稍后从 github.com/lenguyentrongnhan42-ops/xenostium-gamma 安装。",
+      "download_failed": "无法下载 Xenostium 蓝光过滤器，已跳过。您可以稍后从 github.com/Im-hate-coding/xenostium-gamma 安装。",
       "installed": "已安装 Xenostium 蓝光过滤器 {version}",
-      "install_failed": "安装 Xenostium 蓝光过滤器失败。在从 github.com/lenguyentrongnhan42-ops/xenostium-gamma 安装之前，它将无法使用。",
+      "install_failed": "安装 Xenostium 蓝光过滤器失败。在从 github.com/Im-hate-coding/xenostium-gamma 安装之前，它将无法使用。",
       "installing": "正在安装 Xenostium 蓝光过滤器...",
       "unsupported_arch": "预编译的蓝光过滤器包仅提供 x86_64 版本，已跳过。",
       "up_to_date": "-> Xenostium 蓝光过滤器 {version} 已安装。"
