@@ -67,3 +67,8 @@ for i = 1, 10 do
   hl.bind(mainMod .. " + " .. key, hl.dsp.exec_cmd("serpantinum msg workspace " .. ws))
   hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.exec_cmd("serpantinum msg workspace " .. ws .. " move"))
 end
+
+-- Custom Screenshot Keybinds (Without Print key)
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("serpantinum screenshot"), { locked = true })
+hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd("serpantinum screenshot --edit"), { locked = true })
+hl.bind(mainMod .. " + SHIFT + A", hl.dsp.exec_cmd("serpantinum screenshot --full"), { locked = true })
