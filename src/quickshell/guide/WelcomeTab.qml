@@ -66,70 +66,28 @@ GuideTab {
         Item {
             id: logoContainer
             Layout.alignment: Qt.AlignHCenter
-            width: rootObj.s(240)
-            height: rootObj.s(240)
+            width: rootObj.s(210)
+            height: width
 
-            Item {
-                id: paddedMaskSource
+            Image {
+                id: welcomeLogo
                 anchors.fill: parent
+                source: "file://" + (Caching.serpantinumDir ? Caching.serpantinumDir : (rootObj && rootObj.appPaths ? rootObj.appPaths.serpantinumDir : "")) + "/assets/logo.svg"
+                sourceSize: Qt.size(512, 512)
+                mipmap: true
+                fillMode: Image.PreserveAspectFit
+                smooth: true
+                antialiasing: true
                 visible: false
-                layer.enabled: welcomeTabRoot.visible
-                layer.smooth: true
-                layer.samples: 4
-
-                Image {
-                    anchors.centerIn: parent
-                    width: rootObj.s(210)
-                    height: rootObj.s(210)
-                    source: "file://" + (Caching.serpantinumDir ? Caching.serpantinumDir : (rootObj && rootObj.appPaths ? rootObj.appPaths.serpantinumDir : "")) + "/assets/logo.svg"
-                    sourceSize: Qt.size(512, 512)
-                    mipmap: true
-                    fillMode: Image.PreserveAspectFit
-                    smooth: true
-                    antialiasing: true
-                }
-            }
-
-            Item {
-                id: logoColorBlock
-                anchors.fill: parent
-                visible: false
-                layer.enabled: welcomeTabRoot.visible
-                layer.smooth: true
-
-                Rectangle { anchors.fill: parent; color: ThemeBackend.text }
-
-                ShaderEffect {
-                    id: logoWaveCanvas
-                    anchors.fill: parent
-
-                    property real wavePhase: 0.0
-                    NumberAnimation on wavePhase {
-                        running: welcomeTabRoot.visible && welcomeTabRoot.logoFillLevel < 1.14
-                        loops: Animation.Infinite
-                        from: 0; to: Math.PI * 2; duration: 4500
-                    }
-
-                    property vector2d itemSize: Qt.vector2d(width, height)
-                    property real fillLevel: welcomeTabRoot.logoFillLevel
-                    property color baseColor: ThemeBackend.mauve
-                    property vector4d params: Qt.vector4d(rootObj.s(12), 0.0, 0.0, 0.0)
-
-                    fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/fluid/logo_water_wave.frag.qsb"
-                }
             }
 
             MultiEffect {
-                source: logoColorBlock
                 anchors.fill: parent
-                maskEnabled: true
-                maskSource: paddedMaskSource
+                source: welcomeLogo
+                brightness: 1.0
+                colorization: 1.0
+                colorizationColor: ThemeBackend.mauve
                 autoPaddingEnabled: false
-                shadowEnabled: true
-                shadowColor: ThemeBackend.mauve
-                shadowBlur: 1.0
-                shadowOpacity: 0.45
-                shadowVerticalOffset: 0
             }
         }
 
