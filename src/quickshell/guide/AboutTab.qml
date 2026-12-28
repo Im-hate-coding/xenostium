@@ -115,7 +115,7 @@ GuideTab {
 
                             Text {
                                 text: I18n.t("guide.about.version_by", {
-                                    version: (Updater.localVersion !== "..." ? Updater.localVersion : (rootObj.dotsVersion !== "Loading..." && rootObj.dotsVersion !== I18n.t("guide.about.loading") ? rootObj.dotsVersion : "2.0.0")),
+                                    version: "1.2.1",
                                     author: "@Im_hate_coding"
                                 })
                                 font.family: ThemeBackend.fontFamily
@@ -154,10 +154,10 @@ GuideTab {
                                 wrapMode: Text.WordWrap
                                 text: {
                                     if (Updater.state === "downloading") return I18n.t("updater.about.downloading") || "Downloading update…";
-                                    if (Updater.state === "ready") return I18n.t("updater.about.ready", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " is ready");
+                                    if (Updater.state === "ready") return I18n.t("updater.about.ready", { version: "1.2.1"}) || ("Version " + Updater.remoteVersion + " is ready");
                                     if (Updater.state === "needs_system") return I18n.t("updater.about.needs_system_title") || "Update needs your password";
                                     if (Updater.state === "error") return I18n.t("updater.about.failed_title") || "Update failed";
-                                    return I18n.t("updater.about.available", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " is available");
+                                    return I18n.t("updater.about.available", { version: "1.2.1"}) || ("Version " + Updater.remoteVersion + " is available");
                                 }
                                 font.family: ThemeBackend.fontFamily
                                 font.weight: Font.Bold
@@ -178,16 +178,16 @@ GuideTab {
                                     }
                                     if (Updater.state === "needs_system") {
                                         let reasonText = Updater.reasons.map(Updater.formatReason).join(", ");
-                                        let base = I18n.t("updater.about.needs_system_desc", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " needs administrator permission to finish installing.");
+                                        let base = I18n.t("updater.about.needs_system_desc", { version: "1.2.1"}) || ("Version " + Updater.remoteVersion + " needs administrator permission to finish installing.");
                                         return reasonText ? (base + " (" + reasonText + ")") : base;
                                     }
                                     if (Updater.state === "error") {
                                         return Updater.errorMessage || Updater.errorCode || I18n.t("updater.about.failed_generic") || "Could not complete the update.";
                                     }
                                     if (Updater.kind === "nix") {
-                                        return I18n.t("updater.about.external_nix", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " is available. Update your flake input to install it.");
+                                        return I18n.t("updater.about.external_nix", { version: "1.2.1"}) || ("Version " + Updater.remoteVersion + " is available. Update your flake input to install it.");
                                     }
-                                    return I18n.t("updater.about.external_package", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " is available. Update it through your package manager.");
+                                    return I18n.t("updater.about.external_package", { version: "1.2.1"}) || ("Version " + Updater.remoteVersion + " is available. Update it through your package manager.");
                                 }
                                 font.family: ThemeBackend.fontFamily
                                 font.pixelSize: rootObj.s(12)
@@ -396,7 +396,7 @@ GuideTab {
                         Text {
                             Layout.fillWidth: true
                             wrapMode: Text.WordWrap
-                            text: I18n.t("updater.about.rolled_back", { version: Updater.rolledBackFrom, old: Updater.rolledBackTo }) || ("Version " + Updater.rolledBackFrom + " didn't start, so Xenostium went back to " + Updater.rolledBackTo + ".")
+                            text: I18n.t("updater.about.rolled_back", { version: "1.2.1", old: Updater.rolledBackTo }) || ("Version " + Updater.rolledBackFrom + " didn't start, so Xenostium went back to " + Updater.rolledBackTo + ".")
                             font.family: ThemeBackend.fontFamily
                             font.pixelSize: rootObj.s(12)
                             color: ThemeBackend.text
