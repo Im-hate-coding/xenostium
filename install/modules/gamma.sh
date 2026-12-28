@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+UPSTREAM_SLUG="ilyamiro/serpantinum"
 
 GAMMA_REPO="ilyamiro/serpantinum-gamma"
 GAMMA_PREFIX="${SERPANTINUM_SYSTEM_PREFIX:-/usr/local}"

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+UPSTREAM_SLUG="ilyamiro/serpantinum"
 
 AUDIO_REPO="ilyamiro/serpantinum-audio"
 AUDIO_PREFIX="${SERPANTINUM_SYSTEM_PREFIX:-/usr/local}"

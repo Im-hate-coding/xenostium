@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+UPSTREAM_SLUG="ilyamiro/serpantinum"
 
 CORE_REPO="ilyamiro/serpantinum-core"
 CORE_PREFIX="${SERPANTINUM_SYSTEM_PREFIX:-/usr/local}"
