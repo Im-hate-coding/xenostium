@@ -1,20 +1,15 @@
 <svg xmlns="http://w3.org" viewBox="0 0 200 200" fill="none">
   <g transform="rotate(-18 100 100)">
-    <!-- Vòm kính UFO -->
     <path d="M68 88 C68 62, 132 62, 132 88" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
     <path d="M80 83 C82 71, 95 67, 104 68" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
-    <!-- Thân đĩa bay -->
     <ellipse cx="100" cy="96" rx="68" ry="20" stroke="#ffffff" stroke-width="7"/>
     <path d="M35 98 C58 112, 142 112, 165 98" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
-    <!-- Đèn trên thân UFO -->
     <circle cx="62" cy="96" r="4" fill="#ffffff"/>
     <circle cx="87" cy="101" r="4.5" fill="#ffffff"/>
     <circle cx="113" cy="101" r="4.5" fill="#ffffff"/>
     <circle cx="138" cy="96" r="4" fill="#ffffff"/>
-    <!-- Đế gầm UFO -->
     <path d="M74 114 C80 126, 120 126, 126 114" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
   </g>
-  <!-- Các ngôi sao 4 cánh xung quanh -->
   <path d="M150 38 L153 47 L162 50 L153 53 L150 62 L147 53 L138 50 L147 47 Z" fill="#ffffff"/>
   <path d="M168 62 L170 67 L175 69 L170 71 L168 76 L166 71 L161 69 L166 67 Z" fill="#ffffff"/>
   <path d="M44 66 L46 72 L52 74 L46 76 L44 82 L42 76 L36 74 L42 72 Z" fill="#ffffff"/>
