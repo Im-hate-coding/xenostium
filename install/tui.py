@@ -1521,7 +1521,7 @@ class InstallerTUI:
             gh_url = f"https://github.com/{self.state.repo_slug}"
             tg_url = "https://github.com/Im-hate-coding"
             tw_url = "https://twitter.com/ilyamirox"
-            rd_url = "https://reddit.com/u/ilyamiro1"
+            rd_url = "https://reddit.com/Xenostium"
             kf_url = "https://https://github.com"
 
             def lk(lbl, link_str):
@@ -1532,7 +1532,7 @@ class InstallerTUI:
             social_links = (
                 th.link(tw_url, "@Im_hate_coding", fg=th.c_accent_hi)
                 + th.style(" · ", fg=th.c_muted)
-                + th.link(rd_url, "u/ilyamiro1", fg=th.c_warn)
+                + th.link(rd_url, "Xenostium", fg=th.c_warn)
             )
             link_rows = [
                 lk(self.t("installer.ui.github").rstrip(":"), th.link(gh_url, truncate_plain(f"github.com/{self.state.repo_slug}", max(8, right_in - 13)), fg=th.c_success)),

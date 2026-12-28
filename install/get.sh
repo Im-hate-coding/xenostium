@@ -3,7 +3,7 @@ set -e
 
 main() {
     local slug="${REPO_SLUG:-Im-hate-coding/xenostium}"
-    local branch="${SERPANTINUM_BRANCH:-master}"
+    local branch="${SERPANTINUM_BRANCH:-main}"
     local dir
     dir="$(mktemp -d)"
     trap 'rm -rf "$dir"' EXIT
