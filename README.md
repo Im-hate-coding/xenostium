@@ -2,30 +2,51 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg" />
-    <img src="assets/logo.svg" alt="Xenostium Logo" width="160" />
+    <img src="assets/logo.svg" alt="Xenostium Logo" width="150" />
   </picture>
   <h1>🛸 Xenostium</h1>
-  <p>Custom Hyprland & Quickshell desktop environment and dotfiles for Arch Linux.</p>
+  <p><b>A sleek, custom-branded Hyprland & Quickshell desktop environment for Arch Linux.</b></p>
+
+  <p>
+    <img src="https://shields.io" alt="Arch Linux" />
+    <img src="https://shields.io" alt="Hyprland" />
+    <img src="https://shields.io" alt="Quickshell" />
+    <img src="https://shields.io" alt="License" />
+  </p>
+
   <br />
 
   <table>
     <tr>
       <td align="center"><b>🖥️ Desktop Overview</b></td>
-      <td align="center"><b>✨ Welcome Screen</b></td>
+      <td align="center"><b>✨ Welcome & Branding</b></td>
     </tr>
     <tr>
-      <td><img src="assets/preview.png" alt="Xenostium Desktop Preview" width="420" /></td>
-      <td><img src="assets/welcome.png" alt="Xenostium Welcome Screen" width="420" /></td>
+      <td><img src="assets/preview.png" alt="Xenostium Desktop Preview" width="430" /></td>
+      <td><img src="assets/welcome.png" alt="Xenostium Welcome Screen" width="430" /></td>
     </tr>
   </table>
 </div>
 
-## ✨ Features
-- **Window Manager:** Hyprland (Lua-based modular configuration)
-- **Desktop Shell:** Custom Quickshell UI with crisp vector branding
-- **Shortcuts:** Custom screenshot keybinds (`Super + Shift + S` / `A`) without needing a `Print` key
-- **Terminal & Info:** Kitty + Fish + Fastfetch with custom UFO artwork
-- **Input Method:** Fcitx5 + UniKey (Vietnamese VNI ready)
+---
+
+## ✨ Highlights & Features
+- **Modular Hyprland Config:** Clean Lua-based configuration structure for easy customization.
+- **Custom Quickshell UI:** Rebranded interface with crisp vector UFO artwork and adaptive theme colors.
+- **Smart Screenshots:** Built-in screen capture shortcuts designed for keyboards without a `Print` key.
+- **Terminal & Prompt:** Configured for **Kitty** / **Foot** + **Fish** + **Fastfetch** with custom UFO graphics.
+- **Vietnamese Input:** Pre-configured **Fcitx5 + UniKey** (VNI ready out of the box).
+
+## ⌨️ Essential Keybinds
+
+| Shortcut | Action |
+| :--- | :--- |
+| `Super + Enter` | Open Terminal (**Kitty**) |
+| `Super + H` | Open **Xenostium** Guide, Welcome & Settings |
+| `Super + Shift + S` | Capture selected region to clipboard & `~/Pictures` |
+| `Super + Shift + A` | Capture full screen to clipboard & `~/Pictures` |
+| `Super + L` | Lock screen |
+| `Super + 1..9` | Switch workspaces |
 
 ## 🚀 Quick Installation
 ```bash
@@ -38,4 +59,4 @@ cd ~/xenostium && ./install.sh
 - Rebranded, customized, and maintained by **`@Im_hate_coding`** ([Im-hate-coding](https://github.com/Im-hate-coding)).
 
 ## 📄 License
-Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see [LICENSE.md](LICENSE.md) for details.
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see the [LICENSE.md](LICENSE.md) file for details.
