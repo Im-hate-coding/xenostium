@@ -82,7 +82,8 @@ GuideTab {
                                 id: aboutLogo
                                 anchors.fill: parent
                                 source: "file://" + (Caching.serpantinumDir ? Caching.serpantinumDir : (rootObj && rootObj.appPaths ? rootObj.appPaths.serpantinumDir : "")) + "/assets/logo-transparent.png"
-                                sourceSize: Qt.size(Math.ceil(rootObj.s(160) * Screen.devicePixelRatio), Math.ceil(rootObj.s(160) * Screen.devicePixelRatio))
+                                sourceSize: Qt.size(512, 512)
+                                mipmap: true
                                 fillMode: Image.PreserveAspectFit
                                 smooth: true
                                 antialiasing: true
