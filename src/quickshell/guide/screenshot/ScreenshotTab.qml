@@ -12,7 +12,7 @@ import "OcrLanguages.js" as OcrLanguages
 GuideTab {
     id: screenshotTabRoot
 
-    readonly property string scriptPath: Caching.serpantinumDir + "/scripts/ocr_langs.sh"
+    readonly property string scriptPath: (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/ocr_langs.sh"
     primaryFlickable: languageList
 
     ConfigSection {

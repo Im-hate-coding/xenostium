@@ -212,7 +212,7 @@ Item {
             property vector4d j46
             property vector4d j47
 
-            fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/widgets/snake.frag.qsb"
+            fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/widgets/snake.frag.qsb"
         }
     }
 }

@@ -248,7 +248,7 @@ PanelWindow {
                         Image {
                             id: rawSvgImage
                             anchors.fill: parent
-                            source: "file://" + Caching.serpantinumDir + "/assets/logo-transparent.png"
+                            source: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/logo-transparent.png"
                             sourceSize: Qt.size(1024, 1024)
                             fillMode: Image.PreserveAspectFit
                             antialiasing: true

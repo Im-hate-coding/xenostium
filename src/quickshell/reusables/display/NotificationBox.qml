@@ -257,7 +257,7 @@ Item {
                                 cornerRadius: root.s(0)
                                 imageRadius: root.s(0)
                                 readonly property string defaultGif: Festive.decorations ? "pushy-christmas.gif" : "pushy.gif"
-                                source: root.emptyGraphicPath !== "" ? ("file://" + root.emptyGraphicPath) : (Caching.serpantinumDir ? ("file://" + Caching.serpantinumDir + "/assets/" + defaultGif) : Qt.resolvedUrl("../../../assets/" + defaultGif))
+                                source: root.emptyGraphicPath !== "" ? ("file://" + root.emptyGraphicPath) : ((Quickshell.env("HOME") + "/.local/share/xenostium/src") ? ("file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/" + defaultGif) : Qt.resolvedUrl("../../../assets/" + defaultGif))
                                 isGif: root.emptyGraphicPath === ""
                                 playing: true
                                 fillMode: Image.PreserveAspectFit

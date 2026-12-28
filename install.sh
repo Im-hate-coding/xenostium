@@ -5,6 +5,7 @@ cd "$SCRIPT_DIR"
 
 echo "🛸 Đang cài đặt độc lập Xenostium..."
 
+# 1. Cài đặt toàn bộ gói hệ thống, font, bộ gõ và thư viện đồ họa Qt6
 sudo pacman -Syu --needed --noconfirm \
     hyprland kitty fish fastfetch starship \
     grim slurp wl-clipboard brightnessctl playerctl \
@@ -14,6 +15,7 @@ sudo pacman -Syu --needed --noconfirm \
     python-pillow imagemagick jq socat \
     fcitx5 fcitx5-unikey fcitx5-configtool
 
+# 2. Cài đặt Quickshell (nếu máy chưa có)
 if ! command -v quickshell &> /dev/null; then
     if command -v paru &> /dev/null; then
         paru -S --needed --noconfirm quickshell-git
@@ -28,25 +30,20 @@ if ! command -v quickshell &> /dev/null; then
     fi
 fi
 
-mkdir -p ~/.local/bin ~/.config
+# 3. Cài đặt các file thực thi lõi & cấu hình
+mkdir -p ~/.local/bin ~/.config ~/.local/share/xenostium/src
 cp -rf bin/* ~/.local/bin/ 2>/dev/null || true
 chmod +x ~/.local/bin/* 2>/dev/null || true
 fish -c "fish_add_path ~/.local/bin" 2>/dev/null || true
 
 cp -rf .config/* ~/.config/
+cp -rf src/* ~/.local/share/xenostium/src/
 
-VER_NAME="xenostium-1.0.0"
-BASE_SHARE="$HOME/.local/share/serpantinum"
-STANDALONE_DIR="$BASE_SHARE/versions/$VER_NAME"
-mkdir -p "$STANDALONE_DIR/src"
-cp -rf src/* "$STANDALONE_DIR/src/"
-echo "$VER_NAME" > "$BASE_SHARE/current"
-echo "$VER_NAME" > "$BASE_SHARE/current_version"
-ln -sfn "$STANDALONE_DIR" "$BASE_SHARE/active"
-
-# Chạy trực tiếp bằng Quickshell độc lập
-sed -i 's|serpantinum launch start|quickshell -p ~/.local/share/serpantinum/versions/xenostium-1.0.0/src/quickshell/Shell.qml|g' ~/.config/hypr/config/autostart.lua
+# 4. Cấu hình Hyprland tự động khởi chạy giao diện Xenostium độc lập
+sed -i 's|serpantinum launch start|quickshell -p ~/.local/share/xenostium/src/quickshell/Shell.qml|g' ~/.config/hypr/config/autostart.lua
+sed -i 's|quickshell -p [^"]*|quickshell -p ~/.local/share/xenostium/src/quickshell/Shell.qml|g' ~/.config/hypr/config/autostart.lua
 
 rm -rf ~/.cache/quickshell/*
 hyprctl reload 2>/dev/null || true
-echo "✅ Hoàn tất cài đặt Xenostium!"
+
+echo "✅ Cài đặt Xenostium hoàn tất! Khởi động lại Hyprland (hoặc reboot) để trải nghiệm."

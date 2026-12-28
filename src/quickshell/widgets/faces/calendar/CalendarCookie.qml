@@ -18,6 +18,6 @@ Item {
         property vector4d cfg1: cookie.shape
         property vector4d cfg2: cookie.shape
         property vector4d params: Qt.vector4d(0, 0, 0, 0)
-        fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/ui/loader_blob.frag.qsb"
+        fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/ui/loader_blob.frag.qsb"
     }
 }

@@ -8,8 +8,8 @@ Item {
     id: root
 
     readonly property string serpantinumDir: {
-        if (Caching.serpantinumDir) {
-            return Caching.serpantinumDir;
+        if ((Quickshell.env("HOME") + "/.local/share/xenostium/src")) {
+            return (Quickshell.env("HOME") + "/.local/share/xenostium/src");
         }
         return "";
     }

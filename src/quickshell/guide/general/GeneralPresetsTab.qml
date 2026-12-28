@@ -133,7 +133,7 @@ GuideTab {
     }
 
     readonly property string presetsDir: Caching.stateDir + "/presets"
-    readonly property string systemAssetsDir: Caching.serpantinumDir ? (Caching.serpantinumDir + "/assets") : (Caching.qsDir ? (Caching.qsDir + "/../assets") : "")
+    readonly property string systemAssetsDir: (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets") : (Caching.qsDir ? (Caching.qsDir + "/../assets") : "")
     readonly property string systemPresetsDir: systemAssetsDir !== "" ? (systemAssetsDir + "/presets") : ""
     readonly property string widgetsDir: Caching.stateDir + "/widgets"
 

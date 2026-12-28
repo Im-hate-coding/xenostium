@@ -198,7 +198,7 @@ Item {
             property color indicatorColor: root.indicatorColor
             property vector4d params: Qt.vector4d(0.0, 0.0, 0.0, 0.0)
 
-            fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/gauges/clock_second_arc.frag.qsb"
+            fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/gauges/clock_second_arc.frag.qsb"
         }
 
         Item {

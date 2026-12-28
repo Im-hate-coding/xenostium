@@ -50,6 +50,6 @@ Item {
         property real flakeAlpha: decor.wideFactor > 0.01 ? 0.16 * decor.wideFactor : 0
         property color snowColor: Festive.snow
 
-        fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/effects/festive_snow.frag.qsb"
+        fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/effects/festive_snow.frag.qsb"
     }
 }

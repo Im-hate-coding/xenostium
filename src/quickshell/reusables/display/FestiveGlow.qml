@@ -13,5 +13,5 @@ ShaderEffect {
     property real pulseMin: 1
     property real pulseMax: 1
 
-    fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/effects/festive_glow.frag.qsb"
+    fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/effects/festive_glow.frag.qsb"
 }

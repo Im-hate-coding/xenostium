@@ -258,7 +258,7 @@ Item {
                     property color fillColor: slotGlass.active ? Qt.alpha(wsSlot.currentColor, 0) : wsSlot.currentColor
                     property color rimColor: ThemeBackend.text
 
-                    fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/widgets/workspace_morph.frag.qsb"
+                    fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/widgets/workspace_morph.frag.qsb"
                 }
 
                 Component.onCompleted: {

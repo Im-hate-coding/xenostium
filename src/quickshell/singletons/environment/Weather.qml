@@ -115,7 +115,7 @@ Item {
     }
 
     function refresh(showLoader) {
-        if (!Caching.serpantinumDir) return;
+        if (!(Quickshell.env("HOME") + "/.local/share/xenostium/src")) return;
         let shouldShowLoader = showLoader !== undefined ? !!showLoader : true;
         root._forceFetchMode = shouldShowLoader;
         if (shouldShowLoader) {
@@ -203,15 +203,15 @@ Item {
     Process {
         id: fetchProcess
         command: {
-            if (!Caching.serpantinumDir) return [];
+            if (!(Quickshell.env("HOME") + "/.local/share/xenostium/src")) return [];
             let locObj = root.activeLocation || {};
             let locJson = JSON.stringify(locObj);
             let curUnit = root.unit || "metric";
             if (root._forceFetchMode) {
                 let cacheFile = (Caching.getCacheDir("weather") || (Caching.cacheDir + "/weather")) + "/weather.json";
-                return ["bash", "-c", "\"$1\" --getdata --location \"$2\" --unit \"$3\" && cat \"$4\"", "_", Caching.serpantinumDir + "/scripts/weather.sh", locJson, curUnit, cacheFile];
+                return ["bash", "-c", "\"$1\" --getdata --location \"$2\" --unit \"$3\" && cat \"$4\"", "_", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/weather.sh", locJson, curUnit, cacheFile];
             }
-            return [Caching.serpantinumDir + "/scripts/weather.sh", "--json", "--location", locJson, "--unit", curUnit];
+            return [(Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/weather.sh", "--json", "--location", locJson, "--unit", curUnit];
         }
         stdout: StdioCollector {
             id: fetchOut

@@ -8,8 +8,8 @@ Item {
     id: root
 
     readonly property string i18nDir: {
-        if (Caching.serpantinumDir && Caching.serpantinumDir.length > 0) {
-            return Caching.serpantinumDir + "/assets/languages";
+        if ((Quickshell.env("HOME") + "/.local/share/xenostium/src") && (Quickshell.env("HOME") + "/.local/share/xenostium/src").length > 0) {
+            return (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/languages";
         }
         return Qt.resolvedUrl("../../../assets/languages").toString().replace(/^file:\/\//, "");
     }

@@ -306,7 +306,7 @@ RowLayout {
                         Sounds.stopSfx(actionCapsule.chargingSoundHandle);
                         actionCapsule.chargingSoundHandle = -1;
                     }
-                    Quickshell.execDetached(["bash", Caching.serpantinumDir + "/" + script]);
+                    Quickshell.execDetached(["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/" + script]);
 
                     actionCapsule.fillLevel = 0.0;
                     actionCapsule.triggered = false;

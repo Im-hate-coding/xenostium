@@ -9,7 +9,7 @@ Item {
 
     readonly property string release: "2.8.0"
 
-    readonly property string helperScript: Caching.serpantinumDir + "/scripts/whats_new.sh"
+    readonly property string helperScript: (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/whats_new.sh"
 
     property bool isOpen: false
     property string previousVersion: ""

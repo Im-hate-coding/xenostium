@@ -255,7 +255,7 @@ Singleton {
             _rediscover = true;
             return;
         }
-        discoverProc.command = ["bash", Util.localPath(Qt.resolvedUrl("discover.sh")), Caching.serpantinumDir ? Caching.serpantinumDir + "/plugins" : "", Caching.pluginsDir, Caching.pluginsLock, Caching.pluginsNixLock, Caching.pluginRegistryCache, Caching.logDir + "/plugins", Caching.pluginDataRoot, Caching.pluginCacheRoot, Caching.pluginRunRoot];
+        discoverProc.command = ["bash", Util.localPath(Qt.resolvedUrl("discover.sh")), (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/plugins" : "", Caching.pluginsDir, Caching.pluginsLock, Caching.pluginsNixLock, Caching.pluginRegistryCache, Caching.logDir + "/plugins", Caching.pluginDataRoot, Caching.pluginCacheRoot, Caching.pluginRunRoot];
         discoverProc.running = true;
     }
 
@@ -1350,7 +1350,7 @@ Singleton {
 
     FileView {
         id: versionFile
-        path: Caching.serpantinumDir ? Caching.serpantinumDir + "/version.txt" : ""
+        path: (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/version.txt" : ""
         printErrors: false
         onLoaded: {
             try { root._version = String(text()).trim(); } catch (e) { root._version = ""; }

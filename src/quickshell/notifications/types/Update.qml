@@ -25,7 +25,7 @@ Notification {
                 }
             }
         }
-        Quickshell.execDetached(["bash", Caching.serpantinumDir + "/scripts/settings.sh", "open", "about"]);
+        Quickshell.execDetached(["bash", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/settings.sh", "open", "about"]);
         doClose();
     }
 

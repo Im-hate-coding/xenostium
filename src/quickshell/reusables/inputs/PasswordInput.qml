@@ -809,7 +809,7 @@ FocusScope {
                         property color fillColor: root.textColor
                         property color rimColor: root.textColor
 
-                        fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/widgets/workspace_morph.frag.qsb"
+                        fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/widgets/workspace_morph.frag.qsb"
                     }
 
                     Text {

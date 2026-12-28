@@ -128,7 +128,7 @@ GuideTab {
             let p = String(paths[k] || "");
             if (/\.(png|jpe?g|webp|bmp)$/i.test(p)) return p;
         }
-        return Caching.serpantinumDir ? Caching.serpantinumDir + "/assets/logo-transparent.png" : "";
+        return (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/logo-transparent.png" : "";
     }
 
     onVisibleChanged: if (!visible) notifCfg.flush()

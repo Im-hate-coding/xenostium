@@ -2353,7 +2353,7 @@ ShellOverlayWindow {
     function performQrScan() {
         Quickshell.execDetached(["rm", "-f", Caching.getRunDir("screenshot") + "/qr_result"]);
         root.isScanningQr = true; root.showQrPopup = false; qrModel.clear();
-        let cmd = ["bash", `${Caching.serpantinumDir}/scripts/screenshot.sh`, "--geometry", root.geometryString, "--scan-qr"].concat(root.frozenSourceArgs());
+        let cmd = ["bash", `${(Quickshell.env("HOME") + "/.local/share/xenostium/src")}/scripts/screenshot.sh`, "--geometry", root.geometryString, "--scan-qr"].concat(root.frozenSourceArgs());
         Quickshell.execDetached(cmd);
         qrWaitTimer.start();
     }   
@@ -2381,7 +2381,7 @@ ShellOverlayWindow {
     function handleColorPicked(formatted, hex, rgb, hsl, r, g, b, keepOpen) {
         let args = [
             "bash",
-            `${Caching.serpantinumDir}/scripts/screenshot.sh`,
+            `${(Quickshell.env("HOME") + "/.local/share/xenostium/src")}/scripts/screenshot.sh`,
             "--copy-color", formatted,
             "--color-hex", hex,
             "--color-rgb", rgb,
@@ -2398,7 +2398,7 @@ ShellOverlayWindow {
     }
 
     function performOcr() {
-        let cmd = ["bash", `${Caching.serpantinumDir}/scripts/screenshot.sh`, "--geometry", root.geometryString, "--ocr"];
+        let cmd = ["bash", `${(Quickshell.env("HOME") + "/.local/share/xenostium/src")}/scripts/screenshot.sh`, "--geometry", root.geometryString, "--ocr"];
         let useFrozen = root.frozenSourceArgs().length > 0;
         if (useFrozen) {
             cmd = cmd.concat(root.frozenSourceArgs());
@@ -2441,7 +2441,7 @@ ShellOverlayWindow {
                 console.warn("Screenshot: could not save the annotated image to " + target);
                 return;
             }
-            Quickshell.execDetached(["bash", `${Caching.serpantinumDir}/scripts/screenshot.sh`, "--geometry", root.geometryString, "--source", target]);
+            Quickshell.execDetached(["bash", `${(Quickshell.env("HOME") + "/.local/share/xenostium/src")}/scripts/screenshot.sh`, "--geometry", root.geometryString, "--source", target]);
             root.animateChanges = false;
             root.deactivate();
         });
@@ -2455,7 +2455,7 @@ ShellOverlayWindow {
             return;
         }
         root.flushAudioPrefs();
-        let cmd = ["bash", `${Caching.serpantinumDir}/scripts/screenshot.sh`, "--geometry", root.geometryString];
+        let cmd = ["bash", `${(Quickshell.env("HOME") + "/.local/share/xenostium/src")}/scripts/screenshot.sh`, "--geometry", root.geometryString];
         let useFrozen = !isRecord && root.frozenSourceArgs().length > 0;
         if (useFrozen) {
             cmd = cmd.concat(root.frozenSourceArgs());

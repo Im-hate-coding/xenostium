@@ -74,7 +74,7 @@ RefCountedService {
 
     JsonStreamProcess {
         active: root.active
-        command: ["python3", Caching.serpantinumDir + "/scripts/system/camera_watch.py"]
+        command: ["python3", (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/system/camera_watch.py"]
         onMessage: json => root.cameraProcesses = JSON.parse(json)
     }
 

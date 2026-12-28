@@ -35,14 +35,14 @@ Singleton {
     property bool _started: false
     property string _lastNotifiedKey: ""
 
-    readonly property string engineScript: Caching.serpantinumDir
-        ? (Caching.serpantinumDir + "/scripts/update/engine.py")
+    readonly property string engineScript: (Quickshell.env("HOME") + "/.local/share/xenostium/src")
+        ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/update/engine.py")
         : ""
-    readonly property string terminalScript: Caching.serpantinumDir
-        ? (Caching.serpantinumDir + "/scripts/update/open_terminal.sh")
+    readonly property string terminalScript: (Quickshell.env("HOME") + "/.local/share/xenostium/src")
+        ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/scripts/update/open_terminal.sh")
         : ""
-    readonly property string cliPath: Caching.serpantinumDir
-        ? (Caching.serpantinumDir + "/../bin/serpantinum")
+    readonly property string cliPath: (Quickshell.env("HOME") + "/.local/share/xenostium/src")
+        ? ((Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/../bin/serpantinum")
         : "serpantinum"
     readonly property string updateStateDir: (Caching.stateDir + "/update")
     readonly property int checkIntervalMs: {
@@ -97,7 +97,7 @@ Singleton {
     }
 
     function _openAboutTab() {
-        let serpDir = Caching.serpantinumDir ? Caching.serpantinumDir : "";
+        let serpDir = (Quickshell.env("HOME") + "/.local/share/xenostium/src") ? (Quickshell.env("HOME") + "/.local/share/xenostium/src") : "";
         if (serpDir) {
             Quickshell.execDetached(["bash", "-c", "[ -f \"$1/scripts/settings.sh\" ] && exec bash \"$1/scripts/settings.sh\" open about", "_", serpDir]);
         }
@@ -357,7 +357,7 @@ Singleton {
 
     FileView {
         id: pkgVersionFileView
-        path: (Caching.serpantinumDir ? Caching.serpantinumDir : "") + "/version.txt"
+        path: ((Quickshell.env("HOME") + "/.local/share/xenostium/src") ? (Quickshell.env("HOME") + "/.local/share/xenostium/src") : "") + "/version.txt"
         onFileChanged: pkgVersionFileView.reload()
         onLoaded: {
             let content = this.text();

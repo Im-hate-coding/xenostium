@@ -215,7 +215,7 @@ BarPillFaceBase {
                         property color accentColor: volCircle.hovered ? Qt.lighter(volCircle.ringColor, 1.15) : volCircle.ringColor
                         property vector4d params: Qt.vector4d(root.s(0.9), 0.0, 0.0, 0.0)
 
-                        fragmentShader: "file://" + Caching.serpantinumDir + "/assets/shaders/gauges/circular_wave_gauge.frag.qsb"
+                        fragmentShader: "file://" + (Quickshell.env("HOME") + "/.local/share/xenostium/src") + "/assets/shaders/gauges/circular_wave_gauge.frag.qsb"
                     }
 
                     Text {
