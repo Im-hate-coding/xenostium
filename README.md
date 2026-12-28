@@ -1,24 +1,27 @@
 <div align="center">
-  <img src="assets/logo.jpg" alt="Xenostium Logo" width="180" />
+  <img src="assets/logo.jpg" alt="Xenostium Logo" width="160" />
   <h1>🛸 Xenostium</h1>
-  <p>Custom Hyprland & Quickshell desktop shell and dotfiles for Arch Linux.</p>
+  <p>Custom Hyprland & Quickshell desktop environment and dotfiles for Arch Linux.</p>
+  <br />
+  <img src="assets/preview.png" alt="Xenostium Desktop Preview" width="850" />
 </div>
 
 ## ✨ Features
-- **Compositor:** Hyprland (Lua-based configuration)
-- **Shell & Bar:** Quickshell (Material 3 / Dynamic theming)
-- **Input Method:** Fcitx5 + UniKey (VNI ready)
-- **Terminal & Prompt:** Kitty / Foot + Fish + Starship
+- **Window Manager:** Hyprland (Lua-based modular configuration)
+- **Desktop Shell:** Custom Quickshell UI with crisp vector branding
+- **Shortcuts:** Custom screenshot keybinds (`Super + Shift + S` / `A`) without needing a `Print` key
+- **Terminal & Info:** Kitty + Fish + Fastfetch with custom UFO artwork
+- **Input Method:** Fcitx5 + UniKey (Vietnamese VNI ready)
 
-## 🚀 Installation
+## 🚀 Quick Installation
 ```bash
 git clone https://github.com/Im-hate-coding/xenostium.git ~/xenostium
-cd ~/xenostium && chmod +x install.sh && ./install.sh
+cd ~/xenostium && ./install.sh
 ```
 
 ## 🙏 Credits & Attribution
 - Forked and customized from **[Serpantinum](https://github.com/ilyamiro/serpantinum)** created by **Illia Miroshnichenko (`@ilyamiro`)**.
-- Custom Xenostium branding, UFO artwork, and Arch Linux configurations by **`@Im_hate_coding`** (`Im-hate-coding`).
+- Rebranded, customized, and maintained by **`@Im_hate_coding`** ([Im-hate-coding](https://github.com/Im-hate-coding)).
 
 ## 📄 License
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see the [LICENSE.md](LICENSE.md) file for details.
+Licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see [LICENSE.md](LICENSE.md) for details.
