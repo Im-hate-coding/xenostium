@@ -114,10 +114,6 @@ GuideTab {
                             }
 
                             Text {
-                                horizontalAlignment: Text.AlignHCenter
-                                Layout.fillWidth: true
-                                horizontalAlignment: Text.AlignHCenter
-                                Layout.fillWidth: true
                                 text: I18n.t("guide.about.version_by", {
                                     version: (Updater.localVersion !== "..." ? Updater.localVersion : (rootObj.dotsVersion !== "Loading..." && rootObj.dotsVersion !== I18n.t("guide.about.loading") ? rootObj.dotsVersion : "2.0.0")),
                                     author: "@Im_hate_coding"
