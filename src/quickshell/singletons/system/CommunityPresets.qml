@@ -25,8 +25,8 @@ Item {
 
     readonly property var urlPrefixes: {
         let list = [
-            "https://raw.githubusercontent.com/Im-hate-coding/xenostium-presets/",
-            "https://github.com/Im-hate-coding/xenostium-presets/releases/download/"
+            "https://raw.githubusercontent.com/ilyamiro/serpantinum-presets/",
+            "https://github.com/ilyamiro/serpantinum-presets/releases/download/"
         ];
         if (root.devApi) list.push(root.apiBase + "/dev-files/");
         return list;
@@ -119,7 +119,7 @@ Item {
     function notifyMissing(plugins) {
         if (plugins.length === 0) return;
         SysNotif.send({
-            app: "Xenostium",
+            app: "Serpantinum",
             title: I18n.t("guide.general.presets.missing_plugins.title", "Some plugins are missing"),
             body: I18n.t("guide.general.presets.missing_plugins.body", { names: plugins.map(p => p.name).join(", ") }),
             icon: "dialog-information"
@@ -717,7 +717,7 @@ Item {
 
     function notifyShareFailed() {
         SysNotif.send({
-            app: "Xenostium",
+            app: "Serpantinum",
             title: I18n.t("guide.general.presets.share.failed", "Could not export preset"),
             icon: "dialog-error",
             urgency: "critical"
@@ -784,7 +784,7 @@ Item {
         }
         if (imageCount > root.maxSharedImages) {
             SysNotif.send({
-                app: "Xenostium",
+                app: "Serpantinum",
                 title: I18n.t("guide.general.presets.share.failed", "Could not export preset"),
                 body: I18n.t("guide.general.presets.share.too_many_images", { max: root.maxSharedImages, count: imageCount }),
                 icon: "dialog-error",
@@ -1030,7 +1030,7 @@ Item {
         + "fi\n"
         + "if ! { grep -qxF -- \"$want\" \"$f\" && grep -qxF -- \"$types\" \"$f\"; } 2>/dev/null; then\n"
         + "    mkdir -p \"$(dirname \"$f\")\" || exit 1\n"
-        + "    printf '[Desktop Entry]\\nType=Application\\nName=Xenostium\\nNoDisplay=true\\nTerminal=false\\n%s\\n%s\\n' \"$want\" \"$types\" > \"$f\" || exit 1\n"
+        + "    printf '[Desktop Entry]\\nType=Application\\nName=Serpantinum\\nNoDisplay=true\\nTerminal=false\\n%s\\n%s\\n' \"$want\" \"$types\" > \"$f\" || exit 1\n"
         + "fi\n"
         + "apps=\"${XDG_CONFIG_HOME:-$HOME/.config}/mimeapps.list\"\n"
         + "for t in x-scheme-handler/serpantinum application/x-serpantinum-preset; do\n"
@@ -1068,7 +1068,7 @@ Item {
     readonly property string presetMimeXml: "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
         + "<mime-info xmlns=\"http://www.freedesktop.org/standards/shared-mime-info\">\n"
         + "  <mime-type type=\"application/x-serpantinum-preset\">\n"
-        + "    <comment>Xenostium preset</comment>\n"
+        + "    <comment>Serpantinum preset</comment>\n"
         + "    <sub-class-of type=\"application/zip\"/>\n"
         + "    <glob pattern=\"*.serp.zip\" weight=\"60\"/>\n"
         + "  </mime-type>\n"
@@ -1369,14 +1369,14 @@ Item {
                 let path = this.text.trim();
                 if (path === "") return;
                 SysNotif.send({
-                    app: "Xenostium",
+                    app: "Serpantinum",
                     title: I18n.t("guide.general.presets.share.done", "Preset exported"),
                     body: I18n.t("guide.general.presets.share.saved", { path: path }),
                     icon: "document-save"
                 });
                 if (root.shareLeftOut !== "") {
                     SysNotif.send({
-                        app: "Xenostium",
+                        app: "Serpantinum",
                         title: I18n.t("guide.general.presets.share.left_out.title", "Some plugins were left out"),
                         body: I18n.t("guide.general.presets.share.left_out.body", { names: root.shareLeftOut }),
                         icon: "dialog-information"

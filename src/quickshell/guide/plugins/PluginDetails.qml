@@ -226,7 +226,7 @@ Rectangle {
             icon: "󰀦"
             iconTextColor: ThemeBackend.peach
             title: I18n.t("guide.plugins.badge.unchecked", "Unchecked")
-            description: I18n.t("guide.plugins.unchecked_notice", "Not checked by Xenostium. It can only be updated from the terminal") + ": serpantinum plugin update " + root.pluginId
+            description: I18n.t("guide.plugins.unchecked_notice", "Not checked by Serpantinum. It can only be updated from the terminal") + ": serpantinum plugin update " + root.pluginId
         }
 
         SectionHeader {

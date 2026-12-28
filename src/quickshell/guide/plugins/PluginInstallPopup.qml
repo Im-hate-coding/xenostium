@@ -200,7 +200,7 @@ ShellOverlayWindow {
                 text: [
                     popup.pluginVersion !== "" ? "v" + popup.pluginVersion : "",
                     popup.pluginAuthors,
-                    popup.detail ? I18n.t("guide.plugins.popup.checked", "Checked by Xenostium") : "",
+                    popup.detail ? I18n.t("guide.plugins.popup.checked", "Checked by Serpantinum") : "",
                     popup.shortCommit
                 ].filter(part => part !== "").join("  •  ")
                 color: ThemeBackend.subtext0

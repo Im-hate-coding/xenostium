@@ -10,8 +10,8 @@
   },
   "templates": [
     {
-      "input": "Xenostium.colorscheme",
-      "output": "$XDG_DATA_HOME/konsole/Xenostium.colorscheme"
+      "input": "Serpantinum.colorscheme",
+      "output": "$XDG_DATA_HOME/konsole/Serpantinum.colorscheme"
     }
   ]
 }

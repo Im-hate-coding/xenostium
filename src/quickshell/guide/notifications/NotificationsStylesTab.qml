@@ -205,7 +205,7 @@ GuideTab {
                     sampleModel: ({
                         summary: I18n.t("guide.notifications.style.preview_summary", "New message"),
                         body: I18n.t("guide.notifications.style.preview_body", "Let's grab a coffee later today"),
-                        appName: "Xenostium",
+                        appName: "Serpantinum",
                         urgency: 1,
                         timestamp: Date.now(),
                         read: true
@@ -296,11 +296,11 @@ GuideTab {
                     searchKeywords: "notifications style update upgrade new version look appearance material christmas"
                     icon: "󰚰"
                     title: I18n.t("guide.notifications.style.update.title", "Update notifications")
-                    description: I18n.t("guide.notifications.style.update.desc", "Choose the look of Xenostium update notices")
+                    description: I18n.t("guide.notifications.style.update.desc", "Choose the look of Serpantinum update notices")
                     sampleModel: ({
                         summary: I18n.t("guide.notifications.style.preview_update_summary", "Update available"),
-                        body: I18n.t("guide.notifications.style.preview_update_body", "A new version of Xenostium is ready"),
-                        appName: "Xenostium updater",
+                        body: I18n.t("guide.notifications.style.preview_update_body", "A new version of Serpantinum is ready"),
+                        appName: "Serpantinum updater",
                         urgency: 1,
                         timestamp: Date.now(),
                         read: true

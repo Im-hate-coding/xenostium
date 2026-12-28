@@ -7,7 +7,7 @@ import "../../"
 Item {
     id: root
 
-    readonly property string endpoint: "https://dots-telemetry.Im_hate_coding-work.workers.dev/ping"
+    readonly property string endpoint: "https://dots-telemetry.ilyamiro-work.workers.dev/ping"
     readonly property bool enabled: Config.dataReady && Config.getSetting("general.dailyPing", true) !== false
     property string lastPingDay: ""
     property bool stateLoaded: false

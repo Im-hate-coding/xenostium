@@ -11,7 +11,7 @@ Notification {
     styleType: "update"
 
     fullSummary: model ? (model.summary || "Update Available") : "Update Available"
-    fullBody: model && model.body !== "" ? model.body : "A new version of Xenostium is available."
+    fullBody: model && model.body !== "" ? model.body : "A new version of Serpantinum is available."
     accentColor: ThemeBackend.green
     overrideClick: true
 
@@ -53,7 +53,7 @@ Notification {
         Text {
             Layout.fillWidth: true
             horizontalAlignment: I18n.textAlignment
-            text: model ? (model.displayName || model.appName || "Xenostium Updater") : "Xenostium Updater"
+            text: model ? (model.displayName || model.appName || "Serpantinum Updater") : "Serpantinum Updater"
             textFormat: Text.PlainText
             font.family: ThemeBackend.fontFamily
             font.weight: Font.Bold

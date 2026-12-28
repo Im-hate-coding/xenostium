@@ -1,10 +1,10 @@
 {
   "guide": {
     "about": {
-      "title": "Xenostium",
+      "title": "Serpantinum",
       "loading": "載入中...",
       "unknown": "未知",
-      "version_by": "{author}",
+      "version_by": "v{version} • 由 {author} 製作",
       "hardware": {
         "device_name": "裝置名稱",
         "processor": "處理器",
@@ -20,7 +20,7 @@
         "uptime": "開機時間",
         "default_os": "Linux"
       },
-      "github_repo": "Im_hate_coding/serpantinum"
+      "github_repo": "ilyamiro/serpantinum"
     },
     "tabs": {
       "welcome": "歡迎",
@@ -183,14 +183,14 @@
         },
         "update": {
           "title": "更新通知",
-          "desc": "選擇 Xenostium 更新通知的外觀"
+          "desc": "選擇 Serpantinum 更新通知的外觀"
         },
         "preview_weather_summary": "即將有大雨",
         "preview_weather_body": "大約 20 分鐘後開始下雨",
         "preview_battery_summary": "電量不足",
         "preview_battery_body": "剩餘 15%",
         "preview_update_summary": "有可用更新",
-        "preview_update_body": "Xenostium 新版本已就緒",
+        "preview_update_body": "Serpantinum 新版本已就緒",
         "tab": {
           "default": "一般",
           "screenshot": "截圖",
@@ -1053,7 +1053,7 @@
     "theme": {
       "font": {
         "title": "字型",
-        "desc": "選擇 Xenostium 使用的預設字型",
+        "desc": "選擇 Serpantinum 使用的預設字型",
         "select": "選取..."
       },
       "radius": {
@@ -1207,13 +1207,13 @@
           "failed": "無法更新設定：{line}"
         },
         "hint": {
-          "select_in_app": "在應用程式設定中選擇 Xenostium 主題",
+          "select_in_app": "在應用程式設定中選擇 Serpantinum 主題",
           "restart": "重新啟動已開啟的視窗以查看新顏色",
           "neovim": "執行 :colorscheme serpantinum 以使用",
           "helix": "在已開啟的編輯器中執行 :config-reload 以查看新顏色",
           "fastfetch": "執行 fastfetch -c serpantinum 以使用",
-          "spicetify": "執行 spicetify config current_theme Xenostium，然後執行 spicetify apply",
-          "discord": "在用戶端的主題設定中啟用 Xenostium",
+          "spicetify": "執行 spicetify config current_theme Serpantinum，然後執行 spicetify apply",
+          "discord": "在用戶端的主題設定中啟用 Serpantinum",
           "emacs": "執行 M-x load-theme serpantinum 即可使用",
           "steam": "使用 Millennium 安裝 Material-Theme，然後在其色彩設定中選擇 Matugen",
           "heroic": "將 Heroic 的自訂主題路徑設為其主題資料夾，然後選擇 serpantinum",
@@ -1721,7 +1721,7 @@
       },
       "problems": "問題",
       "revoked_notice": "未載入，此外掛已被撤銷",
-      "unchecked_notice": "未經 Xenostium 審核。只能在終端機中更新",
+      "unchecked_notice": "未經 Serpantinum 審核。只能在終端機中更新",
       "permissions": "權限",
       "unknown_permission": "未知權限",
       "reload": "重新載入",
@@ -1757,7 +1757,7 @@
         "update_title": "要更新此外掛嗎？",
         "already": "此外掛已安裝",
         "done": "外掛已安裝",
-        "checked": "已通過 Xenostium 審核",
+        "checked": "已通過 Serpantinum 審核",
         "adds": "它會新增的內容",
         "new": "新增",
         "no_sandbox": "外掛不會在沙箱中執行。它們以你的完整存取權限執行，關閉某項權限只會停用 Shell 中對應的輔助功能。",
@@ -1788,9 +1788,9 @@
       "app_name": "更新",
       "update_available_title": "有可用更新",
       "failed_title": "更新失敗",
-      "available_body": "Xenostium {version} 已發布。執行 serpantinum update 進行安裝。",
-      "ready_body": "Xenostium {version} 已就緒，重新啟動以完成更新。",
-      "needs_system_body": "Xenostium {version} 需要您的密碼以完成安裝。",
+      "available_body": "Serpantinum {version} 已發布。執行 serpantinum update 進行安裝。",
+      "ready_body": "Serpantinum {version} 已就緒，重新啟動以完成更新。",
+      "needs_system_body": "Serpantinum {version} 需要您的密碼以完成安裝。",
       "action_restart": "立即重啟",
       "action_update": "更新",
       "action_details": "顯示詳情"
@@ -1811,7 +1811,7 @@
       "failed_title": "更新失敗",
       "failed_generic": "無法完成更新。",
       "needs_installer": "請執行一次安裝腳本以啟用自動更新。",
-      "rolled_back": "版本 {version} 未能啟動，Xenostium 已還原至 {old}。",
+      "rolled_back": "版本 {version} 未能啟動，Serpantinum 已還原至 {old}。",
       "external_nix": "版本 {version} 可用，請更新您的 flake 輸入以安裝。",
       "external_package": "版本 {version} 可用，請透過套件管理器更新。",
       "changelog": "更新日誌",
@@ -1820,7 +1820,7 @@
       "retry": "重試",
       "show_log": "顯示日誌",
       "dismiss": "關閉",
-      "broken_links": "部分 Xenostium 指令仍指向舊版本。點選「修復」即可解決。",
+      "broken_links": "部分 Serpantinum 指令仍指向舊版本。點選「修復」即可解決。",
       "repair": "修復"
     },
     "reasons": {
@@ -2239,7 +2239,7 @@
     }
   },
   "start": {
-    "title": "Xenostium",
+    "title": "Serpantinum",
     "made_by": "由 @{author} 製作",
     "welcome": "歡迎",
     "tagline": "專為您量身打造的桌面 Shell",
@@ -2379,7 +2379,7 @@
     },
     "guide": {
       "name": "設定",
-      "desc": "Xenostium 設定"
+      "desc": "Serpantinum 設定"
     },
     "calendar": {
       "name": "行事曆與時鐘",
@@ -2559,8 +2559,8 @@
     "version_desc": "顯示版本資訊並結束",
     "help_desc": "顯示此說明訊息並結束",
     "examples": "範例：",
-    "daemon_stopped": "Xenostium 常駐程式已停止。",
-    "daemon_restarted": "Xenostium 常駐程式已重新啟動。",
+    "daemon_stopped": "Serpantinum 常駐程式已停止。",
+    "daemon_restarted": "Serpantinum 常駐程式已重新啟動。",
     "starting_daemon": "常駐程式未執行。正在背景啟動 serpantinumd...",
     "error_missing_qml": "錯誤：缺少啟動目標。",
     "launch_usage": "用法：serpantinum launch <start> [引數...]",
@@ -2592,7 +2592,7 @@
     "config_desc": "讀取和變更設定 (get, set, dump, path, edit)",
     "error_unknown_language": "錯誤：未知語言 '{CODE}'。",
     "update_available": "有可用更新：{LOCAL} -> {REMOTE}",
-    "up_to_date": "Xenostium 已是最新版本 ({VERSION})。",
+    "up_to_date": "Serpantinum 已是最新版本 ({VERSION})。",
     "state_on": "開",
     "state_off": "關",
     "error_unknown_theme": "錯誤：未知主題「{NAME}」。",
@@ -2603,32 +2603,32 @@
     "trigger_desc": "執行一次性操作 (idle, notifications, theme, firstlaunch)",
     "settings_desc": "開啟設定視窗（可指定分頁）",
     "error_unknown_app": "錯誤：未知的應用程式 '{ID}'。",
-    "update_desc": "檢查、下載、套用或回滾 Xenostium 更新",
+    "update_desc": "檢查、下載、套用或回滾 Serpantinum 更新",
     "update": {
       "help_usage": "用法: serpantinum update [check|status|rollback] [選項]",
-      "help_desc": "檢查、下載、套用或回滾 Xenostium 更新。",
+      "help_desc": "檢查、下載、套用或回滾 Serpantinum 更新。",
       "help_cmd_update": "檢查、下載、視需要執行系統步驟並重新啟動",
       "help_cmd_check": "僅檢查可用更新而不下載",
       "help_cmd_status": "顯示目前的更新器狀態",
       "help_cmd_rollback": "回滾至上一個已安裝的版本",
-      "external_nix": "Xenostium 由 Nix 管理。請更新您的 flake 輸入以安裝最新版本。",
-      "external_package": "Xenostium 由套件管理器管理。請透過套件管理器更新。",
-      "external_dev": "Xenostium 正在從開發目錄執行。請使用 git 拉取更新。",
+      "external_nix": "Serpantinum 由 Nix 管理。請更新您的 flake 輸入以安裝最新版本。",
+      "external_package": "Serpantinum 由套件管理器管理。請透過套件管理器更新。",
+      "external_dev": "Serpantinum 正在從開發目錄執行。請使用 git 拉取更新。",
       "needs_installer": "目前安裝需要執行安裝腳本以切換至自動更新結構。請執行: {cmd}",
       "checking": "正在檢查更新...",
       "check_failed": "檢查更新失敗: {error}",
-      "up_to_date": "Xenostium {version} 已是最新版本。",
+      "up_to_date": "Serpantinum {version} 已是最新版本。",
       "available_simple": "發現可用更新: {current} -> {version}",
       "available_system": "發現可用更新: {current} -> {version} (需要管理員步驟: {reasons})",
-      "downloading": "正在下載 Xenostium {version}...",
+      "downloading": "正在下載 Serpantinum {version}...",
       "busy": "已有另一個更新正在進行中。",
       "stage_failed": "下載更新失敗: {error}",
-      "running_system_steps": "正在為 Xenostium {version} 執行系統更新步驟...",
+      "running_system_steps": "正在為 Serpantinum {version} 執行系統更新步驟...",
       "system_failed": "系統更新步驟失敗: {error}",
       "cancelled": "更新已取消。",
-      "ready": "Xenostium {version} 已就緒。",
+      "ready": "Serpantinum {version} 已就緒。",
       "restart_prompt": "是否立即重新啟動桌面環境以完成更新？[Y/n]",
-      "restarting": "正在重新啟動 Xenostium...",
+      "restarting": "正在重新啟動 Serpantinum...",
       "next_login": "更新已就緒，將於下次登入時套用。",
       "no_previous": "沒有可回滾的舊版本。",
       "rolled_back": "已從 {old} 回滾至 {new}。",
@@ -2639,10 +2639,10 @@
       "status_tier": "層級: {tier}",
       "status_error": "錯誤: {code} ({message})",
       "status_log": "日誌: {path}",
-      "repairing_links": "正在修復 Xenostium 指令連結，可能需要管理員權限。",
+      "repairing_links": "正在修復 Serpantinum 指令連結，可能需要管理員權限。",
       "links_repaired": "指令連結已修復。",
       "repair_failed": "無法修復指令連結。",
-      "requirements_missing": "Xenostium {version} 仍需要未能安裝的系統元件。請查看上方的警告，然後重新執行 serpantinum update。"
+      "requirements_missing": "Serpantinum {version} 仍需要未能安裝的系統元件。請查看上方的警告，然後重新執行 serpantinum update。"
     },
     "timer_desc": "開始、暫停或重設倒數計時器",
     "stopwatch_desc": "開始、暫停、計圈或重設碼錶",
@@ -2858,7 +2858,7 @@
         "new": "依範本建立外掛",
         "logs": "顯示外掛的記錄檔",
         "search": "搜尋外掛市集",
-        "unchecked_note": "市集以外的外掛未經 Xenostium 審核，需要你確認兩次。",
+        "unchecked_note": "市集以外的外掛未經 Serpantinum 審核，需要你確認兩次。",
         "popup": "開啟、關閉或切換外掛彈出視窗"
       },
       "core_missing": "找不到 serpantinum-core。",
@@ -2896,15 +2896,15 @@
       "permissions_none": "此外掛不需要任何權限。",
       "confirm": "安裝此外掛？",
       "confirm_update": "要更新此外掛嗎？",
-      "checked_notice": "Xenostium 已審核此提交。",
-      "checked_available": "有經 Xenostium 審核的版本（{REPO}）。安裝方式：serpantinum plugin install {ID}",
-      "unchecked_title": "警告：此外掛來自第三方，未經 Xenostium 審核。",
-      "unchecked_review": "Xenostium 沒有任何人審查過這些程式碼。",
+      "checked_notice": "Serpantinum 已審核此提交。",
+      "checked_available": "有經 Serpantinum 審核的版本（{REPO}）。安裝方式：serpantinum plugin install {ID}",
+      "unchecked_title": "警告：此外掛來自第三方，未經 Serpantinum 審核。",
+      "unchecked_review": "Serpantinum 沒有任何人審查過這些程式碼。",
       "unchecked_access": "外掛不會在沙箱中執行，而是擁有你的完整存取權限，因此它可能含有惡意程式碼，可能讀取或刪除你的檔案，或竊取你的密碼。",
       "unchecked_responsibility": "由此發生的一切後果由你自行承擔全部責任。",
       "unchecked_continue": "輸入 yes 繼續：",
       "unchecked_sure": "確定要繼續執行嗎？輸入 yes 安裝 {REPO}：",
-      "unchecked_no_terminal": "此外掛未經 Xenostium 審核。只能在終端機中安裝或更新，以便由你本人確認。",
+      "unchecked_no_terminal": "此外掛未經 Serpantinum 審核。只能在終端機中安裝或更新，以便由你本人確認。",
       "aborted": "已取消安裝。",
       "installed": "已安裝 {NAME} {VERSION} ({ID})。",
       "enabled": "已啟用 {ID}。",
@@ -2952,9 +2952,9 @@
       "opt_vulkan": "使用 Vulkan 而非 OpenGL 繪製外殼",
       "opt_version": "顯示版本資訊並結束",
       "opt_help": "顯示此說明訊息並結束",
-      "stopped": "Xenostium 常駐程式已停止。",
-      "status_running": "Xenostium 常駐程式正在執行（PID: {PID}）。",
-      "status_stopped": "Xenostium 常駐程式未執行。",
+      "stopped": "Serpantinum 常駐程式已停止。",
+      "status_running": "Serpantinum 常駐程式正在執行（PID: {PID}）。",
+      "status_stopped": "Serpantinum 常駐程式未執行。",
       "unknown_arg": "未知引數：{ARG}"
     }
   },
@@ -2968,7 +2968,7 @@
     },
     "os": {
       "error_root": "錯誤：請勿直接使用 root/sudo 執行此指令稿。請以一般使用者身分執行。",
-      "error_unsupported": "不支援的作業系統（{os}）。Xenostium 支援 Arch Linux、Fedora、Void Linux、Gentoo 及其衍生發行版。",
+      "error_unsupported": "不支援的作業系統（{os}）。Serpantinum 支援 Arch Linux、Fedora、Void Linux、Gentoo 及其衍生發行版。",
       "error_not_found": "無法偵測作業系統。找不到 /etc/os-release。",
       "unknown_cpu": "未知的 CPU",
       "unknown_gpu": "未知 / 虛擬機器",
@@ -3015,16 +3015,16 @@
       "menu_install": "安裝",
       "menu_exit": "結束",
       "menu_uninstall": "解除安裝",
-      "uninstall_title": "確定要解除安裝 Xenostium 嗎？",
-      "uninstall_removes": "這將移除 Shell、serpantinum-core, serpantinum-audio, serpantinum-gamma、SDDM 主題以及 Xenostium 的設定、狀態和快取，並將已套用主題的應用程式、Qt 和 SDDM 還原為系統預設外觀。",
+      "uninstall_title": "確定要解除安裝 Serpantinum 嗎？",
+      "uninstall_removes": "這將移除 Shell、serpantinum-core, serpantinum-audio, serpantinum-gamma、SDDM 主題以及 Serpantinum 的設定、狀態和快取，並將已套用主題的應用程式、Qt 和 SDDM 還原為系統預設外觀。",
       "uninstall_keeps": "Ski、合成器及其設定、桌布和系統套件將保持不變。",
       "uninstall_cancel": "不，返回",
-      "uninstall_confirm": "是，解除安裝 Xenostium",
+      "uninstall_confirm": "是，解除安裝 Serpantinum",
       "error_no_compositor": "在繼續之前，您必須至少選擇一個支援的合成器。",
       "tagline": "為您量身打造的桌面 Shell",
       "support_creator": "贊助創作者：",
       "buy_coffee": "如果您喜歡這個專案，歡迎請我喝杯咖啡！",
-      "installed_success": "✔ Xenostium {ver} ({commit}) 已成功安裝。",
+      "installed_success": "✔ Serpantinum {ver} ({commit}) 已成功安裝。",
       "failed_packages": "下列套件在安裝過程中發生錯誤：",
       "restart_prompt": "重新啟動您的合成器或執行「serpantinumd start」以開始使用。",
       "ask_reboot": "您要重新開機嗎？[y/n] ",
@@ -3073,10 +3073,10 @@
       "hint_filter": "篩選",
       "hint_toggle_log": "切換記錄",
       "hint_scroll": "捲動",
-      "progress_installing": "正在安裝 Xenostium",
-      "progress_updating": "正在更新 Xenostium",
-      "progress_reinstalling": "正在重新安裝 Xenostium",
-      "progress_uninstalling": "正在解除安裝 Xenostium",
+      "progress_installing": "正在安裝 Serpantinum",
+      "progress_updating": "正在更新 Serpantinum",
+      "progress_reinstalling": "正在重新安裝 Serpantinum",
+      "progress_uninstalling": "正在解除安裝 Serpantinum",
       "progress_step_of": "第 {current} / {total} 步",
       "progress_steps_title": "安裝步驟",
       "progress_output_title": "即時輸出",
@@ -3140,41 +3140,41 @@
     "audio": {
       "building": "此系統沒有預先編譯的音訊引擎，正在從原始碼建置...",
       "checksum_failed": "音訊引擎下載未通過檢查碼驗證，已略過。",
-      "download_failed": "無法下載 Xenostium 音訊引擎，已略過。您可以稍後從 github.com/Im_hate_coding/serpantinum-audio 安裝。",
-      "installed": "已安裝 Xenostium 音訊引擎 {version}",
-      "install_failed": "安裝 Xenostium 音訊引擎失敗。在從 github.com/Im_hate_coding/serpantinum-audio 安裝之前，等化器將無法運作。",
-      "installing": "正在安裝 Xenostium 音訊引擎...",
-      "up_to_date": "-> Xenostium 音訊引擎 {version} 已安裝。"
+      "download_failed": "無法下載 Serpantinum 音訊引擎，已略過。您可以稍後從 github.com/ilyamiro/serpantinum-audio 安裝。",
+      "installed": "已安裝 Serpantinum 音訊引擎 {version}",
+      "install_failed": "安裝 Serpantinum 音訊引擎失敗。在從 github.com/ilyamiro/serpantinum-audio 安裝之前，等化器將無法運作。",
+      "installing": "正在安裝 Serpantinum 音訊引擎...",
+      "up_to_date": "-> Serpantinum 音訊引擎 {version} 已安裝。"
     },
     "core": {
       "checksum_failed": "核心服務下載未通過檢查碼驗證，已略過。",
-      "download_failed": "無法下載 Xenostium 核心服務，已略過。您可以稍後從 github.com/Im_hate_coding/serpantinum-core 安裝。",
-      "installed": "已安裝 Xenostium 核心服務 {version}",
-      "install_failed": "安裝 Xenostium 核心服務失敗。在從 github.com/Im_hate_coding/serpantinum-core 安裝之前，系統使用情況、鍵盤鎖定指示器和剪貼簿將無法運作。",
-      "installing": "正在安裝 Xenostium 核心服務...",
+      "download_failed": "無法下載 Serpantinum 核心服務，已略過。您可以稍後從 github.com/ilyamiro/serpantinum-core 安裝。",
+      "installed": "已安裝 Serpantinum 核心服務 {version}",
+      "install_failed": "安裝 Serpantinum 核心服務失敗。在從 github.com/ilyamiro/serpantinum-core 安裝之前，系統使用情況、鍵盤鎖定指示器和剪貼簿將無法運作。",
+      "installing": "正在安裝 Serpantinum 核心服務...",
       "unsupported_arch": "預先編譯的核心服務套件僅提供 x86_64 版本，已略過。",
-      "up_to_date": "-> Xenostium 核心服務 {version} 已安裝。"
+      "up_to_date": "-> Serpantinum 核心服務 {version} 已安裝。"
     },
     "wallpapers": {
       "downloading": "正在下載桌布套件...",
       "installing": "正在安裝桌布",
       "up_to_date": "-> 桌布套件 {version} 已安裝。",
-      "download_failed": "無法下載桌布套件，已略過。您可以稍後從 github.com/Im_hate_coding/shell-wallpapers 下載。",
+      "download_failed": "無法下載桌布套件，已略過。您可以稍後從 github.com/ilyamiro/shell-wallpapers 下載。",
       "extract_failed": "無法解壓縮桌布封存檔，已略過。",
       "checksum_failed": "桌布套件下載未通過檢查碼驗證，已略過。"
     },
     "gamma": {
       "checksum_failed": "藍光濾鏡下載未通過檢查碼驗證，已略過。",
-      "download_failed": "無法下載 Xenostium 藍光濾鏡，已略過。您可以稍後從 github.com/Im_hate_coding/serpantinum-gamma 安裝。",
-      "installed": "已安裝 Xenostium 藍光濾鏡 {version}",
-      "install_failed": "安裝 Xenostium 藍光濾鏡失敗。在從 github.com/Im_hate_coding/serpantinum-gamma 安裝之前，它將無法運作。",
-      "installing": "正在安裝 Xenostium 藍光濾鏡...",
+      "download_failed": "無法下載 Serpantinum 藍光濾鏡，已略過。您可以稍後從 github.com/ilyamiro/serpantinum-gamma 安裝。",
+      "installed": "已安裝 Serpantinum 藍光濾鏡 {version}",
+      "install_failed": "安裝 Serpantinum 藍光濾鏡失敗。在從 github.com/ilyamiro/serpantinum-gamma 安裝之前，它將無法運作。",
+      "installing": "正在安裝 Serpantinum 藍光濾鏡...",
       "unsupported_arch": "預先編譯的藍光濾鏡套件僅提供 x86_64 版本，已略過。",
-      "up_to_date": "-> Xenostium 藍光濾鏡 {version} 已安裝。"
+      "up_to_date": "-> Serpantinum 藍光濾鏡 {version} 已安裝。"
     },
     "ski": {
       "checksum_failed": "Ski 下載未通過檢查碼驗證，已略過。",
-      "download_failed": "無法下載 Ski，已略過。您可以稍後從 github.com/Im_hate_coding/Ski 安裝。",
+      "download_failed": "無法下載 Ski，已略過。您可以稍後從 github.com/ilyamiro/Ski 安裝。",
       "installed": "已安裝 Ski {version}",
       "install_failed": "安裝 Ski 失敗",
       "installing": "正在安裝檔案管理員 Ski...",
@@ -3182,10 +3182,10 @@
       "up_to_date": "-> Ski {version} 已安裝。"
     },
     "uninstall": {
-      "stopping": "正在停止 Xenostium 及其服務...",
+      "stopping": "正在停止 Serpantinum 及其服務...",
       "resetting": "正在將應用程式主題還原為系統預設...",
-      "removing": "正在移除 Xenostium 檔案...",
-      "done": "Xenostium 已解除安裝。如果不再需要，請從合成器設定中移除其自動啟動行。"
+      "removing": "正在移除 Serpantinum 檔案...",
+      "done": "Serpantinum 已解除安裝。如果不再需要，請從合成器設定中移除其自動啟動行。"
     },
     "steps": {
       "prepare": "準備遙測與環境",
@@ -3193,17 +3193,17 @@
       "backup": "備份現有合成器設定",
       "deps": "安裝系統套件與字型",
       "ski": "安裝 Ski 檔案管理員",
-      "audio": "安裝 Xenostium 音訊引擎",
-      "gamma": "安裝 Xenostium 藍光濾鏡",
-      "core": "安裝 Xenostium 核心服務",
+      "audio": "安裝 Serpantinum 音訊引擎",
+      "gamma": "安裝 Serpantinum 藍光濾鏡",
+      "core": "安裝 Serpantinum 核心服務",
       "deploy": "部署 Shell 與合成器設定",
       "sddm": "設定 SDDM 顯示管理器",
       "wallpapers": "安裝桌布包",
       "config": "初始化設定與服務",
       "finalize": "儲存版本狀態並完成",
-      "uninstall_stop": "停止 Xenostium 及其常駐程式",
+      "uninstall_stop": "停止 Serpantinum 及其常駐程式",
       "uninstall_reset": "重設應用程式主題與 Qt 預設值",
-      "uninstall_remove": "移除 Xenostium 檔案與設定"
+      "uninstall_remove": "移除 Serpantinum 檔案與設定"
     },
     "self_update": {
       "sudo_prompt": "需要管理員權限以完成系統更新步驟。",
@@ -3469,7 +3469,7 @@
       "mainFailed": "主檔案載入失敗：{error}",
       "manifestInvalid": "資訊清單無效",
       "manifestMissing": "缺少資訊清單",
-      "newerApi": "需要較新版本的 Xenostium",
+      "newerApi": "需要較新版本的 Serpantinum",
       "unknownContribution": "不支援的貢獻項目：{name}",
       "copyFailed": "無法為即時重新載入準備外掛：{error}",
       "revoked": "已從市集移除",

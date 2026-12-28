@@ -11,8 +11,8 @@
   },
   "templates": [
     {
-      "input": "Xenostium.sublime-color-scheme",
-      "output": "$XDG_CONFIG_HOME/sublime-text/Packages/User/Xenostium.sublime-color-scheme"
+      "input": "Serpantinum.sublime-color-scheme",
+      "output": "$XDG_CONFIG_HOME/sublime-text/Packages/User/Serpantinum.sublime-color-scheme"
     }
   ]
 }

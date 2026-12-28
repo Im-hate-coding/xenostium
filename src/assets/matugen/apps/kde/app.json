@@ -19,19 +19,19 @@
   },
   "templates": [
     {
-      "input": "Xenostium.colors",
-      "output": "$XDG_DATA_HOME/color-schemes/Xenostium.colors"
+      "input": "Serpantinum.colors",
+      "output": "$XDG_DATA_HOME/color-schemes/Serpantinum.colors"
     }
   ],
   "integrate": [
     {
       "type": "ini",
       "file": "$XDG_CONFIG_HOME/kdeglobals",
-      "values_from": "$XDG_DATA_HOME/color-schemes/Xenostium.colors",
+      "values_from": "$XDG_DATA_HOME/color-schemes/Serpantinum.colors",
       "sections": "^(Colors:|ColorEffects:|WM$)",
       "values": {
         "General": {
-          "ColorScheme": "Xenostium"
+          "ColorScheme": "Serpantinum"
         }
       },
       "create": true

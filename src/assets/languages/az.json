@@ -1,10 +1,10 @@
 {
   "guide": {
     "about": {
-      "title": "Xenostium",
+      "title": "Serpantinum",
       "loading": "Yüklənir...",
       "unknown": "Naməlum",
-      "version_by": "{author}",
+      "version_by": "v{version} • müəllif: {author}",
       "hardware": {
         "device_name": "Cihazın adı",
         "processor": "Prosessor",
@@ -20,7 +20,7 @@
         "uptime": "İşləmə müddəti",
         "default_os": "Linux"
       },
-      "github_repo": "Im_hate_coding/serpantinum"
+      "github_repo": "ilyamiro/serpantinum"
     },
     "tabs": {
       "welcome": "Xoş gəlmisiniz",
@@ -183,14 +183,14 @@
         },
         "update": {
           "title": "Yeniləmə bildirişləri",
-          "desc": "Xenostium yeniləmə bildirişlərinin görünüşünü seçin"
+          "desc": "Serpantinum yeniləmə bildirişlərinin görünüşünü seçin"
         },
         "preview_weather_summary": "Tezliklə güclü yağış",
         "preview_weather_body": "Yağış təxminən 20 dəqiqəyə başlayır",
         "preview_battery_summary": "Batareya zəifdir",
         "preview_battery_body": "15% qalıb",
         "preview_update_summary": "Yeniləmə mövcuddur",
-        "preview_update_body": "Xenostium-un yeni versiyası hazırdır",
+        "preview_update_body": "Serpantinum-un yeni versiyası hazırdır",
         "tab": {
           "default": "Adi",
           "screenshot": "Ekran görüntüsü",
@@ -1053,7 +1053,7 @@
     "theme": {
       "font": {
         "title": "Yazı növü",
-        "desc": "Xenostium üçün standart yazı növünü seçin",
+        "desc": "Serpantinum üçün standart yazı növünü seçin",
         "select": "Seç..."
       },
       "radius": {
@@ -1207,13 +1207,13 @@
           "failed": "Konfiqurasiya yenilənmədi: {line}"
         },
         "hint": {
-          "select_in_app": "Tətbiqin ayarlarında Xenostium mövzusunu seçin",
+          "select_in_app": "Tətbiqin ayarlarında Serpantinum mövzusunu seçin",
           "restart": "Yeni rəngləri görmək üçün açıq pəncərələri yenidən başladın",
           "neovim": "İstifadə etmək üçün :colorscheme serpantinum işlədin",
           "helix": "Yeni rəngləri görmək üçün açıq redaktorlarda :config-reload işlədin",
           "fastfetch": "İstifadə etmək üçün fastfetch -c serpantinum işlədin",
-          "spicetify": "spicetify config current_theme Xenostium, sonra spicetify apply işlədin",
-          "discord": "Müştərinin mövzu ayarlarında Xenostium-u aktivləşdirin",
+          "spicetify": "spicetify config current_theme Serpantinum, sonra spicetify apply işlədin",
+          "discord": "Müştərinin mövzu ayarlarında Serpantinum-u aktivləşdirin",
           "emacs": "İstifadə etmək üçün M-x load-theme serpantinum əmrini icra edin",
           "steam": "Material-Theme-i Millennium ilə quraşdırın, sonra onun rəng ayarlarında Matugen seçin",
           "heroic": "Heroic-də fərdi mövzular yolunu onun mövzular qovluğuna təyin edin, sonra serpantinum seçin",
@@ -1721,7 +1721,7 @@
       },
       "problems": "Problemlər",
       "revoked_notice": "Yüklənməyib, bu plagin geri çağırılıb",
-      "unchecked_notice": "Xenostium tərəfindən yoxlanılmayıb. Yalnız terminaldan yenilənə bilər",
+      "unchecked_notice": "Serpantinum tərəfindən yoxlanılmayıb. Yalnız terminaldan yenilənə bilər",
       "permissions": "İcazələr",
       "unknown_permission": "Naməlum icazə",
       "reload": "Yenidən yüklə",
@@ -1757,7 +1757,7 @@
         "update_title": "Bu plagin yenilənsin?",
         "already": "Bu plagin artıq quraşdırılıb",
         "done": "Plagin quraşdırıldı",
-        "checked": "Xenostium tərəfindən yoxlanılıb",
+        "checked": "Serpantinum tərəfindən yoxlanılıb",
         "adds": "Nə əlavə edir",
         "new": "Yeni",
         "no_sandbox": "Plaginlər təcrid olunmuş mühitdə işləmir. Onlar sizin tam girişinizlə işləyir, icazəni söndürmək isə yalnız qabığın müvafiq köməkçisini söndürür.",
@@ -1788,9 +1788,9 @@
       "app_name": "Yeniləmə",
       "update_available_title": "Yeniləmə mövcuddur",
       "failed_title": "Yeniləmə uğursuz oldu",
-      "available_body": "Xenostium {version} mövcuddur. Quraşdırmaq üçün serpantinum update əmrini işə salın.",
-      "ready_body": "Xenostium {version} hazırdır. Yeniləmək üçün yenidən başladın.",
-      "needs_system_body": "Xenostium {version} quraşdırmasını tamamlamaq üçün şifrəniz tələb olunur.",
+      "available_body": "Serpantinum {version} mövcuddur. Quraşdırmaq üçün serpantinum update əmrini işə salın.",
+      "ready_body": "Serpantinum {version} hazırdır. Yeniləmək üçün yenidən başladın.",
+      "needs_system_body": "Serpantinum {version} quraşdırmasını tamamlamaq üçün şifrəniz tələb olunur.",
       "action_restart": "İndi yenidən başlat",
       "action_update": "Yenilə",
       "action_details": "Təfərrüatlar"
@@ -1811,7 +1811,7 @@
       "failed_title": "Yeniləmə uğursuz oldu",
       "failed_generic": "Yeniləməni tamamlamaq mümkün olmadı.",
       "needs_installer": "Avtomatik yeniləmələri aktivləşdirmək üçün quraşdırıcını bir dəfə işə salın.",
-      "rolled_back": "{version} versiyası başlamadı, ona görə Xenostium {old} versiyasına qayıtdı.",
+      "rolled_back": "{version} versiyası başlamadı, ona görə Serpantinum {old} versiyasına qayıtdı.",
       "external_nix": "{version} versiyası mövcuddur. Flake girişinizi yeniləyin.",
       "external_package": "{version} versiyası mövcuddur. Paket menecerindən yeniləyin.",
       "changelog": "Dəyişikliklər",
@@ -1820,7 +1820,7 @@
       "retry": "Yenidən cəhd et",
       "show_log": "Jurnalı göstər",
       "dismiss": "Bağla",
-      "broken_links": "Bəzi Xenostium əmrləri hələ də köhnə versiyaya işarə edir. Düzəltmək üçün Bərpa et düyməsinə klikləyin.",
+      "broken_links": "Bəzi Serpantinum əmrləri hələ də köhnə versiyaya işarə edir. Düzəltmək üçün Bərpa et düyməsinə klikləyin.",
       "repair": "Bərpa et"
     },
     "reasons": {
@@ -2239,7 +2239,7 @@
     }
   },
   "start": {
-    "title": "Xenostium",
+    "title": "Serpantinum",
     "made_by": "Hazırlayan: @{author}",
     "welcome": "Xoş gəlmisiniz",
     "tagline": "Bu iş masası mühitinin hazırlandığı şəxs",
@@ -2379,7 +2379,7 @@
     },
     "guide": {
       "name": "Parametrlər",
-      "desc": "Xenostium parametrləri"
+      "desc": "Serpantinum parametrləri"
     },
     "calendar": {
       "name": "Təqvim və saat",
@@ -2559,8 +2559,8 @@
     "version_desc": "Versiya məlumatını göstər və çıx",
     "help_desc": "Bu kömək mətnini göstər və çıx",
     "examples": "Nümunələr:",
-    "daemon_stopped": "Xenostium arxa plan xidməti dayandırıldı.",
-    "daemon_restarted": "Xenostium arxa plan xidməti yenidən başladıldı.",
+    "daemon_stopped": "Serpantinum arxa plan xidməti dayandırıldı.",
+    "daemon_restarted": "Serpantinum arxa plan xidməti yenidən başladıldı.",
     "starting_daemon": "Arxa plan xidməti işləmir. serpantinumd arxa planda başladılır...",
     "error_missing_qml": "Xəta: başladılacaq hədəf göstərilməyib.",
     "launch_usage": "İstifadə: serpantinum launch <start> [args...]",
@@ -2592,7 +2592,7 @@
     "config_desc": "Ayarları oxu və dəyiş (get, set, dump, path, edit)",
     "error_unknown_language": "Xəta: naməlum dil '{CODE}'.",
     "update_available": "Yeniləmə mövcuddur: {LOCAL} -> {REMOTE}",
-    "up_to_date": "Xenostium aktualdır ({VERSION}).",
+    "up_to_date": "Serpantinum aktualdır ({VERSION}).",
     "state_on": "aktiv",
     "state_off": "deaktiv",
     "error_unknown_theme": "Xəta: naməlum mövzu '{NAME}'.",
@@ -2603,32 +2603,32 @@
     "trigger_desc": "Birdəfəlik əməliyyat icra etmək (idle, notifications, theme, firstlaunch)",
     "settings_desc": "Ayarlar pəncərəsini aç (istəyə görə müəyyən tabda)",
     "error_unknown_app": "Xəta: naməlum tətbiq '{ID}'.",
-    "update_desc": "Xenostium yeniləmələrini yoxla, yüklə, tətbiq et və ya geri qaytar",
+    "update_desc": "Serpantinum yeniləmələrini yoxla, yüklə, tətbiq et və ya geri qaytar",
     "update": {
       "help_usage": "İstifadə: serpantinum update [check|status|rollback] [seçimlər]",
-      "help_desc": "Xenostium yeniləmələrini yoxla, yüklə, tətbiq et və ya geri qaytar.",
+      "help_desc": "Serpantinum yeniləmələrini yoxla, yüklə, tətbiq et və ya geri qaytar.",
       "help_cmd_update": "Yoxla, yüklə, lazım olduqda sistem addımlarını icra et və yenidən başlat",
       "help_cmd_check": "Yükləmədən mövcud yeniləmələri yoxla",
       "help_cmd_status": "Cari yeniləmə vəziyyətini göstər",
       "help_cmd_rollback": "Əvvəlki quraşdırılmış versiyaya qayıt",
-      "external_nix": "Xenostium Nix ilə idarə olunur. Flake girişinizi yeniləyin.",
-      "external_package": "Xenostium paket meneceri ilə idarə olunur. Onun vasitəsilə yeniləyin.",
-      "external_dev": "Xenostium inkişaf qovluğundan işləyir. Dəyişiklikləri git ilə çəkin.",
+      "external_nix": "Serpantinum Nix ilə idarə olunur. Flake girişinizi yeniləyin.",
+      "external_package": "Serpantinum paket meneceri ilə idarə olunur. Onun vasitəsilə yeniləyin.",
+      "external_dev": "Serpantinum inkişaf qovluğundan işləyir. Dəyişiklikləri git ilə çəkin.",
       "needs_installer": "Bu quraşdırma özünü yeniləyən struktura keçmək üçün quraşdırıcı tələb edir. İcra edin: {cmd}",
       "checking": "Yeniləmələr yoxlanılır...",
       "check_failed": "Yeniləmə yoxlanışı uğursuz oldu: {error}",
-      "up_to_date": "Xenostium {version} artıq ən son versiyadadır.",
+      "up_to_date": "Serpantinum {version} artıq ən son versiyadadır.",
       "available_simple": "Yeniləmə mövcuddur: {current} -> {version}",
       "available_system": "Yeniləmə mövcuddur: {current} -> {version} (sistem addımları tələb olunur: {reasons})",
-      "downloading": "Xenostium {version} yüklənir...",
+      "downloading": "Serpantinum {version} yüklənir...",
       "busy": "Başqa bir yeniləmə artıq davam edir.",
       "stage_failed": "Yeniləmə yüklənmədi: {error}",
-      "running_system_steps": "Xenostium {version} üçün sistem addımları icra olunur...",
+      "running_system_steps": "Serpantinum {version} üçün sistem addımları icra olunur...",
       "system_failed": "Sistem addımları uğursuz oldu: {error}",
       "cancelled": "Yeniləmə ləğv edildi.",
-      "ready": "Xenostium {version} hazırdır.",
+      "ready": "Serpantinum {version} hazırdır.",
       "restart_prompt": "Yeniləməni tamamlamaq üçün qabığı indi yenidən başladaq? [Y/n]",
-      "restarting": "Xenostium yenidən başladılır...",
+      "restarting": "Serpantinum yenidən başladılır...",
       "next_login": "Yeniləmə hazırdır. Növbəti girişdə tətbiq olunacaq.",
       "no_previous": "Geri qayıtmaq üçün əvvəlki versiya yoxdur.",
       "rolled_back": "{old} versiyasından {new} versiyasına qaytarıldı.",
@@ -2639,10 +2639,10 @@
       "status_tier": "Səviyyə: {tier}",
       "status_error": "Xəta: {code} ({message})",
       "status_log": "Jurnal: {path}",
-      "repairing_links": "Xenostium əmr keçidləri bərpa olunur. Administrator icazəsi tələb oluna bilər.",
+      "repairing_links": "Serpantinum əmr keçidləri bərpa olunur. Administrator icazəsi tələb oluna bilər.",
       "links_repaired": "Əmr keçidləri bərpa olundu.",
       "repair_failed": "Əmr keçidləri bərpa oluna bilmədi.",
-      "requirements_missing": "Xenostium {version} üçün quraşdırılmayan sistem komponentləri hələ də lazımdır. Yuxarıdakı xəbərdarlıqları yoxlayın və serpantinum update əmrini yenidən işə salın."
+      "requirements_missing": "Serpantinum {version} üçün quraşdırılmayan sistem komponentləri hələ də lazımdır. Yuxarıdakı xəbərdarlıqları yoxlayın və serpantinum update əmrini yenidən işə salın."
     },
     "timer_desc": "Geri sayım taymerini başlat, dayandır və ya sıfırla",
     "stopwatch_desc": "Saniyəölçəni başlat, dayandır, dövrə qeyd et və ya sıfırla",
@@ -2858,7 +2858,7 @@
         "new": "Şablondan plagin yarat",
         "logs": "Plaginin jurnalını göstər",
         "search": "Plagin mağazasında axtar",
-        "unchecked_note": "Mağazadan kənar plaginlər Xenostium tərəfindən yoxlanılmır və iki dəfə təsdiq istəyir.",
+        "unchecked_note": "Mağazadan kənar plaginlər Serpantinum tərəfindən yoxlanılmır və iki dəfə təsdiq istəyir.",
         "popup": "Plagin qalxan pəncərəsini aç, bağla və ya dəyiş"
       },
       "core_missing": "serpantinum-core tapılmadı.",
@@ -2896,15 +2896,15 @@
       "permissions_none": "Bu plagin icazə istəmir.",
       "confirm": "Bu plagin quraşdırılsın?",
       "confirm_update": "Bu plagin yenilənsin?",
-      "checked_notice": "Xenostium tərəfindən bu commit-də yoxlanılıb.",
-      "checked_available": "Xenostium tərəfindən yoxlanılmış versiya var ({REPO}). Quraşdırmaq üçün: serpantinum plugin install {ID}",
-      "unchecked_title": "XƏBƏRDARLIQ: bu plagin üçüncü tərəfə aiddir və Xenostium tərəfindən yoxlanılmayıb.",
-      "unchecked_review": "Xenostium-dan heç kim bu kodu nəzərdən keçirməyib.",
+      "checked_notice": "Serpantinum tərəfindən bu commit-də yoxlanılıb.",
+      "checked_available": "Serpantinum tərəfindən yoxlanılmış versiya var ({REPO}). Quraşdırmaq üçün: serpantinum plugin install {ID}",
+      "unchecked_title": "XƏBƏRDARLIQ: bu plagin üçüncü tərəfə aiddir və Serpantinum tərəfindən yoxlanılmayıb.",
+      "unchecked_review": "Serpantinum-dan heç kim bu kodu nəzərdən keçirməyib.",
       "unchecked_access": "Plaginlər təcrid olunmuş mühitdə işləmir və sizin tam girişinizlə işləyir, ona görə də bunda zərərli kod ola bilər, fayllarınızı oxuya və ya silə, parollarınızı oğurlaya bilər.",
       "unchecked_responsibility": "Baş verəcək hər şeyə görə tam məsuliyyəti siz daşıyırsınız.",
       "unchecked_continue": "Davam etmək üçün yes yazın:",
       "unchecked_sure": "Bunu etmək istədiyinizə əminsiniz? {REPO} quraşdırmaq üçün yes yazın:",
-      "unchecked_no_terminal": "Bu plagin Xenostium tərəfindən yoxlanılmayıb. Onu yalnız özünüz təsdiq edə biləcəyiniz terminaldan quraşdırmaq və ya yeniləmək olar.",
+      "unchecked_no_terminal": "Bu plagin Serpantinum tərəfindən yoxlanılmayıb. Onu yalnız özünüz təsdiq edə biləcəyiniz terminaldan quraşdırmaq və ya yeniləmək olar.",
       "aborted": "Quraşdırma ləğv edildi.",
       "installed": "{NAME} {VERSION} ({ID}) quraşdırıldı.",
       "enabled": "{ID} aktivləşdirildi.",
@@ -2938,11 +2938,11 @@
   },
   "daemon": {
     "already_running": "Arxa plan xidməti artıq işləyir. Çıxılır...",
-    "shutting_down": "Xenostium arxa plan xidməti dayandırılır...",
-    "launching": "Xenostium arxa plan xidməti başladılır...",
+    "shutting_down": "Serpantinum arxa plan xidməti dayandırılır...",
+    "launching": "Serpantinum arxa plan xidməti başladılır...",
     "cli": {
       "usage": "İstifadə: serpantinumd <command> [options...]",
-      "description": "Xenostium iş masası qabığı üçün arxa plan xidməti.",
+      "description": "Serpantinum iş masası qabığı üçün arxa plan xidməti.",
       "commands": "Əmrlər:",
       "cmd_start": "Arxa plan xidmətini və arxa planda işləyən prosesləri başlat",
       "cmd_stop": "İşləyən arxa plan xidmətini dayandır",
@@ -2952,9 +2952,9 @@
       "opt_vulkan": "Qabığı OpenGL əvəzinə Vulkan ilə render et",
       "opt_version": "Versiya məlumatını göstər və çıx",
       "opt_help": "Bu kömək mətnini göstər və çıx",
-      "stopped": "Xenostium arxa plan xidməti dayandırıldı.",
-      "status_running": "Xenostium arxa plan xidməti işləyir (PID: {PID}).",
-      "status_stopped": "Xenostium arxa plan xidməti işləmir.",
+      "stopped": "Serpantinum arxa plan xidməti dayandırıldı.",
+      "status_running": "Serpantinum arxa plan xidməti işləyir (PID: {PID}).",
+      "status_stopped": "Serpantinum arxa plan xidməti işləmir.",
       "unknown_arg": "Naməlum arqument: {ARG}"
     }
   },
@@ -2968,7 +2968,7 @@
     },
     "os": {
       "error_root": "Xəta: bu skripti birbaşa root/sudo ilə işə salmayın. Adi istifadəçi kimi işə salın.",
-      "error_unsupported": "Dəstəklənməyən əməliyyat sistemi ({os}). Xenostium Arch Linux, Fedora, Void Linux, Gentoo və onların törəmələrini dəstəkləyir.",
+      "error_unsupported": "Dəstəklənməyən əməliyyat sistemi ({os}). Serpantinum Arch Linux, Fedora, Void Linux, Gentoo və onların törəmələrini dəstəkləyir.",
       "error_not_found": "Əməliyyat sistemini müəyyən etmək mümkün deyil. /etc/os-release tapılmadı.",
       "unknown_cpu": "Naməlum CPU",
       "unknown_gpu": "Naməlum / virtual maşın",
@@ -3015,16 +3015,16 @@
       "menu_install": "Quraşdır",
       "menu_exit": "Çıx",
       "menu_uninstall": "Sil",
-      "uninstall_title": "Xenostium-u silmək istədiyinizə əminsiniz?",
-      "uninstall_removes": "Bu, qabığı, serpantinum-core, serpantinum-audio, serpantinum-gamma, SDDM mövzusunu və Xenostium ayarlarını, vəziyyətini və keşini silir, mövzulu tətbiqləri, Qt və SDDM-i sistem standartlarına qaytarır.",
+      "uninstall_title": "Serpantinum-u silmək istədiyinizə əminsiniz?",
+      "uninstall_removes": "Bu, qabığı, serpantinum-core, serpantinum-audio, serpantinum-gamma, SDDM mövzusunu və Serpantinum ayarlarını, vəziyyətini və keşini silir, mövzulu tətbiqləri, Qt və SDDM-i sistem standartlarına qaytarır.",
       "uninstall_keeps": "Ski, kompozitorlar, onların konfiqurasiyaları, divar kağızları və sistem paketlərinə toxunulmur.",
       "uninstall_cancel": "Xeyr, geri",
-      "uninstall_confirm": "Bəli, Xenostium-u sil",
+      "uninstall_confirm": "Bəli, Serpantinum-u sil",
       "error_no_compositor": "Davam etməzdən əvvəl ən azı bir dəstəklənən görüntü birləşdiricisi seçməlisiniz.",
       "tagline": "Sizin üçün hazırlanmış iş masası mühiti",
       "support_creator": "Müəllifə dəstək olun:",
       "buy_coffee": "Layihə xoşunuza gəlirsə, mənə bir fincan qəhvə almaqla dəstək ola bilərsiniz!",
-      "installed_success": "✔ Xenostium {ver} ({commit}) uğurla quraşdırıldı.",
+      "installed_success": "✔ Serpantinum {ver} ({commit}) uğurla quraşdırıldı.",
       "failed_packages": "Aşağıdakı paketlərin quraşdırılması zamanı xətalar baş verdi:",
       "restart_prompt": "Başlamaq üçün görüntü birləşdiricisini yenidən başladın və ya 'serpantinumd start' əmrini icra edin.",
       "ask_reboot": "Yenidən başlatmaq istəyirsiniz? [y/n] ",
@@ -3073,10 +3073,10 @@
       "hint_filter": "Süz",
       "hint_toggle_log": "Jurnalı aç/bağla",
       "hint_scroll": "Sürüşdür",
-      "progress_installing": "Xenostium quraşdırılır",
-      "progress_updating": "Xenostium yenilənir",
-      "progress_reinstalling": "Xenostium yenidən quraşdırılır",
-      "progress_uninstalling": "Xenostium silinir",
+      "progress_installing": "Serpantinum quraşdırılır",
+      "progress_updating": "Serpantinum yenilənir",
+      "progress_reinstalling": "Serpantinum yenidən quraşdırılır",
+      "progress_uninstalling": "Serpantinum silinir",
       "progress_step_of": "Addım {current} / {total}",
       "progress_steps_title": "Quraşdırma addımları",
       "progress_output_title": "Canlı çıxış",
@@ -3115,17 +3115,17 @@
       "backup": "Mövcud kompozitor konfiqurasiyalarının ehtiyat nüsxəsini yarat",
       "deps": "Sistem paketlərini və şriftləri quraşdır",
       "ski": "Ski fayl menecerini quraşdır",
-      "audio": "Xenostium səs mühərrikini quraşdır",
-      "gamma": "Xenostium mavi işıq filtrini quraşdır",
-      "core": "Xenostium əsas xidmətlərini quraşdır",
+      "audio": "Serpantinum səs mühərrikini quraşdır",
+      "gamma": "Serpantinum mavi işıq filtrini quraşdır",
+      "core": "Serpantinum əsas xidmətlərini quraşdır",
       "deploy": "Qabıq və kompozitor konfiqurasiyalarını yerləşdir",
       "sddm": "SDDM giriş idarəedicisini tənzimlə",
       "wallpapers": "Fon şəkilləri toplusunu quraşdır",
       "config": "Ayarları və xidmətləri başlat",
       "finalize": "Versiya vəziyyətini saxla və bitir",
-      "uninstall_stop": "Xenostium və fon xidmətlərini dayandır",
+      "uninstall_stop": "Serpantinum və fon xidmətlərini dayandır",
       "uninstall_reset": "Tətbiq mövzularını və Qt standartlarını bərpa et",
-      "uninstall_remove": "Xenostium fayllarını və konfiqurasiyalarını sil"
+      "uninstall_remove": "Serpantinum fayllarını və konfiqurasiyalarını sil"
     },
     "deps": {
       "syncing": "Sistem paketləri sinxronlaşdırılır və yenilənir (pacman -syyu)...",
@@ -3158,41 +3158,41 @@
     "audio": {
       "building": "Bu sistem üçün hazır səs mühərriki yoxdur, mənbədən qurulur...",
       "checksum_failed": "Səs mühərriki yükləməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium səs mühərriki yüklənə bilmədi, keçilir. Sonra github.com/Im_hate_coding/serpantinum-audio ünvanından quraşdıra bilərsiniz.",
-      "installed": "Xenostium səs mühərriki {version} quraşdırıldı",
-      "install_failed": "Xenostium səs mühərriki quraşdırıla bilmədi. Ekvalayzer github.com/Im_hate_coding/serpantinum-audio ünvanından quraşdırılana qədər işləməyəcək.",
-      "installing": "Xenostium səs mühərriki quraşdırılır...",
-      "up_to_date": "-> Xenostium səs mühərriki {version} artıq quraşdırılıb."
+      "download_failed": "Serpantinum səs mühərriki yüklənə bilmədi, keçilir. Sonra github.com/ilyamiro/serpantinum-audio ünvanından quraşdıra bilərsiniz.",
+      "installed": "Serpantinum səs mühərriki {version} quraşdırıldı",
+      "install_failed": "Serpantinum səs mühərriki quraşdırıla bilmədi. Ekvalayzer github.com/ilyamiro/serpantinum-audio ünvanından quraşdırılana qədər işləməyəcək.",
+      "installing": "Serpantinum səs mühərriki quraşdırılır...",
+      "up_to_date": "-> Serpantinum səs mühərriki {version} artıq quraşdırılıb."
     },
     "core": {
       "checksum_failed": "Əsas xidmətlərin yüklənməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium əsas xidmətləri yüklənə bilmədi, keçilir. Sonra github.com/Im_hate_coding/serpantinum-core ünvanından quraşdıra bilərsiniz.",
-      "installed": "Xenostium əsas xidmətləri {version} quraşdırıldı",
-      "install_failed": "Xenostium əsas xidmətləri quraşdırıla bilmədi. Sistem istifadəsi, klaviatura kilidi göstəriciləri və mübadilə buferi github.com/Im_hate_coding/serpantinum-core ünvanından quraşdırılana qədər işləməyəcək.",
-      "installing": "Xenostium əsas xidmətləri quraşdırılır...",
+      "download_failed": "Serpantinum əsas xidmətləri yüklənə bilmədi, keçilir. Sonra github.com/ilyamiro/serpantinum-core ünvanından quraşdıra bilərsiniz.",
+      "installed": "Serpantinum əsas xidmətləri {version} quraşdırıldı",
+      "install_failed": "Serpantinum əsas xidmətləri quraşdırıla bilmədi. Sistem istifadəsi, klaviatura kilidi göstəriciləri və mübadilə buferi github.com/ilyamiro/serpantinum-core ünvanından quraşdırılana qədər işləməyəcək.",
+      "installing": "Serpantinum əsas xidmətləri quraşdırılır...",
       "unsupported_arch": "Əsas xidmətlərin hazır paketləri yalnız x86_64 üçün mövcuddur, keçilir.",
-      "up_to_date": "-> Xenostium əsas xidmətləri {version} artıq quraşdırılıb."
+      "up_to_date": "-> Serpantinum əsas xidmətləri {version} artıq quraşdırılıb."
     },
     "wallpapers": {
       "downloading": "Fon şəkilləri paketi endirilir...",
       "installing": "Fon şəkilləri quraşdırılır",
       "up_to_date": "-> Fon şəkilləri paketi {version} artıq quraşdırılıb.",
-      "download_failed": "Fon şəkilləri paketi endirilə bilmədi, keçilir. Sonra github.com/Im_hate_coding/shell-wallpapers ünvanından endirə bilərsiniz.",
+      "download_failed": "Fon şəkilləri paketi endirilə bilmədi, keçilir. Sonra github.com/ilyamiro/shell-wallpapers ünvanından endirə bilərsiniz.",
       "extract_failed": "Fon şəkilləri arxivi açıla bilmədi, keçilir.",
       "checksum_failed": "Fon şəkilləri paketinin endirilməsi yoxlama cəmi yoxlamasından keçmədi, keçilir."
     },
     "gamma": {
       "checksum_failed": "Mavi işıq filtrinin yüklənməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium mavi işıq filtri yüklənə bilmədi, keçilir. Sonra github.com/Im_hate_coding/serpantinum-gamma ünvanından quraşdıra bilərsiniz.",
-      "installed": "Xenostium mavi işıq filtri {version} quraşdırıldı",
-      "install_failed": "Xenostium mavi işıq filtri quraşdırıla bilmədi. github.com/Im_hate_coding/serpantinum-gamma ünvanından quraşdırılana qədər işləməyəcək.",
-      "installing": "Xenostium mavi işıq filtri quraşdırılır...",
+      "download_failed": "Serpantinum mavi işıq filtri yüklənə bilmədi, keçilir. Sonra github.com/ilyamiro/serpantinum-gamma ünvanından quraşdıra bilərsiniz.",
+      "installed": "Serpantinum mavi işıq filtri {version} quraşdırıldı",
+      "install_failed": "Serpantinum mavi işıq filtri quraşdırıla bilmədi. github.com/ilyamiro/serpantinum-gamma ünvanından quraşdırılana qədər işləməyəcək.",
+      "installing": "Serpantinum mavi işıq filtri quraşdırılır...",
       "unsupported_arch": "Mavi işıq filtrinin hazır paketləri yalnız x86_64 üçün mövcuddur, keçilir.",
-      "up_to_date": "-> Xenostium mavi işıq filtri {version} artıq quraşdırılıb."
+      "up_to_date": "-> Serpantinum mavi işıq filtri {version} artıq quraşdırılıb."
     },
     "ski": {
       "checksum_failed": "Ski yüklənməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Ski yüklənə bilmədi, keçilir. Sonra github.com/Im_hate_coding/Ski ünvanından quraşdıra bilərsiniz.",
+      "download_failed": "Ski yüklənə bilmədi, keçilir. Sonra github.com/ilyamiro/Ski ünvanından quraşdıra bilərsiniz.",
       "installed": "Ski {version} quraşdırıldı",
       "install_failed": "Ski quraşdırıla bilmədi",
       "installing": "Ski fayl meneceri quraşdırılır...",
@@ -3200,10 +3200,10 @@
       "up_to_date": "-> Ski {version} artıq quraşdırılıb."
     },
     "uninstall": {
-      "stopping": "Xenostium və onun xidmətləri dayandırılır...",
+      "stopping": "Serpantinum və onun xidmətləri dayandırılır...",
       "resetting": "Tətbiq mövzuları sistem standartlarına qaytarılır...",
-      "removing": "Xenostium faylları silinir...",
-      "done": "Xenostium silindi. Artıq lazım deyilsə, avtomatik başlatma sətrini kompozitor konfiqurasiyasından silin."
+      "removing": "Serpantinum faylları silinir...",
+      "done": "Serpantinum silindi. Artıq lazım deyilsə, avtomatik başlatma sətrini kompozitor konfiqurasiyasından silin."
     },
     "self_update": {
       "sudo_prompt": "Sistem yeniləmə addımlarını tamamlamaq üçün administrator icazəsi tələb olunur.",
@@ -3469,7 +3469,7 @@
       "mainFailed": "Əsas fayl yüklənə bilmədi: {error}",
       "manifestInvalid": "Manifest düzgün deyil",
       "manifestMissing": "Manifest çatışmır",
-      "newerApi": "Daha yeni Xenostium tələb olunur",
+      "newerApi": "Daha yeni Serpantinum tələb olunur",
       "unknownContribution": "Dəstəklənməyən töhfə: {name}",
       "copyFailed": "Plagini canlı yenidən yükləmə üçün hazırlamaq mümkün olmadı: {error}",
       "revoked": "Mağazadan silinib",

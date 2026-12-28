@@ -21,7 +21,7 @@ Singleton {
     readonly property bool busy: _busy
     readonly property string lastError: _lastError
     readonly property var updates: _updates
-    readonly property string registrySource: Quickshell.env("SERPANTINUM_PLUGIN_REGISTRY") ? Quickshell.env("SERPANTINUM_PLUGIN_REGISTRY") : "https://raw.githubusercontent.com/Im-hate-coding/xenostium-plugins/HEAD/registry.json"
+    readonly property string registrySource: Quickshell.env("SERPANTINUM_PLUGIN_REGISTRY") ? Quickshell.env("SERPANTINUM_PLUGIN_REGISTRY") : "https://raw.githubusercontent.com/ilyamiro/serpantinum-plugins/HEAD/registry.json"
 
     signal operationFinished(string op, string id, bool ok, string message)
 
@@ -125,7 +125,7 @@ Singleton {
         let note = null;
         try { note = JSON.parse(reloadFile.text()); } catch (e) { return; }
         reloadFile.setText("");
-        SysNotif.send({ "app": "Xenostium", "title": note.title, "body": note.body });
+        SysNotif.send({ "app": "Serpantinum", "title": note.title, "body": note.body });
         if (note.settings) ShellRouter.open("guide", "plugins");
     }
 
@@ -325,7 +325,7 @@ Singleton {
             blocking = true;
         }
         if (Number(manifest.api) > apiVersion) {
-            problems.push(_msg("plugins.problem.newerApi", "Requires a newer Xenostium"));
+            problems.push(_msg("plugins.problem.newerApi", "Requires a newer Serpantinum"));
             blocking = true;
         }
         if (!blocking) contributes = _normalizeContributes(manifest.contributes, problems);

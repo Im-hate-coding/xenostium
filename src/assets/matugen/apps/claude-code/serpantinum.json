@@ -1,5 +1,5 @@
 {
-  "name": "Xenostium",
+  "name": "Serpantinum",
   "base": "{{mode}}",
   "overrides": {
     "claude": "{{colors.primary.default.hex}}",

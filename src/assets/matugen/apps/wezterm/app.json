@@ -23,7 +23,7 @@
         "$XDG_CONFIG_HOME/wezterm/wezterm.lua",
         "$HOME/.wezterm.lua"
       ],
-      "line": "config.color_scheme = \"Xenostium\"",
+      "line": "config.color_scheme = \"Serpantinum\"",
       "comment": "--",
       "position": {
         "before": "^\\s*return\\s+config\\b"

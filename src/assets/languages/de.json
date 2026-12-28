@@ -1,10 +1,10 @@
 {
   "guide": {
     "about": {
-      "title": "Xenostium",
+      "title": "Serpantinum",
       "loading": "Laden...",
       "unknown": "Unbekannt",
-      "version_by": "{author}",
+      "version_by": "v{version} • von {author}",
       "hardware": {
         "device_name": "Gerätename",
         "processor": "Prozessor",
@@ -20,7 +20,7 @@
         "uptime": "Betriebszeit",
         "default_os": "Linux"
       },
-      "github_repo": "Im_hate_coding/serpantinum"
+      "github_repo": "ilyamiro/serpantinum"
     },
     "tabs": {
       "welcome": "Willkommen",
@@ -183,14 +183,14 @@
         },
         "update": {
           "title": "Update-Benachrichtigungen",
-          "desc": "Wähle das Aussehen von Xenostium-Updatehinweisen"
+          "desc": "Wähle das Aussehen von Serpantinum-Updatehinweisen"
         },
         "preview_weather_summary": "Bald starker Regen",
         "preview_weather_body": "Regen beginnt in etwa 20 Minuten",
         "preview_battery_summary": "Akku schwach",
         "preview_battery_body": "15 % verbleibend",
         "preview_update_summary": "Update verfügbar",
-        "preview_update_body": "Eine neue Version von Xenostium ist bereit",
+        "preview_update_body": "Eine neue Version von Serpantinum ist bereit",
         "tab": {
           "default": "Normal",
           "screenshot": "Screenshot",
@@ -1053,7 +1053,7 @@
     "theme": {
       "font": {
         "title": "Schriftart",
-        "desc": "Standard-Schriftart für Xenostium wählen",
+        "desc": "Standard-Schriftart für Serpantinum wählen",
         "select": "Auswählen..."
       },
       "radius": {
@@ -1207,13 +1207,13 @@
           "failed": "Konfiguration konnte nicht aktualisiert werden: {line}"
         },
         "hint": {
-          "select_in_app": "Wähle das Theme Xenostium in den Einstellungen der App",
+          "select_in_app": "Wähle das Theme Serpantinum in den Einstellungen der App",
           "restart": "Starte offene Fenster neu, um die neuen Farben zu sehen",
           "neovim": "Führe :colorscheme serpantinum aus, um es zu verwenden",
           "helix": "Führe :config-reload in offenen Editoren aus, um die neuen Farben zu sehen",
           "fastfetch": "Führe fastfetch -c serpantinum aus, um es zu verwenden",
-          "spicetify": "Führe spicetify config current_theme Xenostium und dann spicetify apply aus",
-          "discord": "Aktiviere Xenostium in den Theme-Einstellungen des Clients",
+          "spicetify": "Führe spicetify config current_theme Serpantinum und dann spicetify apply aus",
+          "discord": "Aktiviere Serpantinum in den Theme-Einstellungen des Clients",
           "emacs": "Führe M-x load-theme serpantinum aus, um es zu verwenden",
           "steam": "Installiere Material-Theme mit Millennium und wähle dann Matugen in dessen Farbeinstellungen",
           "heroic": "Setze in Heroic den Pfad für eigene Themes auf dessen Theme-Ordner und wähle dann serpantinum",
@@ -1722,7 +1722,7 @@
       },
       "problems": "Probleme",
       "revoked_notice": "Nicht geladen, dieses Plugin wurde widerrufen",
-      "unchecked_notice": "Nicht von Xenostium geprüft. Es kann nur im Terminal aktualisiert werden",
+      "unchecked_notice": "Nicht von Serpantinum geprüft. Es kann nur im Terminal aktualisiert werden",
       "permissions": "Berechtigungen",
       "unknown_permission": "Unbekannte Berechtigung",
       "reload": "Neu laden",
@@ -1758,7 +1758,7 @@
         "update_title": "Dieses Plugin aktualisieren?",
         "already": "Dieses Plugin ist bereits installiert",
         "done": "Plugin installiert",
-        "checked": "Von Xenostium geprüft",
+        "checked": "Von Serpantinum geprüft",
         "adds": "Was es hinzufügt",
         "new": "Neu",
         "no_sandbox": "Plugins laufen nicht in einer Sandbox. Sie haben deinen vollen Zugriff, und das Abschalten einer Berechtigung deaktiviert nur die entsprechende Hilfsfunktion der Shell.",
@@ -1789,9 +1789,9 @@
       "app_name": "Update",
       "update_available_title": "Update verfügbar",
       "failed_title": "Update fehlgeschlagen",
-      "available_body": "Xenostium {version} ist verfügbar. Führen Sie serpantinum update aus, um es zu installieren.",
-      "ready_body": "Xenostium {version} ist bereit. Zum Aktualisieren neu starten.",
-      "needs_system_body": "Xenostium {version} benötigt Ihr Passwort zum Abschließen der Installation.",
+      "available_body": "Serpantinum {version} ist verfügbar. Führen Sie serpantinum update aus, um es zu installieren.",
+      "ready_body": "Serpantinum {version} ist bereit. Zum Aktualisieren neu starten.",
+      "needs_system_body": "Serpantinum {version} benötigt Ihr Passwort zum Abschließen der Installation.",
       "action_restart": "Jetzt neu starten",
       "action_update": "Aktualisieren",
       "action_details": "Details anzeigen"
@@ -1821,7 +1821,7 @@
       "retry": "Erneut versuchen",
       "show_log": "Protokoll anzeigen",
       "dismiss": "Ausblenden",
-      "broken_links": "Einige Xenostium-Befehle verweisen noch auf eine alte Version. Klicken Sie auf „Reparieren“, um das zu beheben.",
+      "broken_links": "Einige Serpantinum-Befehle verweisen noch auf eine alte Version. Klicken Sie auf „Reparieren“, um das zu beheben.",
       "repair": "Reparieren"
     },
     "reasons": {
@@ -2240,7 +2240,7 @@
     }
   },
   "start": {
-    "title": "Xenostium",
+    "title": "Serpantinum",
     "made_by": "Erstellt von @{author}",
     "welcome": "Willkommen",
     "tagline": "Eine Desktop-Shell, gemacht für",
@@ -2380,7 +2380,7 @@
     },
     "guide": {
       "name": "Einstellungen",
-      "desc": "Xenostium-Einstellungen"
+      "desc": "Serpantinum-Einstellungen"
     },
     "calendar": {
       "name": "Kalender & Uhr",
@@ -2560,8 +2560,8 @@
     "version_desc": "Versionsinformationen anzeigen und beenden",
     "help_desc": "Diese Hilfemeldung anzeigen und beenden",
     "examples": "Beispiele:",
-    "daemon_stopped": "Xenostium-Daemon beendet.",
-    "daemon_restarted": "Xenostium-Daemon neu gestartet.",
+    "daemon_stopped": "Serpantinum-Daemon beendet.",
+    "daemon_restarted": "Serpantinum-Daemon neu gestartet.",
     "starting_daemon": "Daemon läuft nicht. serpantinumd wird im Hintergrund gestartet...",
     "error_missing_qml": "Fehler: Fehlendes Startziel.",
     "launch_usage": "Verwendung: serpantinum launch <start> [argumente...]",
@@ -2593,7 +2593,7 @@
     "config_desc": "Einstellungen lesen und ändern (get, set, dump, path, edit)",
     "error_unknown_language": "Fehler: Unbekannte Sprache '{CODE}'.",
     "update_available": "Update verfügbar: {LOCAL} -> {REMOTE}",
-    "up_to_date": "Xenostium ist auf dem neuesten Stand ({VERSION}).",
+    "up_to_date": "Serpantinum ist auf dem neuesten Stand ({VERSION}).",
     "state_on": "an",
     "state_off": "aus",
     "error_unknown_theme": "Fehler: Unbekanntes Design '{NAME}'.",
@@ -2604,32 +2604,32 @@
     "trigger_desc": "Eine einmalige Aktion ausführen (idle, notifications, theme, firstlaunch)",
     "settings_desc": "Einstellungsfenster öffnen (optional auf einem bestimmten Tab)",
     "error_unknown_app": "Fehler: Unbekannte App '{ID}'.",
-    "update_desc": "Xenostium-Updates prüfen, herunterladen, anwenden oder zurücksetzen",
+    "update_desc": "Serpantinum-Updates prüfen, herunterladen, anwenden oder zurücksetzen",
     "update": {
       "help_usage": "Verwendung: serpantinum update [check|status|rollback] [Optionen]",
-      "help_desc": "Xenostium-Updates prüfen, herunterladen, anwenden oder zurücksetzen.",
+      "help_desc": "Serpantinum-Updates prüfen, herunterladen, anwenden oder zurücksetzen.",
       "help_cmd_update": "Prüfen, herunterladen, bei Bedarf Systemschritte ausführen und neu starten",
       "help_cmd_check": "Nach verfügbaren Updates suchen, ohne herunterzuladen",
       "help_cmd_status": "Aktuellen Update-Status anzeigen",
       "help_cmd_rollback": "Auf die vorherige installierte Version zurücksetzen",
-      "external_nix": "Xenostium wird von Nix verwaltet. Aktualisieren Sie Ihren Flake-Input.",
-      "external_package": "Xenostium wird vom Paketmanager verwaltet. Aktualisieren Sie es darüber.",
-      "external_dev": "Xenostium läuft aus einem Entwicklungs-Checkout. Ziehen Sie Änderungen per git.",
+      "external_nix": "Serpantinum wird von Nix verwaltet. Aktualisieren Sie Ihren Flake-Input.",
+      "external_package": "Serpantinum wird vom Paketmanager verwaltet. Aktualisieren Sie es darüber.",
+      "external_dev": "Serpantinum läuft aus einem Entwicklungs-Checkout. Ziehen Sie Änderungen per git.",
       "needs_installer": "Diese Installation benötigt den Installer für das selbstaktualisierende Layout. Ausführen: {cmd}",
       "checking": "Suche nach Updates...",
       "check_failed": "Update-Prüfung fehlgeschlagen: {error}",
-      "up_to_date": "Xenostium {version} ist bereits aktuell.",
+      "up_to_date": "Serpantinum {version} ist bereits aktuell.",
       "available_simple": "Update verfügbar: {current} -> {version}",
       "available_system": "Update verfügbar: {current} -> {version} (erfordert Systemschritte: {reasons})",
-      "downloading": "Lade Xenostium {version} herunter...",
+      "downloading": "Lade Serpantinum {version} herunter...",
       "busy": "Ein anderes Update läuft bereits.",
       "stage_failed": "Update-Download fehlgeschlagen: {error}",
-      "running_system_steps": "Führe System-Updateschritte für Xenostium {version} aus...",
+      "running_system_steps": "Führe System-Updateschritte für Serpantinum {version} aus...",
       "system_failed": "System-Updateschritte fehlgeschlagen: {error}",
       "cancelled": "Update abgebrochen.",
-      "ready": "Xenostium {version} ist bereit.",
+      "ready": "Serpantinum {version} ist bereit.",
       "restart_prompt": "Shell jetzt neu starten, um das Update abzuschließen? [Y/n]",
-      "restarting": "Starte Xenostium neu...",
+      "restarting": "Starte Serpantinum neu...",
       "next_login": "Update bereit. Es wird bei der nächsten Anmeldung angewendet.",
       "no_previous": "Keine vorherige Version zum Zurücksetzen verfügbar.",
       "rolled_back": "Zurückgesetzt von {old} auf {new}.",
@@ -2640,10 +2640,10 @@
       "status_tier": "Stufe: {tier}",
       "status_error": "Fehler: {code} ({message})",
       "status_log": "Protokoll: {path}",
-      "repairing_links": "Befehlslinks von Xenostium werden repariert. Möglicherweise sind Administratorrechte erforderlich.",
+      "repairing_links": "Befehlslinks von Serpantinum werden repariert. Möglicherweise sind Administratorrechte erforderlich.",
       "links_repaired": "Befehlslinks repariert.",
       "repair_failed": "Die Befehlslinks konnten nicht repariert werden.",
-      "requirements_missing": "Xenostium {version} benötigt noch Systemkomponenten, die nicht installiert werden konnten. Prüfe die Warnungen oben und führe serpantinum update erneut aus."
+      "requirements_missing": "Serpantinum {version} benötigt noch Systemkomponenten, die nicht installiert werden konnten. Prüfe die Warnungen oben und führe serpantinum update erneut aus."
     },
     "timer_desc": "Countdown-Timer starten, pausieren oder zurücksetzen",
     "stopwatch_desc": "Stoppuhr starten, pausieren, Runde nehmen oder zurücksetzen",
@@ -2859,7 +2859,7 @@
         "new": "Ein Plugin aus der Vorlage erstellen",
         "logs": "Das Protokoll eines Plugins anzeigen",
         "search": "Den Plugin-Marktplatz durchsuchen",
-        "unchecked_note": "Plugins außerhalb des Marktplatzes werden nicht von Xenostium geprüft und müssen zweimal bestätigt werden.",
+        "unchecked_note": "Plugins außerhalb des Marktplatzes werden nicht von Serpantinum geprüft und müssen zweimal bestätigt werden.",
         "popup": "Ein Plugin-Popup öffnen, schließen oder umschalten"
       },
       "core_missing": "serpantinum-core wurde nicht gefunden.",
@@ -2897,15 +2897,15 @@
       "permissions_none": "Dieses Plugin benötigt keine Berechtigungen.",
       "confirm": "Dieses Plugin installieren?",
       "confirm_update": "Dieses Plugin aktualisieren?",
-      "checked_notice": "Von Xenostium bei diesem Commit geprüft.",
-      "checked_available": "Es gibt eine von Xenostium geprüfte Version ({REPO}). Zum Installieren: serpantinum plugin install {ID}",
-      "unchecked_title": "WARNUNG: Dieses Plugin stammt von Dritten und wurde nicht von Xenostium geprüft.",
-      "unchecked_review": "Niemand von Xenostium hat diesen Code überprüft.",
+      "checked_notice": "Von Serpantinum bei diesem Commit geprüft.",
+      "checked_available": "Es gibt eine von Serpantinum geprüfte Version ({REPO}). Zum Installieren: serpantinum plugin install {ID}",
+      "unchecked_title": "WARNUNG: Dieses Plugin stammt von Dritten und wurde nicht von Serpantinum geprüft.",
+      "unchecked_review": "Niemand von Serpantinum hat diesen Code überprüft.",
       "unchecked_access": "Plugins laufen nicht in einer Sandbox und haben deinen vollen Zugriff. Es kann also Schadcode enthalten, der deine Dateien lesen oder löschen oder deine Passwörter stehlen könnte.",
       "unchecked_responsibility": "Du übernimmst die volle Verantwortung für alles, was passiert.",
       "unchecked_continue": "Gib zum Fortfahren yes ein:",
       "unchecked_sure": "Bist du sicher, dass du das wirklich tun willst? Gib yes ein, um {REPO} zu installieren:",
-      "unchecked_no_terminal": "Dieses Plugin wurde nicht von Xenostium geprüft. Es kann nur in einem Terminal installiert oder aktualisiert werden, wo du es selbst bestätigen kannst.",
+      "unchecked_no_terminal": "Dieses Plugin wurde nicht von Serpantinum geprüft. Es kann nur in einem Terminal installiert oder aktualisiert werden, wo du es selbst bestätigen kannst.",
       "aborted": "Installation abgebrochen.",
       "installed": "{NAME} {VERSION} ({ID}) installiert.",
       "enabled": "{ID} aktiviert.",
@@ -2939,11 +2939,11 @@
   },
   "daemon": {
     "already_running": "Daemon läuft bereits. Beenden...",
-    "shutting_down": "Xenostium-Daemon wird heruntergefahren...",
-    "launching": "Xenostium-Daemon wird gestartet...",
+    "shutting_down": "Serpantinum-Daemon wird heruntergefahren...",
+    "launching": "Serpantinum-Daemon wird gestartet...",
     "cli": {
       "usage": "Verwendung: serpantinumd <befehl> [optionen...]",
-      "description": "Hintergrund-Daemon für die Xenostium Desktop-Shell.",
+      "description": "Hintergrund-Daemon für die Serpantinum Desktop-Shell.",
       "commands": "Befehle:",
       "cmd_start": "Daemon-Dienst starten und Hintergrundprozesse ausführen",
       "cmd_stop": "Laufenden Daemon-Dienst stoppen",
@@ -2953,9 +2953,9 @@
       "opt_vulkan": "Shell mit Vulkan statt OpenGL rendern",
       "opt_version": "Versionsinformationen anzeigen und beenden",
       "opt_help": "Diese Hilfemeldung anzeigen und beenden",
-      "stopped": "Xenostium-Daemon beendet.",
-      "status_running": "Xenostium-Daemon läuft (PID: {PID}).",
-      "status_stopped": "Xenostium-Daemon läuft nicht.",
+      "stopped": "Serpantinum-Daemon beendet.",
+      "status_running": "Serpantinum-Daemon läuft (PID: {PID}).",
+      "status_stopped": "Serpantinum-Daemon läuft nicht.",
       "unknown_arg": "Unbekanntes Argument: {ARG}"
     }
   },
@@ -2969,7 +2969,7 @@
     },
     "os": {
       "error_root": "Fehler: Dieses Skript nicht direkt als root/sudo ausführen. Als normaler Benutzer starten.",
-      "error_unsupported": "Nicht unterstütztes Betriebssystem ({os}). Xenostium unterstützt Arch Linux, Fedora, Void Linux, Gentoo und ihre Derivate.",
+      "error_unsupported": "Nicht unterstütztes Betriebssystem ({os}). Serpantinum unterstützt Arch Linux, Fedora, Void Linux, Gentoo und ihre Derivate.",
       "error_not_found": "Betriebssystem konnte nicht erkannt werden. /etc/os-release nicht gefunden.",
       "unknown_cpu": "Unbekannte CPU",
       "unknown_gpu": "Unbekannt / virtuelle Maschine",
@@ -3016,16 +3016,16 @@
       "menu_install": "Installieren",
       "menu_exit": "Beenden",
       "menu_uninstall": "Deinstallieren",
-      "uninstall_title": "Möchtest du Xenostium wirklich deinstallieren?",
-      "uninstall_removes": "Entfernt werden die Shell, serpantinum-core, serpantinum-audio, serpantinum-gamma, das SDDM-Theme sowie deine Xenostium-Einstellungen, -Zustände und der Cache; thematisierte Apps, Qt und SDDM werden auf die Systemstandards zurückgesetzt.",
+      "uninstall_title": "Möchtest du Serpantinum wirklich deinstallieren?",
+      "uninstall_removes": "Entfernt werden die Shell, serpantinum-core, serpantinum-audio, serpantinum-gamma, das SDDM-Theme sowie deine Serpantinum-Einstellungen, -Zustände und der Cache; thematisierte Apps, Qt und SDDM werden auf die Systemstandards zurückgesetzt.",
       "uninstall_keeps": "Ski, Compositoren, Compositor-Konfigurationen, Hintergrundbilder und Systempakete bleiben unberührt.",
       "uninstall_cancel": "Nein, zurück",
-      "uninstall_confirm": "Ja, Xenostium deinstallieren",
+      "uninstall_confirm": "Ja, Serpantinum deinstallieren",
       "error_no_compositor": "Sie müssen mindestens einen unterstützten Compositor auswählen, bevor Sie fortfahren können.",
       "tagline": "Eine Desktop-Shell, gemacht für dich",
       "support_creator": "Entwickler unterstützen:",
       "buy_coffee": "Wenn dir dieses Projekt gefällt, spendiere mir gerne einen Kaffee!",
-      "installed_success": "✔ Xenostium {ver} ({commit}) erfolgreich installiert.",
+      "installed_success": "✔ Serpantinum {ver} ({commit}) erfolgreich installiert.",
       "failed_packages": "Bei den folgenden Paketen sind während der Installation Fehler aufgetreten:",
       "restart_prompt": "Compositor neu starten oder 'serpantinumd start' ausführen, um zu beginnen.",
       "ask_reboot": "Möchten Sie jetzt neu starten? [y/n] ",
@@ -3074,10 +3074,10 @@
       "hint_filter": "Filtern",
       "hint_toggle_log": "Protokoll umschalten",
       "hint_scroll": "Scrollen",
-      "progress_installing": "Xenostium wird installiert",
-      "progress_updating": "Xenostium wird aktualisiert",
-      "progress_reinstalling": "Xenostium wird neu installiert",
-      "progress_uninstalling": "Xenostium wird deinstalliert",
+      "progress_installing": "Serpantinum wird installiert",
+      "progress_updating": "Serpantinum wird aktualisiert",
+      "progress_reinstalling": "Serpantinum wird neu installiert",
+      "progress_uninstalling": "Serpantinum wird deinstalliert",
       "progress_step_of": "Schritt {current} von {total}",
       "progress_steps_title": "Installationsschritte",
       "progress_output_title": "Live-Ausgabe",
@@ -3116,17 +3116,17 @@
       "backup": "Vorhandene Compositor-Konfigurationen sichern",
       "deps": "Systempakete und Schriftarten installieren",
       "ski": "Dateimanager Ski installieren",
-      "audio": "Xenostium-Audio-Engine installieren",
-      "gamma": "Xenostium-Blaulichtfilter installieren",
-      "core": "Xenostium-Kerndienste installieren",
+      "audio": "Serpantinum-Audio-Engine installieren",
+      "gamma": "Serpantinum-Blaulichtfilter installieren",
+      "core": "Serpantinum-Kerndienste installieren",
       "deploy": "Shell und Compositor-Konfigurationen bereitstellen",
       "sddm": "SDDM-Display-Manager konfigurieren",
       "wallpapers": "Hintergrundbild-Paket installieren",
       "config": "Einstellungen und Dienste initialisieren",
       "finalize": "Versionsstatus speichern und abschließen",
-      "uninstall_stop": "Xenostium und Hintergrunddienste beenden",
+      "uninstall_stop": "Serpantinum und Hintergrunddienste beenden",
       "uninstall_reset": "App-Themes und Qt-Standards zurücksetzen",
-      "uninstall_remove": "Xenostium-Dateien und -Konfigurationen entfernen"
+      "uninstall_remove": "Serpantinum-Dateien und -Konfigurationen entfernen"
     },
     "deps": {
       "syncing": "Systempakete werden synchronisiert und aktualisiert (pacman -Syyu)...",
@@ -3159,41 +3159,41 @@
     "audio": {
       "building": "Keine vorkompilierte Audio-Engine für dieses System, wird aus dem Quellcode gebaut...",
       "checksum_failed": "Der Download der Audio-Engine hat die Prüfsummenprüfung nicht bestanden, wird übersprungen.",
-      "download_failed": "Die Xenostium-Audio-Engine konnte nicht heruntergeladen werden, wird übersprungen. Du kannst sie später über github.com/Im_hate_coding/serpantinum-audio installieren.",
-      "installed": "Xenostium-Audio-Engine {version} installiert",
-      "install_failed": "Die Xenostium-Audio-Engine konnte nicht installiert werden. Der Equalizer funktioniert erst, wenn sie über github.com/Im_hate_coding/serpantinum-audio installiert wird.",
-      "installing": "Xenostium-Audio-Engine wird installiert...",
-      "up_to_date": "-> Xenostium-Audio-Engine {version} ist bereits installiert."
+      "download_failed": "Die Serpantinum-Audio-Engine konnte nicht heruntergeladen werden, wird übersprungen. Du kannst sie später über github.com/ilyamiro/serpantinum-audio installieren.",
+      "installed": "Serpantinum-Audio-Engine {version} installiert",
+      "install_failed": "Die Serpantinum-Audio-Engine konnte nicht installiert werden. Der Equalizer funktioniert erst, wenn sie über github.com/ilyamiro/serpantinum-audio installiert wird.",
+      "installing": "Serpantinum-Audio-Engine wird installiert...",
+      "up_to_date": "-> Serpantinum-Audio-Engine {version} ist bereits installiert."
     },
     "core": {
       "checksum_failed": "Der Download der Kerndienste hat die Prüfsummenprüfung nicht bestanden, wird übersprungen.",
-      "download_failed": "Die Xenostium-Kerndienste konnten nicht heruntergeladen werden, wird übersprungen. Du kannst sie später über github.com/Im_hate_coding/serpantinum-core installieren.",
-      "installed": "Xenostium-Kerndienste {version} installiert",
-      "install_failed": "Die Xenostium-Kerndienste konnten nicht installiert werden. Systemauslastung, Tastatursperranzeigen und die Zwischenablage funktionieren erst, wenn sie über github.com/Im_hate_coding/serpantinum-core installiert werden.",
-      "installing": "Xenostium-Kerndienste werden installiert...",
+      "download_failed": "Die Serpantinum-Kerndienste konnten nicht heruntergeladen werden, wird übersprungen. Du kannst sie später über github.com/ilyamiro/serpantinum-core installieren.",
+      "installed": "Serpantinum-Kerndienste {version} installiert",
+      "install_failed": "Die Serpantinum-Kerndienste konnten nicht installiert werden. Systemauslastung, Tastatursperranzeigen und die Zwischenablage funktionieren erst, wenn sie über github.com/ilyamiro/serpantinum-core installiert werden.",
+      "installing": "Serpantinum-Kerndienste werden installiert...",
       "unsupported_arch": "Vorkompilierte Pakete der Kerndienste gibt es nur für x86_64, wird übersprungen.",
-      "up_to_date": "-> Xenostium-Kerndienste {version} sind bereits installiert."
+      "up_to_date": "-> Serpantinum-Kerndienste {version} sind bereits installiert."
     },
     "wallpapers": {
       "downloading": "Hintergrundbild-Paket wird heruntergeladen...",
       "installing": "Hintergrundbilder werden installiert",
       "up_to_date": "-> Hintergrundbild-Paket {version} ist bereits installiert.",
-      "download_failed": "Das Hintergrundbild-Paket konnte nicht heruntergeladen werden, wird übersprungen. Du kannst es später über github.com/Im_hate_coding/shell-wallpapers herunterladen.",
+      "download_failed": "Das Hintergrundbild-Paket konnte nicht heruntergeladen werden, wird übersprungen. Du kannst es später über github.com/ilyamiro/shell-wallpapers herunterladen.",
       "extract_failed": "Das Hintergrundbild-Archiv konnte nicht entpackt werden, wird übersprungen.",
       "checksum_failed": "Der Download des Hintergrundbild-Pakets hat die Prüfsummenprüfung nicht bestanden, wird übersprungen."
     },
     "gamma": {
       "checksum_failed": "Der Download des Blaulichtfilters hat die Prüfsummenprüfung nicht bestanden, wird übersprungen.",
-      "download_failed": "Der Xenostium-Blaulichtfilter konnte nicht heruntergeladen werden, wird übersprungen. Du kannst ihn später über github.com/Im_hate_coding/serpantinum-gamma installieren.",
-      "installed": "Xenostium-Blaulichtfilter {version} installiert",
-      "install_failed": "Der Xenostium-Blaulichtfilter konnte nicht installiert werden. Er funktioniert erst, wenn er über github.com/Im_hate_coding/serpantinum-gamma installiert wird.",
-      "installing": "Xenostium-Blaulichtfilter wird installiert...",
+      "download_failed": "Der Serpantinum-Blaulichtfilter konnte nicht heruntergeladen werden, wird übersprungen. Du kannst ihn später über github.com/ilyamiro/serpantinum-gamma installieren.",
+      "installed": "Serpantinum-Blaulichtfilter {version} installiert",
+      "install_failed": "Der Serpantinum-Blaulichtfilter konnte nicht installiert werden. Er funktioniert erst, wenn er über github.com/ilyamiro/serpantinum-gamma installiert wird.",
+      "installing": "Serpantinum-Blaulichtfilter wird installiert...",
       "unsupported_arch": "Vorkompilierte Pakete des Blaulichtfilters gibt es nur für x86_64, wird übersprungen.",
-      "up_to_date": "-> Xenostium-Blaulichtfilter {version} ist bereits installiert."
+      "up_to_date": "-> Serpantinum-Blaulichtfilter {version} ist bereits installiert."
     },
     "ski": {
       "checksum_failed": "Der Download von Ski hat die Prüfsummenprüfung nicht bestanden, wird übersprungen.",
-      "download_failed": "Ski konnte nicht heruntergeladen werden, wird übersprungen. Du kannst es später über github.com/Im_hate_coding/Ski installieren.",
+      "download_failed": "Ski konnte nicht heruntergeladen werden, wird übersprungen. Du kannst es später über github.com/ilyamiro/Ski installieren.",
       "installed": "Ski {version} installiert",
       "install_failed": "Ski konnte nicht installiert werden",
       "installing": "Dateimanager Ski wird installiert...",
@@ -3201,10 +3201,10 @@
       "up_to_date": "-> Ski {version} ist bereits installiert."
     },
     "uninstall": {
-      "stopping": "Xenostium und seine Dienste werden beendet...",
+      "stopping": "Serpantinum und seine Dienste werden beendet...",
       "resetting": "App-Themes werden auf die Systemstandards zurückgesetzt...",
-      "removing": "Xenostium-Dateien werden entfernt...",
-      "done": "Xenostium wurde deinstalliert. Entferne die Autostart-Zeile aus deiner Compositor-Konfiguration, falls du sie nicht mehr brauchst."
+      "removing": "Serpantinum-Dateien werden entfernt...",
+      "done": "Serpantinum wurde deinstalliert. Entferne die Autostart-Zeile aus deiner Compositor-Konfiguration, falls du sie nicht mehr brauchst."
     },
     "self_update": {
       "sudo_prompt": "Administratorrechte sind erforderlich, um die System-Updateschritte abzuschließen.",
@@ -3470,7 +3470,7 @@
       "mainFailed": "Hauptdatei konnte nicht geladen werden: {error}",
       "manifestInvalid": "Manifest ist ungültig",
       "manifestMissing": "Manifest fehlt",
-      "newerApi": "Erfordert ein neueres Xenostium",
+      "newerApi": "Erfordert ein neueres Serpantinum",
       "unknownContribution": "Nicht unterstützter Beitrag: {name}",
       "copyFailed": "Das Plugin konnte nicht für das Live-Neuladen vorbereitet werden: {error}",
       "revoked": "Aus dem Marktplatz entfernt",

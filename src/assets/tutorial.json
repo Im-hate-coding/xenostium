@@ -8,7 +8,7 @@
         "title": "Topbar overview",
         "anchor": "top-left",
         "w": "fill", "h": 40, "mt": 4, "ml": 6,
-        "say": "Welcome to Xenostium! Up here is your topbar, giving you quick access to system status, workspaces, media controls, weather, time, and so on",
+        "say": "Welcome to Serpantinum! Up here is your topbar, giving you quick access to system status, workspaces, media controls, weather, time, and so on",
         "sfx": "tutorial/tip.wav"
       },
       {

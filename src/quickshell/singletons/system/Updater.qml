@@ -129,7 +129,7 @@ Singleton {
             SysNotif.send({
                 app: appName,
                 title: I18n.t("updater.notification.update_available_title") || "Update available",
-                body: I18n.t("updater.notification.available_body", { version: ver }) || ("Xenostium " + ver + " is available. Run serpantinum update to install it."),
+                body: I18n.t("updater.notification.available_body", { version: ver }) || ("Serpantinum " + ver + " is available. Run serpantinum update to install it."),
                 icon: "software-update-available",
                 onAction: function() {
                     root._openAboutTab();
@@ -139,7 +139,7 @@ Singleton {
             SysNotif.send({
                 app: appName,
                 title: I18n.t("updater.notification.update_available_title") || "Update available",
-                body: I18n.t("updater.notification.ready_body", { version: ver }) || ("Xenostium " + ver + " is ready. Restart to update."),
+                body: I18n.t("updater.notification.ready_body", { version: ver }) || ("Serpantinum " + ver + " is ready. Restart to update."),
                 icon: "software-update-available",
                 action: "restart=" + (I18n.t("updater.notification.action_restart") || "Restart now"),
                 onAction: function(act) {
@@ -151,7 +151,7 @@ Singleton {
             SysNotif.send({
                 app: appName,
                 title: I18n.t("updater.notification.update_available_title") || "Update available",
-                body: I18n.t("updater.notification.needs_system_body", { version: ver }) || ("Xenostium " + ver + " needs your password to finish installing."),
+                body: I18n.t("updater.notification.needs_system_body", { version: ver }) || ("Serpantinum " + ver + " needs your password to finish installing."),
                 icon: "software-update-available",
                 action: "update=" + (I18n.t("updater.notification.action_update") || "Update"),
                 onAction: function(act) {
@@ -175,7 +175,7 @@ Singleton {
             SysNotif.send({
                 app: appName,
                 title: I18n.t("updater.notification.failed_title") || "Update failed",
-                body: I18n.t("updater.about.rolled_back", { version: root.rolledBackFrom, old: root.rolledBackTo }) || ("Version " + root.rolledBackFrom + " didn't start, so Xenostium went back to " + root.rolledBackTo + "."),
+                body: I18n.t("updater.about.rolled_back", { version: root.rolledBackFrom, old: root.rolledBackTo }) || ("Version " + root.rolledBackFrom + " didn't start, so Serpantinum went back to " + root.rolledBackTo + "."),
                 icon: "dialog-warning",
                 action: "details=" + (I18n.t("updater.notification.action_details") || "Show details"),
                 onAction: function() {
@@ -245,7 +245,7 @@ Singleton {
             let reasonList = Array.isArray(data.reasons) ? data.reasons : [];
             if (reasonList.indexOf("broken_links") >= 0 || (data.links_ok === false && root.kind === "script")) {
                 root.errorCode = "broken_links";
-                root.errorMessage = I18n.t("updater.about.broken_links") || "Some Xenostium commands still point to an old version. Click Repair to fix them.";
+                root.errorMessage = I18n.t("updater.about.broken_links") || "Some Serpantinum commands still point to an old version. Click Repair to fix them.";
             } else {
                 if (!root.errorCode) root.errorCode = "needs_installer";
                 if (!root.errorMessage) root.errorMessage = I18n.t("updater.about.needs_installer") || "Re-run the installer once to enable self-updates.";

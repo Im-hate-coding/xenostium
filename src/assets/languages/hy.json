@@ -1,10 +1,10 @@
 {
   "guide": {
     "about": {
-      "title": "Xenostium",
+      "title": "Serpantinum",
       "loading": "Բեռնվում է...",
       "unknown": "Անհայտ",
-      "version_by": "{author}",
+      "version_by": "v{version} • հեղինակ՝ {author}",
       "hardware": {
         "device_name": "Սարքի անուն",
         "processor": "Պրոցեսոր",
@@ -20,7 +20,7 @@
         "uptime": "Աշխատաժամանակ",
         "default_os": "Linux"
       },
-      "github_repo": "Im_hate_coding/serpantinum"
+      "github_repo": "ilyamiro/serpantinum"
     },
     "tabs": {
       "welcome": "Բարի գալուստ",
@@ -183,14 +183,14 @@
         },
         "update": {
           "title": "Թարմացումների ծանուցումներ",
-          "desc": "Ընտրեք Xenostium-ի թարմացումների ծանուցումների տեսքը"
+          "desc": "Ընտրեք Serpantinum-ի թարմացումների ծանուցումների տեսքը"
         },
         "preview_weather_summary": "Շուտով ուժեղ անձրև",
         "preview_weather_body": "Անձրևը կսկսվի մոտ 20 րոպեից",
         "preview_battery_summary": "Մարտկոցը լիցքաթափվում է",
         "preview_battery_body": "Մնացել է 15%",
         "preview_update_summary": "Թարմացում հասանելի է",
-        "preview_update_body": "Xenostium-ի նոր տարբերակը պատրաստ է",
+        "preview_update_body": "Serpantinum-ի նոր տարբերակը պատրաստ է",
         "tab": {
           "default": "Սովորական",
           "screenshot": "Էկրանի նկար",
@@ -1053,7 +1053,7 @@
     "theme": {
       "font": {
         "title": "Տառատեսակ",
-        "desc": "Ընտրեք Xenostium-ի լռելյայն տառատեսակը",
+        "desc": "Ընտրեք Serpantinum-ի լռելյայն տառատեսակը",
         "select": "Ընտրել..."
       },
       "radius": {
@@ -1207,13 +1207,13 @@
           "failed": "Չհաջողվեց թարմացնել կարգավորումը՝ {line}"
         },
         "hint": {
-          "select_in_app": "Ընտրեք Xenostium թեման հավելվածի կարգավորումներում",
+          "select_in_app": "Ընտրեք Serpantinum թեման հավելվածի կարգավորումներում",
           "restart": "Նոր գույները տեսնելու համար վերագործարկեք բաց պատուհանները",
           "neovim": "Օգտագործելու համար գործարկեք :colorscheme serpantinum",
           "helix": "Նոր գույները տեսնելու համար բաց խմբագրիչներում գործարկեք :config-reload",
           "fastfetch": "Օգտագործելու համար գործարկեք fastfetch -c serpantinum",
-          "spicetify": "Գործարկեք spicetify config current_theme Xenostium, ապա spicetify apply",
-          "discord": "Միացրեք Xenostium-ը հաճախորդի թեմաների կարգավորումներում",
+          "spicetify": "Գործարկեք spicetify config current_theme Serpantinum, ապա spicetify apply",
+          "discord": "Միացրեք Serpantinum-ը հաճախորդի թեմաների կարգավորումներում",
           "emacs": "Գործարկեք M-x load-theme serpantinum՝ այն օգտագործելու համար",
           "steam": "Տեղադրեք Material-Theme-ը Millennium-ով, ապա ընտրեք Matugen-ը դրա գույների կարգավորումներում",
           "heroic": "Heroic-ում սահմանեք անհատական թեմաների ուղին դրա թեմաների թղթապանակին, ապա ընտրեք serpantinum",
@@ -1721,7 +1721,7 @@
       },
       "problems": "Խնդիրներ",
       "revoked_notice": "Չի բեռնվել, այս պլագինը հետ է կանչվել",
-      "unchecked_notice": "Ստուգված չէ Xenostium-ի կողմից։ Թարմացնել կարելի է միայն տերմինալից",
+      "unchecked_notice": "Ստուգված չէ Serpantinum-ի կողմից։ Թարմացնել կարելի է միայն տերմինալից",
       "permissions": "Թույլտվություններ",
       "unknown_permission": "Անհայտ թույլտվություն",
       "reload": "Վերաբեռնել",
@@ -1757,7 +1757,7 @@
         "update_title": "Թարմացնե՞լ այս պլագինը։",
         "already": "Այս պլագինն արդեն տեղադրված է",
         "done": "Պլագինը տեղադրված է",
-        "checked": "Ստուգված է Xenostium-ի կողմից",
+        "checked": "Ստուգված է Serpantinum-ի կողմից",
         "adds": "Ինչ է ավելացնում",
         "new": "Նոր",
         "no_sandbox": "Պլագինները մեկուսացված չեն sandbox-ում։ Դրանք աշխատում են ձեր ամբողջական հասանելիությամբ, իսկ թույլտվությունն անջատելը անջատում է միայն թաղանթի համապատասխան օժանդակ գործառույթը։",
@@ -1788,9 +1788,9 @@
       "app_name": "Թարմացում",
       "update_available_title": "Թարմացում է հասանելի",
       "failed_title": "Թարմացումը ձախողվեց",
-      "available_body": "Xenostium {version}-ը հասանելի է։ Տեղադրելու համար գործարկեք serpantinum update։",
-      "ready_body": "Xenostium {version}-ը պատրաստ է։ Վերագործարկեք թարմացնելու համար։",
-      "needs_system_body": "Xenostium {version}-ի տեղադրումն ավարտելու համար անհրաժեշտ է ձեր գաղտնաբառը։",
+      "available_body": "Serpantinum {version}-ը հասանելի է։ Տեղադրելու համար գործարկեք serpantinum update։",
+      "ready_body": "Serpantinum {version}-ը պատրաստ է։ Վերագործարկեք թարմացնելու համար։",
+      "needs_system_body": "Serpantinum {version}-ի տեղադրումն ավարտելու համար անհրաժեշտ է ձեր գաղտնաբառը։",
       "action_restart": "Վերագործարկել հիմա",
       "action_update": "Թարմացնել",
       "action_details": "Մանրամասներ"
@@ -1811,7 +1811,7 @@
       "failed_title": "Թարմացումը ձախողվեց",
       "failed_generic": "Չհաջողվեց ավարտել թարմացումը։",
       "needs_installer": "Ավտոմատ թարմացումները միացնելու համար մեկ անգամ գործարկեք տեղադրիչը։",
-      "rolled_back": "Տարբերակ {version}-ը չգործարկվեց, ուստի Xenostium-ը վերադարձավ {old}-ին։",
+      "rolled_back": "Տարբերակ {version}-ը չգործարկվեց, ուստի Serpantinum-ը վերադարձավ {old}-ին։",
       "external_nix": "Տարբերակ {version}-ը հասանելի է։ Թարմացրեք ձեր flake մուտքը։",
       "external_package": "Տարբերակ {version}-ը հասանելի է։ Թարմացրեք փաթեթների կառավարիչով։",
       "changelog": "Փոփոխությունների ցանկ",
@@ -1820,7 +1820,7 @@
       "retry": "Կրկնել",
       "show_log": "Ցուցադրել մատյանը",
       "dismiss": "Փակել",
-      "broken_links": "Xenostium-ի որոշ հրամաններ դեռ ցույց են տալիս հին տարբերակը։ Սեղմեք «Ուղղել»՝ դա շտկելու համար։",
+      "broken_links": "Serpantinum-ի որոշ հրամաններ դեռ ցույց են տալիս հին տարբերակը։ Սեղմեք «Ուղղել»՝ դա շտկելու համար։",
       "repair": "Ուղղել"
     },
     "reasons": {
@@ -2239,7 +2239,7 @@
     }
   },
   "start": {
-    "title": "Xenostium",
+    "title": "Serpantinum",
     "made_by": "Ստեղծել է @{author}",
     "welcome": "Բարի գալուստ",
     "tagline": "Աշխատասեղանի թաղանթ՝ ստեղծված",
@@ -2379,7 +2379,7 @@
     },
     "guide": {
       "name": "Կարգավորումներ",
-      "desc": "Xenostium-ի կարգավորումներ"
+      "desc": "Serpantinum-ի կարգավորումներ"
     },
     "calendar": {
       "name": "Օրացույց և ժամացույց",
@@ -2559,8 +2559,8 @@
     "version_desc": "Ցուցադրել տարբերակի տվյալները և դուրս գալ",
     "help_desc": "Ցուցադրել այս օգնության հաղորդագրությունը և դուրս գալ",
     "examples": "Օրինակներ՝",
-    "daemon_stopped": "Xenostium-ի սպասարկիչը կանգնեցված է։",
-    "daemon_restarted": "Xenostium-ի սպասարկիչը վերագործարկված է։",
+    "daemon_stopped": "Serpantinum-ի սպասարկիչը կանգնեցված է։",
+    "daemon_restarted": "Serpantinum-ի սպասարկիչը վերագործարկված է։",
     "starting_daemon": "Սպասարկիչը չի աշխատում։ serpantinumd-ը գործարկվում է հետնամասում...",
     "error_missing_qml": "Սխալ՝ գործարկման թիրախը նշված չէ։",
     "launch_usage": "Օգտագործում՝ serpantinum launch <start> [args...]",
@@ -2592,7 +2592,7 @@
     "config_desc": "Կարդալ և փոխել կարգավորումները (get, set, dump, path, edit)",
     "error_unknown_language": "Սխալ՝ անհայտ լեզու '{CODE}'։",
     "update_available": "Հասանելի է թարմացում՝ {LOCAL} -> {REMOTE}",
-    "up_to_date": "Xenostium-ը թարմ է ({VERSION})։",
+    "up_to_date": "Serpantinum-ը թարմ է ({VERSION})։",
     "state_on": "միացված",
     "state_off": "անջատված",
     "error_unknown_theme": "Սխալ․ անհայտ թեմա '{NAME}'։",
@@ -2603,32 +2603,32 @@
     "trigger_desc": "Կատարել միանգամյա գործողություն (idle, notifications, theme, firstlaunch)",
     "settings_desc": "Բացել կարգավորումների պատուհանը (ըստ ցանկության՝ որոշակի ներդիրում)",
     "error_unknown_app": "Սխալ՝ անհայտ հավելված '{ID}'։",
-    "update_desc": "Ստուգել, ներբեռնել, կիրառել կամ հետ գլորել Xenostium-ի թարմացումները",
+    "update_desc": "Ստուգել, ներբեռնել, կիրառել կամ հետ գլորել Serpantinum-ի թարմացումները",
     "update": {
       "help_usage": "Օգտագործում․ serpantinum update [check|status|rollback] [ընտրանքներ]",
-      "help_desc": "Ստուգել, ներբեռնել, կիրառել կամ հետ գլորել Xenostium-ի թարմացումները։",
+      "help_desc": "Ստուգել, ներբեռնել, կիրառել կամ հետ գլորել Serpantinum-ի թարմացումները։",
       "help_cmd_update": "Ստուգել, ներբեռնել, անհրաժեշտության դեպքում կատարել համակարգային քայլեր և վերագործարկել",
       "help_cmd_check": "Ստուգել հասանելի թարմացումները առանց ներբեռնելու",
       "help_cmd_status": "Ցուցադրել թարմացման ընթացիկ վիճակը",
       "help_cmd_rollback": "Վերադառնալ նախորդ տեղադրված տարբերակին",
-      "external_nix": "Xenostium-ը կառավարվում է Nix-ով։ Թարմացրեք ձեր flake մուտքը։",
-      "external_package": "Xenostium-ը կառավարվում է փաթեթների կառավարիչով։ Թարմացրեք դրա միջոցով։",
-      "external_dev": "Xenostium-ը աշխատում է մշակման կրկնօրինակից։ Թարմացրեք git-ով։",
+      "external_nix": "Serpantinum-ը կառավարվում է Nix-ով։ Թարմացրեք ձեր flake մուտքը։",
+      "external_package": "Serpantinum-ը կառավարվում է փաթեթների կառավարիչով։ Թարմացրեք դրա միջոցով։",
+      "external_dev": "Serpantinum-ը աշխատում է մշակման կրկնօրինակից։ Թարմացրեք git-ով։",
       "needs_installer": "Այս տեղադրմանը անհրաժեշտ է տեղադրիչը ինքնաթարմացման կառուցվածքին անցնելու համար։ Գործարկեք․ {cmd}",
       "checking": "Թարմացումների ստուգում...",
       "check_failed": "Թարմացումների ստուգումը ձախողվեց․ {error}",
-      "up_to_date": "Xenostium {version}-ը արդեն թարմ է։",
+      "up_to_date": "Serpantinum {version}-ը արդեն թարմ է։",
       "available_simple": "Հասանելի է թարմացում․ {current} -> {version}",
       "available_system": "Հասանելի է թարմացում․ {current} -> {version} (անհրաժեշտ են համակարգային քայլեր․ {reasons})",
-      "downloading": "Ներբեռնվում է Xenostium {version}...",
+      "downloading": "Ներբեռնվում է Serpantinum {version}...",
       "busy": "Մեկ այլ թարմացում արդեն ընթացքի մեջ է։",
       "stage_failed": "Թարմացման ներբեռնումը ձախողվեց․ {error}",
-      "running_system_steps": "Կատարվում են համակարգային քայլերը Xenostium {version}-ի համար...",
+      "running_system_steps": "Կատարվում են համակարգային քայլերը Serpantinum {version}-ի համար...",
       "system_failed": "Համակարգային քայլերը ձախողվեցին․ {error}",
       "cancelled": "Թարմացումը չեղարկվեց։",
-      "ready": "Xenostium {version}-ը պատրաստ է։",
+      "ready": "Serpantinum {version}-ը պատրաստ է։",
       "restart_prompt": "Վերագործարկե՞լ շելը հիմա՝ թարմացումն ավարտելու համար։ [Y/n]",
-      "restarting": "Վերագործարկվում է Xenostium-ը...",
+      "restarting": "Վերագործարկվում է Serpantinum-ը...",
       "next_login": "Թարմացումը պատրաստ է։ Այն կկիրառվի հաջորդ մուտքի ժամանակ։",
       "no_previous": "Հետ վերադառնալու նախորդ տարբերակ չկա։",
       "rolled_back": "Վերադարձվեց {old}-ից {new}։",
@@ -2639,10 +2639,10 @@
       "status_tier": "Մակարդակ․ {tier}",
       "status_error": "Սխալ․ {code} ({message})",
       "status_log": "Մատյան․ {path}",
-      "repairing_links": "Xenostium-ի հրամանների հղումները վերականգնվում են։ Կարող է պահանջվել ադմինիստրատորի թույլտվություն։",
+      "repairing_links": "Serpantinum-ի հրամանների հղումները վերականգնվում են։ Կարող է պահանջվել ադմինիստրատորի թույլտվություն։",
       "links_repaired": "Հրամանների հղումները վերականգնվեցին։",
       "repair_failed": "Չհաջողվեց վերականգնել հրամանների հղումները։",
-      "requirements_missing": "Xenostium {version}-ին դեռ անհրաժեշտ են համակարգային բաղադրիչներ, որոնք չտեղադրվեցին։ Ստուգեք վերևի զգուշացումները, ապա կրկին գործարկեք serpantinum update։"
+      "requirements_missing": "Serpantinum {version}-ին դեռ անհրաժեշտ են համակարգային բաղադրիչներ, որոնք չտեղադրվեցին։ Ստուգեք վերևի զգուշացումները, ապա կրկին գործարկեք serpantinum update։"
     },
     "timer_desc": "Սկսել, դադարեցնել կամ զրոյացնել հետհաշվարկի ժամաչափը",
     "stopwatch_desc": "Սկսել, դադարեցնել, շրջան գրանցել կամ զրոյացնել վայրկյանաչափը",
@@ -2858,7 +2858,7 @@
         "new": "Ստեղծել պլագին կաղապարից",
         "logs": "Ցուցադրել պլագինի մատյանը",
         "search": "Որոնել պլագինների խանութում",
-        "unchecked_note": "Խանութից դուրս պլագինները չեն ստուգվում Xenostium-ի կողմից և պահանջում են կրկնակի հաստատում։",
+        "unchecked_note": "Խանութից դուրս պլագինները չեն ստուգվում Serpantinum-ի կողմից և պահանջում են կրկնակի հաստատում։",
         "popup": "Բացել, փակել կամ փոխարկել պլագինի ելնող պատուհանը"
       },
       "core_missing": "serpantinum-core չի գտնվել։",
@@ -2896,15 +2896,15 @@
       "permissions_none": "Այս պլագինը թույլտվություններ չի խնդրում։",
       "confirm": "Տեղադրե՞լ այս պլագինը։",
       "confirm_update": "Թարմացնե՞լ այս պլագինը։",
-      "checked_notice": "Xenostium-ը ստուգել է այս commit-ը։",
-      "checked_available": "Կա Xenostium-ի ստուգած տարբերակ ({REPO})։ Տեղադրելու համար՝ serpantinum plugin install {ID}",
-      "unchecked_title": "ԶԳՈՒՇԱՑՈՒՄ. այս պլագինը երրորդ կողմինն է և ստուգված չէ Xenostium-ի կողմից։",
-      "unchecked_review": "Xenostium-ից ոչ ոք չի վերանայել այս կոդը։",
+      "checked_notice": "Serpantinum-ը ստուգել է այս commit-ը։",
+      "checked_available": "Կա Serpantinum-ի ստուգած տարբերակ ({REPO})։ Տեղադրելու համար՝ serpantinum plugin install {ID}",
+      "unchecked_title": "ԶԳՈՒՇԱՑՈՒՄ. այս պլագինը երրորդ կողմինն է և ստուգված չէ Serpantinum-ի կողմից։",
+      "unchecked_review": "Serpantinum-ից ոչ ոք չի վերանայել այս կոդը։",
       "unchecked_access": "Պլագինները մեկուսացված չեն sandbox-ում և աշխատում են ձեր ամբողջական հասանելիությամբ, ուստի այն կարող է պարունակել վնասակար կոդ, կարդալ կամ ջնջել ձեր ֆայլերը կամ գողանալ ձեր գաղտնաբառերը։",
       "unchecked_responsibility": "Ամբողջ պատասխանատվությունը ցանկացած հետևանքի համար ձերն է։",
       "unchecked_continue": "Շարունակելու համար մուտքագրեք yes.",
       "unchecked_sure": "Վստա՞հ եք, որ ուզում եք դա անել։ {REPO} տեղադրելու համար մուտքագրեք yes.",
-      "unchecked_no_terminal": "Այս պլագինը ստուգված չէ Xenostium-ի կողմից։ Այն կարելի է տեղադրել կամ թարմացնել միայն տերմինալից, որտեղ կարող եք ինքներդ հաստատել։",
+      "unchecked_no_terminal": "Այս պլագինը ստուգված չէ Serpantinum-ի կողմից։ Այն կարելի է տեղադրել կամ թարմացնել միայն տերմինալից, որտեղ կարող եք ինքներդ հաստատել։",
       "aborted": "Տեղադրումը չեղարկվեց։",
       "installed": "Տեղադրվեց {NAME} {VERSION} ({ID})։",
       "enabled": "{ID}-ը միացվեց։",
@@ -2938,11 +2938,11 @@
   },
   "daemon": {
     "already_running": "Սպասարկիչն արդեն աշխատում է։ Դուրս է գալիս...",
-    "shutting_down": "Xenostium-ի սպասարկիչն անջատվում է...",
-    "launching": "Xenostium-ի սպասարկիչը գործարկվում է...",
+    "shutting_down": "Serpantinum-ի սպասարկիչն անջատվում է...",
+    "launching": "Serpantinum-ի սպասարկիչը գործարկվում է...",
     "cli": {
       "usage": "Օգտագործում՝ serpantinumd <command> [options...]",
-      "description": "Xenostium աշխատասեղանի թաղանթի հետնամասային սպասարկիչ։",
+      "description": "Serpantinum աշխատասեղանի թաղանթի հետնամասային սպասարկիչ։",
       "commands": "Հրամաններ՝",
       "cmd_start": "Գործարկել սպասարկիչն ու հետնամասային աշխատիչները",
       "cmd_stop": "Կանգնեցնել աշխատող սպասարկիչը",
@@ -2952,9 +2952,9 @@
       "opt_vulkan": "Ցուցադրել շելլը Vulkan-ով OpenGL-ի փոխարեն",
       "opt_version": "Ցուցադրել տարբերակի տվյալները և դուրս գալ",
       "opt_help": "Ցուցադրել այս օգնության հաղորդագրությունը և դուրս գալ",
-      "stopped": "Xenostium-ի սպասարկիչը կանգնեցված է։",
-      "status_running": "Xenostium-ի սպասարկիչն աշխատում է (PID՝ {PID})։",
-      "status_stopped": "Xenostium-ի սպասարկիչը չի աշխատում։",
+      "stopped": "Serpantinum-ի սպասարկիչը կանգնեցված է։",
+      "status_running": "Serpantinum-ի սպասարկիչն աշխատում է (PID՝ {PID})։",
+      "status_stopped": "Serpantinum-ի սպասարկիչը չի աշխատում։",
       "unknown_arg": "Անհայտ փաստարկ՝ {ARG}"
     }
   },
@@ -2968,7 +2968,7 @@
     },
     "os": {
       "error_root": "Սխալ՝ այս սկրիպտը մի գործարկեք անմիջապես root/sudo-ով։ Գործարկեք սովորական օգտատիրոջ անունից։",
-      "error_unsupported": "Չաջակցվող ՕՀ ({os})։ Xenostium-ը աջակցում է Arch Linux-ին, Fedora-ին, Void Linux-ին, Gentoo-ին և դրանց ածանցյալներին։",
+      "error_unsupported": "Չաջակցվող ՕՀ ({os})։ Serpantinum-ը աջակցում է Arch Linux-ին, Fedora-ին, Void Linux-ին, Gentoo-ին և դրանց ածանցյալներին։",
       "error_not_found": "Չհաջողվեց որոշել ՕՀ-ն։ /etc/os-release-ը չի գտնվել։",
       "unknown_cpu": "Անհայտ CPU",
       "unknown_gpu": "Անհայտ / վիրտուալ մեքենա",
@@ -3015,16 +3015,16 @@
       "menu_install": "Տեղադրել",
       "menu_exit": "Դուրս գալ",
       "menu_uninstall": "Ապատեղադրել",
-      "uninstall_title": "Վստա՞հ եք, որ ցանկանում եք ապատեղադրել Xenostium-ը",
-      "uninstall_removes": "Կհեռացվեն շելը, serpantinum-core, serpantinum-audio, serpantinum-gamma, SDDM թեման, ինչպես նաև Xenostium-ի կարգավորումները, վիճակը և քեշը, իսկ հավելվածների, Qt-ի և SDDM-ի տեսքը կվերադառնա համակարգային լռելյայնին։",
+      "uninstall_title": "Վստա՞հ եք, որ ցանկանում եք ապատեղադրել Serpantinum-ը",
+      "uninstall_removes": "Կհեռացվեն շելը, serpantinum-core, serpantinum-audio, serpantinum-gamma, SDDM թեման, ինչպես նաև Serpantinum-ի կարգավորումները, վիճակը և քեշը, իսկ հավելվածների, Qt-ի և SDDM-ի տեսքը կվերադառնա համակարգային լռելյայնին։",
       "uninstall_keeps": "Ski-ը, կոմպոզիտորները, դրանց կարգավորումները, պաստառները և համակարգային փաթեթները մնում են անփոփոխ։",
       "uninstall_cancel": "Ոչ, հետ",
-      "uninstall_confirm": "Այո, ապատեղադրել Xenostium-ը",
+      "uninstall_confirm": "Այո, ապատեղադրել Serpantinum-ը",
       "error_no_compositor": "Շարունակելուց առաջ պետք է ընտրեք առնվազն մեկ աջակցվող կոմպոզիտոր։",
       "tagline": "Աշխատասեղանի թաղանթ՝ ստեղծված ձեզ համար",
       "support_creator": "Աջակցեք ստեղծողին՝",
       "buy_coffee": "Եթե ձեզ դուր է գալիս այս նախագիծը, կարող եք ինձ սուրճ հյուրասիրել։",
-      "installed_success": "✔ Xenostium {ver} ({commit})-ը հաջողությամբ տեղադրվեց։",
+      "installed_success": "✔ Serpantinum {ver} ({commit})-ը հաջողությամբ տեղադրվեց։",
       "failed_packages": "Հետևյալ փաթեթների տեղադրման ժամանակ սխալներ առաջացան՝",
       "restart_prompt": "Սկսելու համար վերագործարկեք կոմպոզիտորը կամ կատարեք 'serpantinumd start' հրամանը։",
       "ask_reboot": "Ցանկանո՞ւմ եք վերագործարկել։ [y/n] ",
@@ -3073,10 +3073,10 @@
       "hint_filter": "Զտել",
       "hint_toggle_log": "Ցույց տալ/թաքցնել մատյանը",
       "hint_scroll": "Ոլորել",
-      "progress_installing": "Xenostium-ի տեղադրում",
-      "progress_updating": "Xenostium-ի թարմացում",
-      "progress_reinstalling": "Xenostium-ի վերատեղադրում",
-      "progress_uninstalling": "Xenostium-ի ապատեղադրում",
+      "progress_installing": "Serpantinum-ի տեղադրում",
+      "progress_updating": "Serpantinum-ի թարմացում",
+      "progress_reinstalling": "Serpantinum-ի վերատեղադրում",
+      "progress_uninstalling": "Serpantinum-ի ապատեղադրում",
       "progress_step_of": "Քայլ {current} / {total}",
       "progress_steps_title": "Տեղադրման քայլեր",
       "progress_output_title": "Ուղիղ ելք",
@@ -3140,41 +3140,41 @@
     "audio": {
       "building": "Այս համակարգի համար պատրաստի աուդիո շարժիչ չկա, կառուցվում է սկզբնական կոդից...",
       "checksum_failed": "Աուդիո շարժիչի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium աուդիո շարժիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/Im_hate_coding/serpantinum-audio-ից։",
-      "installed": "Xenostium աուդիո շարժիչ {version} տեղադրվեց",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium աուդիո շարժիչը։ Էկվալայզերը չի աշխատի, մինչև այն չտեղադրվի github.com/Im_hate_coding/serpantinum-audio-ից։",
-      "installing": "Xenostium աուդիո շարժիչը տեղադրվում է...",
-      "up_to_date": "-> Xenostium աուդիո շարժիչ {version}-ը արդեն տեղադրված է։"
+      "download_failed": "Չհաջողվեց ներբեռնել Serpantinum աուդիո շարժիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/ilyamiro/serpantinum-audio-ից։",
+      "installed": "Serpantinum աուդիո շարժիչ {version} տեղադրվեց",
+      "install_failed": "Չհաջողվեց տեղադրել Serpantinum աուդիո շարժիչը։ Էկվալայզերը չի աշխատի, մինչև այն չտեղադրվի github.com/ilyamiro/serpantinum-audio-ից։",
+      "installing": "Serpantinum աուդիո շարժիչը տեղադրվում է...",
+      "up_to_date": "-> Serpantinum աուդիո շարժիչ {version}-ը արդեն տեղադրված է։"
     },
     "core": {
       "checksum_failed": "Հիմնական ծառայությունների ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium հիմնական ծառայությունները, բաց է թողնվում։ Կարող եք տեղադրել դրանք ավելի ուշ github.com/Im_hate_coding/serpantinum-core-ից։",
-      "installed": "Xenostium հիմնական ծառայություններ {version} տեղադրվեցին",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium հիմնական ծառայությունները։ Համակարգի օգտագործումը, ստեղնաշարի կողպման ցուցիչները և clipboard-ը չեն աշխատի, մինչև դրանք չտեղադրվեն github.com/Im_hate_coding/serpantinum-core-ից։",
-      "installing": "Xenostium հիմնական ծառայությունները տեղադրվում են...",
+      "download_failed": "Չհաջողվեց ներբեռնել Serpantinum հիմնական ծառայությունները, բաց է թողնվում։ Կարող եք տեղադրել դրանք ավելի ուշ github.com/ilyamiro/serpantinum-core-ից։",
+      "installed": "Serpantinum հիմնական ծառայություններ {version} տեղադրվեցին",
+      "install_failed": "Չհաջողվեց տեղադրել Serpantinum հիմնական ծառայությունները։ Համակարգի օգտագործումը, ստեղնաշարի կողպման ցուցիչները և clipboard-ը չեն աշխատի, մինչև դրանք չտեղադրվեն github.com/ilyamiro/serpantinum-core-ից։",
+      "installing": "Serpantinum հիմնական ծառայությունները տեղադրվում են...",
       "unsupported_arch": "Հիմնական ծառայությունների պատրաստի փաթեթներ կան միայն x86_64-ի համար, բաց է թողնվում։",
-      "up_to_date": "-> Xenostium հիմնական ծառայություններ {version}-ը արդեն տեղադրված են։"
+      "up_to_date": "-> Serpantinum հիմնական ծառայություններ {version}-ը արդեն տեղադրված են։"
     },
     "wallpapers": {
       "downloading": "Պաստառների փաթեթը ներբեռնվում է...",
       "installing": "Պաստառները տեղադրվում են",
       "up_to_date": "-> Պաստառների փաթեթ {version}-ն արդեն տեղադրված է։",
-      "download_failed": "Չհաջողվեց ներբեռնել պաստառների փաթեթը, բաց է թողնվում։ Կարող եք ներբեռնել այն ավելի ուշ github.com/Im_hate_coding/shell-wallpapers-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել պաստառների փաթեթը, բաց է թողնվում։ Կարող եք ներբեռնել այն ավելի ուշ github.com/ilyamiro/shell-wallpapers-ից։",
       "extract_failed": "Չհաջողվեց բացել պաստառների արխիվը, բաց է թողնվում։",
       "checksum_failed": "Պաստառների փաթեթի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։"
     },
     "gamma": {
       "checksum_failed": "Կապույտ լույսի զտիչի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium կապույտ լույսի զտիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/Im_hate_coding/serpantinum-gamma-ից։",
-      "installed": "Xenostium կապույտ լույսի զտիչ {version} տեղադրվեց",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium կապույտ լույսի զտիչը։ Այն չի աշխատի, մինչև չտեղադրվի github.com/Im_hate_coding/serpantinum-gamma-ից։",
-      "installing": "Xenostium կապույտ լույսի զտիչը տեղադրվում է...",
+      "download_failed": "Չհաջողվեց ներբեռնել Serpantinum կապույտ լույսի զտիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/ilyamiro/serpantinum-gamma-ից։",
+      "installed": "Serpantinum կապույտ լույսի զտիչ {version} տեղադրվեց",
+      "install_failed": "Չհաջողվեց տեղադրել Serpantinum կապույտ լույսի զտիչը։ Այն չի աշխատի, մինչև չտեղադրվի github.com/ilyamiro/serpantinum-gamma-ից։",
+      "installing": "Serpantinum կապույտ լույսի զտիչը տեղադրվում է...",
       "unsupported_arch": "Կապույտ լույսի զտիչի պատրաստի փաթեթներ կան միայն x86_64-ի համար, բաց է թողնվում։",
-      "up_to_date": "-> Xenostium կապույտ լույսի զտիչ {version}-ը արդեն տեղադրված է։"
+      "up_to_date": "-> Serpantinum կապույտ լույսի զտիչ {version}-ը արդեն տեղադրված է։"
     },
     "ski": {
       "checksum_failed": "Ski-ի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Ski-ն, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/Im_hate_coding/Ski-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել Ski-ն, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/ilyamiro/Ski-ից։",
       "installed": "Ski {version} տեղադրվեց",
       "install_failed": "Չհաջողվեց տեղադրել Ski-ն",
       "installing": "Ski ֆայլերի կառավարիչը տեղադրվում է...",
@@ -3182,10 +3182,10 @@
       "up_to_date": "-> Ski {version}-ը արդեն տեղադրված է։"
     },
     "uninstall": {
-      "stopping": "Xenostium-ի և նրա ծառայությունների դադարեցում...",
+      "stopping": "Serpantinum-ի և նրա ծառայությունների դադարեցում...",
       "resetting": "Հավելվածների թեմաների վերակայում համակարգային լռելյայնի...",
-      "removing": "Xenostium-ի ֆայլերի հեռացում...",
-      "done": "Xenostium-ը ապատեղադրված է։ Եթե այլևս պետք չէ, հեռացրեք ինքնագործարկման տողը կոմպոզիտորի կարգավորումներից։"
+      "removing": "Serpantinum-ի ֆայլերի հեռացում...",
+      "done": "Serpantinum-ը ապատեղադրված է։ Եթե այլևս պետք չէ, հեռացրեք ինքնագործարկման տողը կոմպոզիտորի կարգավորումներից։"
     },
     "steps": {
       "prepare": "Նախապատրաստել հեռաչափությունը և միջավայրը",
@@ -3193,17 +3193,17 @@
       "backup": "Պահուստավորել կոմպոզիտորների առկա կարգավորումները",
       "deps": "Տեղադրել համակարգային փաթեթները և տառատեսակները",
       "ski": "Տեղադրել Ski ֆայլերի կառավարիչը",
-      "audio": "Տեղադրել Xenostium աուդիո շարժիչը",
-      "gamma": "Տեղադրել Xenostium կապույտ լույսի զտիչը",
-      "core": "Տեղադրել Xenostium հիմնական ծառայությունները",
+      "audio": "Տեղադրել Serpantinum աուդիո շարժիչը",
+      "gamma": "Տեղադրել Serpantinum կապույտ լույսի զտիչը",
+      "core": "Տեղադրել Serpantinum հիմնական ծառայությունները",
       "deploy": "Տեղակայել շելը և կոմպոզիտորների կարգավորումները",
       "sddm": "Կարգավորել SDDM էկրանի կառավարիչը",
       "wallpapers": "Տեղադրել պաստառների փաթեթը",
       "config": "Սկզբնարժեքավորել կարգավորումներն ու ծառայությունները",
       "finalize": "Պահել տարբերակի վիճակը և ավարտել",
-      "uninstall_stop": "Դադարեցնել Xenostium-ը և դեմոնները",
+      "uninstall_stop": "Դադարեցնել Serpantinum-ը և դեմոնները",
       "uninstall_reset": "Վերակայել հավելվածների թեմաները և Qt լռելյայն կարգավորումները",
-      "uninstall_remove": "Հեռացնել Xenostium-ի ֆայլերը և կարգավորումները"
+      "uninstall_remove": "Հեռացնել Serpantinum-ի ֆայլերը և կարգավորումները"
     },
     "self_update": {
       "sudo_prompt": "Համակարգային թարմացման քայլերն ավարտելու համար անհրաժեշտ են ադմինիստրատորի իրավունքներ։",
@@ -3469,7 +3469,7 @@
       "mainFailed": "Հիմնական ֆայլը չհաջողվեց բեռնել՝ {error}",
       "manifestInvalid": "Մանիֆեստը վավեր չէ",
       "manifestMissing": "Մանիֆեստը բացակայում է",
-      "newerApi": "Պահանջվում է Xenostium-ի ավելի նոր տարբերակ",
+      "newerApi": "Պահանջվում է Serpantinum-ի ավելի նոր տարբերակ",
       "unknownContribution": "Չաջակցվող ներդրում՝ {name}",
       "copyFailed": "Չհաջողվեց պատրաստել պլագինը կենդանի վերաբեռնման համար՝ {error}",
       "revoked": "Հեռացված է խանութից",
