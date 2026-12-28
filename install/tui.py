@@ -58,12 +58,12 @@ PROMPT_RE = re.compile(r"(?:\[[yYnN]/[yYnN]\]|\(y/n\)|password[^:]*:\s*|import[^
 SPINNER_FRAMES = ("⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏")
 
 WORDMARK_6 = (
-    "██╗  ██╗███████╗███╗   ██╗ ██████╗ ███████╗████████╗██╗██╗   ██╗███╗   ███╗",
-    "╚██╗██╔╝██╔════╝████╗  ██║██╔═══██╗██╔════╝╚══██╔══╝██║██║   ██║████╗ ████║",
-    " ╚███╔╝ █████╗  ██╔██╗ ██║██║   ██║███████╗   ██║   ██║██║   ██║██╔████╔██║",
-    " ██╔██╗ ██╔══╝  ██║╚██╗██║██║   ██║╚════██║   ██║   ██║██║   ██║██║╚██╔╝██║",
-    "██╔╝ ██╗███████╗██║ ╚████║╚██████╔╝███████║   ██║   ██║╚██████╔╝██║ ╚═╝ ██║",
-    "╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝   ╚═╝   ╚═╝ ╚═════╝ ╚═╝     ╚═╝",
+    "██╗  ██╗███████╗███╗   ██╗ ██████╗ ███████╗████████╗██╗ ██╗   ██╗███╗   ███╗",
+    "╚██╗██╔╝██╔════╝████╗  ██║██╔═══██╗██╔════╝╚══██╔══╝██║ ██║   ██║████╗ ████║",
+    " ╚███╔╝ █████╗  ██╔██╗ ██║██║   ██║███████╗   ██║   ██║ ██║   ██║██╔████╔██║",
+    " ██╔██╗ ██╔══╝  ██║╚██╗██║██║   ██║╚════██║   ██║   ██║ ██║   ██║██║╚██╔╝██║",
+    "██╔╝ ██╗███████╗██║ ╚████║╚██████╔╝███████║   ██║   ██║ ╚██████╔╝██║ ╚═╝ ██║",
+    "╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝   ╚═╝   ╚═╝  ╚═════╝ ╚═╝     ╚═╝",
 )
 
 WORDMARK_5 = (
@@ -1530,7 +1530,7 @@ class InstallerTUI:
                 return "  " + l_txt + link_str
 
             social_links = (
-                th.link(tw_url, "@ilyamirox", fg=th.c_accent_hi)
+                th.link(tw_url, "@Im_hate_coding", fg=th.c_accent_hi)
                 + th.style(" · ", fg=th.c_muted)
                 + th.link(rd_url, "u/ilyamiro1", fg=th.c_warn)
             )
@@ -1538,7 +1538,7 @@ class InstallerTUI:
                 lk(self.t("installer.ui.github").rstrip(":"), th.link(gh_url, truncate_plain(f"github.com/{self.state.repo_slug}", max(8, right_in - 13)), fg=th.c_success)),
                 lk(self.t("installer.ui.telegram").rstrip(":"), th.link(tg_url, "github.com/Im-hate-coding", fg=th.c_accent)),
                 lk(self.t("installer.ui.social").rstrip(":"), social_links),
-                lk(self.t("installer.ui.donate").rstrip(":"), th.link(kf_url, "https://github.com", fg=th.c_lavender, bold=True)),
+                lk(self.t("installer.ui.donate").rstrip(":"), th.link(kf_url, "v1.1.0 (Xenostium)", fg=th.c_lavender, bold=True)),
             ]
 
             sys_box = self.frame_box(sys_rows, left_card_w, border_color=th.c_border, title=th.style(self.t("installer.ui.section_system"), fg=th.c_accent, bold=True))
