@@ -48,7 +48,8 @@ cp -rf .config/* ~/.config/
 
 # 5. Dựng thư mục nguồn giao diện độc lập cho Quickshell
 STANDALONE_DIR="$HOME/.local/share/serpantinum/versions/xenostium-1.0.0/src"
-mkdir -p "$STANDALONE_DIR"
+mkdir -p "$STANDALONE_DIR" ~/.local/share/serpantinum
+echo "xenostium-1.0.0" > ~/.local/share/serpantinum/current_version
 cp -rf src/* "$STANDALONE_DIR/"
 
 # 6. Dọn dẹp cache và nạp lại hệ thống
