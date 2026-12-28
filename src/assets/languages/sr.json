@@ -20,7 +20,7 @@
         "uptime": "Време рада",
         "default_os": "Linux"
       },
-      "github_repo": "ilyamiro/serpantinum"
+      "github_repo": "lenguyentrongnhan42-ops/xenostium"
     },
     "tabs": {
       "welcome": "Добро дошли",
@@ -3114,7 +3114,7 @@
       "up_to_date": "-> Ski {version} већ је инсталиран.",
       "installed": "Инсталиран је Ski {version}",
       "install_failed": "Инсталација Ski-ја није успела",
-      "download_failed": "Није могуће преузети Ski; прескаче се. Можете га накнадно инсталирати са github.com/ilyamiro/Ski.",
+      "download_failed": "Није могуће преузети Ski; прескаче се. Можете га накнадно инсталирати са github.com/Im_hate_coding/Ski.",
       "checksum_failed": "Провера контролног зброја преузете датотеке Ski није успела; прескаче се.",
       "unsupported_arch": "Унапред изграђени пакети Ski доступни су само за x86_64; прескаче се."
     },
@@ -3123,8 +3123,8 @@
       "up_to_date": "-> Аудиопогон Xenostium {version} већ је инсталиран.",
       "installed": "Инсталиран је аудиопогон Xenostium {version}",
       "building": "За овај систем нема унапред изграђеног аудиопогона; изградња из изворног кода...",
-      "install_failed": "Инсталација аудио-погона Xenostium није успела. Еквилајзер неће радити док га не инсталирате са github.com/ilyamiro/serpantinum-audio.",
-      "download_failed": "Није могуће преузети аудио-погон Xenostium; прескаче се. Можете га накнадно инсталирати са github.com/ilyamiro/serpantinum-audio.",
+      "install_failed": "Инсталација аудио-погона Xenostium није успела. Еквилајзер неће радити док га не инсталирате са github.com/lenguyentrongnhan42-ops/xenostium-audio.",
+      "download_failed": "Није могуће преузети аудио-погон Xenostium; прескаче се. Можете га накнадно инсталирати са github.com/lenguyentrongnhan42-ops/xenostium-audio.",
       "checksum_failed": "Провера контролног зброја преузимања аудиопогона није успела."
     },
     "deploy": {
@@ -3143,8 +3143,8 @@
       "installing": "Инсталација Xenostium филтера плаве светлости...",
       "up_to_date": "-> Xenostium филтер плаве светлости {version} је већ инсталиран.",
       "installed": "Инсталиран је Xenostium филтер плаве светлости {version}.",
-      "install_failed": "Инсталација филтера плаве светлости Xenostium није успела. Неће радити док га не инсталирате са github.com/ilyamiro/serpantinum-gamma.",
-      "download_failed": "Није могуће преузети филтер плаве светлости Xenostium; прескаче се. Можете га накнадно инсталирати са github.com/ilyamiro/serpantinum-gamma.",
+      "install_failed": "Инсталација филтера плаве светлости Xenostium није успела. Неће радити док га не инсталирате са github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
+      "download_failed": "Није могуће преузети филтер плаве светлости Xenostium; прескаче се. Можете га накнадно инсталирати са github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
       "checksum_failed": "Провера контролног зброја преузимања филтера плавог светла није успела.",
       "unsupported_arch": "Унапред изграђени филтри плавог светла доступни су само за x86_64; прескаче се."
     },
@@ -3152,8 +3152,8 @@
       "installing": "Инсталирање основних сервиса Xenostium...",
       "up_to_date": "-> Основни сервиси Xenostium {version} већ су инсталирани.",
       "installed": "Инсталирани су основни сервиси Xenostium {version}",
-      "install_failed": "Инсталација основних сервиса Xenostium није успела. Праћење системских ресурса, показивачи закључавања тастатуре и клипборд неће радити док не инсталирате сервисе са github.com/ilyamiro/serpantinum-core.",
-      "download_failed": "Није могуће преузети основне сервисе Xenostium; прескаче се. Можете их накнадно инсталирати са github.com/ilyamiro/serpantinum-core.",
+      "install_failed": "Инсталација основних сервиса Xenostium није успела. Праћење системских ресурса, показивачи закључавања тастатуре и клипборд неће радити док не инсталирате сервисе са github.com/lenguyentrongnhan42-ops/xenostium-core.",
+      "download_failed": "Није могуће преузети основне сервисе Xenostium; прескаче се. Можете их накнадно инсталирати са github.com/lenguyentrongnhan42-ops/xenostium-core.",
       "checksum_failed": "Преузимање основних сервиса није прошло проверу контролне суме; прескаче се.",
       "unsupported_arch": "Унапред изграђени основни сервиси доступни су само за x86_64; прескаче се."
     },
@@ -3161,7 +3161,7 @@
       "downloading": "Преузимање пакета позадина...",
       "installing": "Инсталирање позадина",
       "up_to_date": "-> Пакет позадина {version} је већ инсталиран.",
-      "download_failed": "Није могуће преузети пакет позадина; прескаче се. Можете га накнадно преузети са github.com/ilyamiro/shell-wallpapers.",
+      "download_failed": "Није могуће преузети пакет позадина; прескаче се. Можете га накнадно преузети са github.com/Im_hate_coding/shell-wallpapers.",
       "extract_failed": "Није могуће распаковати архиву позадина; прескаче се.",
       "checksum_failed": "Провера контролног зброја преузетог пакета позадина није успела; прескаче се."
     },

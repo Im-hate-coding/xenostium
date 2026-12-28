@@ -20,7 +20,7 @@
         "uptime": "Uptime",
         "default_os": "Linux"
       },
-      "github_repo": "ilyamiro/serpantinum"
+      "github_repo": "lenguyentrongnhan42-ops/xenostium"
     },
     "tabs": {
       "welcome": "Welkom",
@@ -3142,17 +3142,17 @@
     "audio": {
       "building": "Geen vooraf gebouwde audio-engine voor dit systeem, wordt gebouwd vanuit de broncode...",
       "checksum_failed": "De download van de audio-engine is niet door de checksumcontrole gekomen, wordt overgeslagen.",
-      "download_failed": "Kon de Xenostium-audio-engine niet downloaden, wordt overgeslagen. Je kunt hem later installeren via github.com/ilyamiro/serpantinum-audio.",
+      "download_failed": "Kon de Xenostium-audio-engine niet downloaden, wordt overgeslagen. Je kunt hem later installeren via github.com/lenguyentrongnhan42-ops/xenostium-audio.",
       "installed": "Xenostium-audio-engine {version} geïnstalleerd",
-      "install_failed": "Installeren van de Xenostium-audio-engine mislukt. De equalizer werkt pas als hij is geïnstalleerd via github.com/ilyamiro/serpantinum-audio.",
+      "install_failed": "Installeren van de Xenostium-audio-engine mislukt. De equalizer werkt pas als hij is geïnstalleerd via github.com/lenguyentrongnhan42-ops/xenostium-audio.",
       "installing": "Xenostium-audio-engine wordt geïnstalleerd...",
       "up_to_date": "-> Xenostium-audio-engine {version} is al geïnstalleerd."
     },
     "core": {
       "checksum_failed": "De download van de kernservices is niet door de checksumcontrole gekomen, wordt overgeslagen.",
-      "download_failed": "Kon de Xenostium-kernservices niet downloaden, wordt overgeslagen. Je kunt ze later installeren via github.com/ilyamiro/serpantinum-core.",
+      "download_failed": "Kon de Xenostium-kernservices niet downloaden, wordt overgeslagen. Je kunt ze later installeren via github.com/lenguyentrongnhan42-ops/xenostium-core.",
       "installed": "Xenostium-kernservices {version} geïnstalleerd",
-      "install_failed": "Installeren van de Xenostium-kernservices mislukt. Systeemgebruik, toetsenbordvergrendelingsindicatoren en het klembord werken pas als ze zijn geïnstalleerd via github.com/ilyamiro/serpantinum-core.",
+      "install_failed": "Installeren van de Xenostium-kernservices mislukt. Systeemgebruik, toetsenbordvergrendelingsindicatoren en het klembord werken pas als ze zijn geïnstalleerd via github.com/lenguyentrongnhan42-ops/xenostium-core.",
       "installing": "Xenostium-kernservices worden geïnstalleerd...",
       "unsupported_arch": "Vooraf gebouwde pakketten van de kernservices bestaan alleen voor x86_64, wordt overgeslagen.",
       "up_to_date": "-> Xenostium-kernservices {version} zijn al geïnstalleerd."
@@ -3161,22 +3161,22 @@
       "downloading": "Achtergrondpakket downloaden...",
       "installing": "Achtergronden installeren",
       "up_to_date": "-> Achtergrondpakket {version} is al geïnstalleerd.",
-      "download_failed": "Kon het achtergrondpakket niet downloaden, wordt overgeslagen. Je kunt het later downloaden via github.com/ilyamiro/shell-wallpapers.",
+      "download_failed": "Kon het achtergrondpakket niet downloaden, wordt overgeslagen. Je kunt het later downloaden via github.com/Im_hate_coding/shell-wallpapers.",
       "extract_failed": "Kon het achtergrondarchief niet uitpakken, wordt overgeslagen.",
       "checksum_failed": "De download van het achtergrondpakket is niet door de checksumcontrole gekomen, wordt overgeslagen."
     },
     "gamma": {
       "checksum_failed": "De download van het blauwlichtfilter is niet door de checksumcontrole gekomen, wordt overgeslagen.",
-      "download_failed": "Kon het Xenostium-blauwlichtfilter niet downloaden, wordt overgeslagen. Je kunt het later installeren via github.com/ilyamiro/serpantinum-gamma.",
+      "download_failed": "Kon het Xenostium-blauwlichtfilter niet downloaden, wordt overgeslagen. Je kunt het later installeren via github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
       "installed": "Xenostium-blauwlichtfilter {version} geïnstalleerd",
-      "install_failed": "Installeren van het Xenostium-blauwlichtfilter mislukt. Het werkt pas als het is geïnstalleerd via github.com/ilyamiro/serpantinum-gamma.",
+      "install_failed": "Installeren van het Xenostium-blauwlichtfilter mislukt. Het werkt pas als het is geïnstalleerd via github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
       "installing": "Xenostium-blauwlichtfilter wordt geïnstalleerd...",
       "unsupported_arch": "Vooraf gebouwde pakketten van het blauwlichtfilter bestaan alleen voor x86_64, wordt overgeslagen.",
       "up_to_date": "-> Xenostium-blauwlichtfilter {version} is al geïnstalleerd."
     },
     "ski": {
       "checksum_failed": "De download van Ski is niet door de checksumcontrole gekomen, wordt overgeslagen.",
-      "download_failed": "Kon Ski niet downloaden, wordt overgeslagen. Je kunt het later installeren via github.com/ilyamiro/Ski.",
+      "download_failed": "Kon Ski niet downloaden, wordt overgeslagen. Je kunt het later installeren via github.com/Im_hate_coding/Ski.",
       "installed": "Ski {version} geïnstalleerd",
       "install_failed": "Installeren van Ski mislukt",
       "installing": "Bestandsbeheerder Ski wordt geïnstalleerd...",

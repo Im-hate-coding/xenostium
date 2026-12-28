@@ -81,7 +81,7 @@ GuideTab {
                             Image {
                                 id: aboutLogo
                                 anchors.fill: parent
-                                source: "file://" + (Caching.serpantinumDir ? Caching.serpantinumDir : (rootObj && rootObj.appPaths ? rootObj.appPaths.serpantinumDir : "")) + "/assets/logo.svg"
+                                source: "file://" + (Caching.serpantinumDir ? Caching.serpantinumDir : (rootObj && rootObj.appPaths ? rootObj.appPaths.serpantinumDir : "")) + "/assets/logo-transparent.png"
                                 sourceSize: Qt.size(Math.ceil(rootObj.s(160) * Screen.devicePixelRatio), Math.ceil(rootObj.s(160) * Screen.devicePixelRatio))
                                 fillMode: Image.PreserveAspectFit
                                 smooth: true
@@ -115,7 +115,7 @@ GuideTab {
                             Text {
                                 text: I18n.t("guide.about.version_by", {
                                     version: (Updater.localVersion !== "..." ? Updater.localVersion : (rootObj.dotsVersion !== "Loading..." && rootObj.dotsVersion !== I18n.t("guide.about.loading") ? rootObj.dotsVersion : "2.0.0")),
-                                    author: "@ilyamiro"
+                                    author: "@Im_hate_coding"
                                 })
                                 font.family: ThemeBackend.fontFamily
                                 font.pixelSize: rootObj.s(13)
@@ -240,8 +240,8 @@ GuideTab {
 
                                 onTriggered: {
                                     let url = Updater.remoteVersion
-                                        ? ("https://github.com/ilyamiro/serpantinum/releases/tag/v" + Updater.remoteVersion)
-                                        : "https://github.com/ilyamiro/serpantinum/blob/master/CHANGELOG.md";
+                                        ? ("https://github.com/lenguyentrongnhan42-ops/xenostium/releases/tag/v" + Updater.remoteVersion)
+                                        : "https://github.com/lenguyentrongnhan42-ops/xenostium/blob/master/CHANGELOG.md";
                                     AppMatcher.execDetached(["xdg-open", url]);
                                 }
                             }
@@ -612,7 +612,7 @@ GuideTab {
                     accentColor: ThemeBackend.surface0
                     textColor: ThemeBackend.text
 
-                    onTriggered: AppMatcher.execDetached(["xdg-open", "https://github.com/ilyamiro/serpantinum"])
+                    onTriggered: AppMatcher.execDetached(["xdg-open", "https://github.com/lenguyentrongnhan42-ops/xenostium"])
                 }
             }
         }

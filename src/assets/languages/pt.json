@@ -20,7 +20,7 @@
         "uptime": "Tempo ligado",
         "default_os": "Linux"
       },
-      "github_repo": "ilyamiro/serpantinum"
+      "github_repo": "lenguyentrongnhan42-ops/xenostium"
     },
     "tabs": {
       "welcome": "Boas-vindas",
@@ -3142,17 +3142,17 @@
     "audio": {
       "building": "Não há mecanismo de áudio pré-compilado para este sistema, compilando a partir do código-fonte...",
       "checksum_failed": "O download do mecanismo de áudio falhou na verificação de checksum, ignorado.",
-      "download_failed": "Não foi possível baixar o mecanismo de áudio do Xenostium, ignorado. Você pode instalá-lo depois em github.com/ilyamiro/serpantinum-audio.",
+      "download_failed": "Não foi possível baixar o mecanismo de áudio do Xenostium, ignorado. Você pode instalá-lo depois em github.com/lenguyentrongnhan42-ops/xenostium-audio.",
       "installed": "Mecanismo de áudio do Xenostium {version} instalado",
-      "install_failed": "Falha ao instalar o mecanismo de áudio do Xenostium. O equalizador não funcionará até que seja instalado em github.com/ilyamiro/serpantinum-audio.",
+      "install_failed": "Falha ao instalar o mecanismo de áudio do Xenostium. O equalizador não funcionará até que seja instalado em github.com/lenguyentrongnhan42-ops/xenostium-audio.",
       "installing": "Instalando o mecanismo de áudio do Xenostium...",
       "up_to_date": "-> O mecanismo de áudio do Xenostium {version} já está instalado."
     },
     "core": {
       "checksum_failed": "O download dos serviços principais falhou na verificação de checksum, ignorado.",
-      "download_failed": "Não foi possível baixar os serviços principais do Xenostium, ignorado. Você pode instalá-los depois em github.com/ilyamiro/serpantinum-core.",
+      "download_failed": "Não foi possível baixar os serviços principais do Xenostium, ignorado. Você pode instalá-los depois em github.com/lenguyentrongnhan42-ops/xenostium-core.",
       "installed": "Serviços principais do Xenostium {version} instalados",
-      "install_failed": "Falha ao instalar os serviços principais do Xenostium. O uso do sistema, os indicadores de bloqueio do teclado e a área de transferência não funcionarão até que sejam instalados em github.com/ilyamiro/serpantinum-core.",
+      "install_failed": "Falha ao instalar os serviços principais do Xenostium. O uso do sistema, os indicadores de bloqueio do teclado e a área de transferência não funcionarão até que sejam instalados em github.com/lenguyentrongnhan42-ops/xenostium-core.",
       "installing": "Instalando os serviços principais do Xenostium...",
       "unsupported_arch": "Pacotes pré-compilados dos serviços principais existem apenas para x86_64, ignorado.",
       "up_to_date": "-> Os serviços principais do Xenostium {version} já estão instalados."
@@ -3161,22 +3161,22 @@
       "downloading": "Baixando o pacote de papéis de parede...",
       "installing": "Instalando papéis de parede",
       "up_to_date": "-> O pacote de papéis de parede {version} já está instalado.",
-      "download_failed": "Não foi possível baixar o pacote de papéis de parede, ignorado. Você pode baixá-lo depois em github.com/ilyamiro/shell-wallpapers.",
+      "download_failed": "Não foi possível baixar o pacote de papéis de parede, ignorado. Você pode baixá-lo depois em github.com/Im_hate_coding/shell-wallpapers.",
       "extract_failed": "Não foi possível extrair o arquivo de papéis de parede, ignorado.",
       "checksum_failed": "O download do pacote de papéis de parede falhou na verificação de checksum, ignorado."
     },
     "gamma": {
       "checksum_failed": "O download do filtro de luz azul falhou na verificação de checksum, ignorado.",
-      "download_failed": "Não foi possível baixar o filtro de luz azul do Xenostium, ignorado. Você pode instalá-lo depois em github.com/ilyamiro/serpantinum-gamma.",
+      "download_failed": "Não foi possível baixar o filtro de luz azul do Xenostium, ignorado. Você pode instalá-lo depois em github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
       "installed": "Filtro de luz azul do Xenostium {version} instalado",
-      "install_failed": "Falha ao instalar o filtro de luz azul do Xenostium. Ele não funcionará até que seja instalado em github.com/ilyamiro/serpantinum-gamma.",
+      "install_failed": "Falha ao instalar o filtro de luz azul do Xenostium. Ele não funcionará até que seja instalado em github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
       "installing": "Instalando o filtro de luz azul do Xenostium...",
       "unsupported_arch": "Pacotes pré-compilados do filtro de luz azul existem apenas para x86_64, ignorado.",
       "up_to_date": "-> O filtro de luz azul do Xenostium {version} já está instalado."
     },
     "ski": {
       "checksum_failed": "O download do Ski falhou na verificação de checksum, ignorado.",
-      "download_failed": "Não foi possível baixar o Ski, ignorado. Você pode instalá-lo depois em github.com/ilyamiro/Ski.",
+      "download_failed": "Não foi possível baixar o Ski, ignorado. Você pode instalá-lo depois em github.com/Im_hate_coding/Ski.",
       "installed": "Ski {version} instalado",
       "install_failed": "Falha ao instalar o Ski",
       "installing": "Instalando o gerenciador de arquivos Ski...",

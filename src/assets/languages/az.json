@@ -20,7 +20,7 @@
         "uptime": "İşləmə müddəti",
         "default_os": "Linux"
       },
-      "github_repo": "ilyamiro/serpantinum"
+      "github_repo": "lenguyentrongnhan42-ops/xenostium"
     },
     "tabs": {
       "welcome": "Xoş gəlmisiniz",
@@ -3142,17 +3142,17 @@
     "audio": {
       "building": "Bu sistem üçün hazır səs mühərriki yoxdur, mənbədən qurulur...",
       "checksum_failed": "Səs mühərriki yükləməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium səs mühərriki yüklənə bilmədi, keçilir. Sonra github.com/ilyamiro/serpantinum-audio ünvanından quraşdıra bilərsiniz.",
+      "download_failed": "Xenostium səs mühərriki yüklənə bilmədi, keçilir. Sonra github.com/lenguyentrongnhan42-ops/xenostium-audio ünvanından quraşdıra bilərsiniz.",
       "installed": "Xenostium səs mühərriki {version} quraşdırıldı",
-      "install_failed": "Xenostium səs mühərriki quraşdırıla bilmədi. Ekvalayzer github.com/ilyamiro/serpantinum-audio ünvanından quraşdırılana qədər işləməyəcək.",
+      "install_failed": "Xenostium səs mühərriki quraşdırıla bilmədi. Ekvalayzer github.com/lenguyentrongnhan42-ops/xenostium-audio ünvanından quraşdırılana qədər işləməyəcək.",
       "installing": "Xenostium səs mühərriki quraşdırılır...",
       "up_to_date": "-> Xenostium səs mühərriki {version} artıq quraşdırılıb."
     },
     "core": {
       "checksum_failed": "Əsas xidmətlərin yüklənməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium əsas xidmətləri yüklənə bilmədi, keçilir. Sonra github.com/ilyamiro/serpantinum-core ünvanından quraşdıra bilərsiniz.",
+      "download_failed": "Xenostium əsas xidmətləri yüklənə bilmədi, keçilir. Sonra github.com/lenguyentrongnhan42-ops/xenostium-core ünvanından quraşdıra bilərsiniz.",
       "installed": "Xenostium əsas xidmətləri {version} quraşdırıldı",
-      "install_failed": "Xenostium əsas xidmətləri quraşdırıla bilmədi. Sistem istifadəsi, klaviatura kilidi göstəriciləri və mübadilə buferi github.com/ilyamiro/serpantinum-core ünvanından quraşdırılana qədər işləməyəcək.",
+      "install_failed": "Xenostium əsas xidmətləri quraşdırıla bilmədi. Sistem istifadəsi, klaviatura kilidi göstəriciləri və mübadilə buferi github.com/lenguyentrongnhan42-ops/xenostium-core ünvanından quraşdırılana qədər işləməyəcək.",
       "installing": "Xenostium əsas xidmətləri quraşdırılır...",
       "unsupported_arch": "Əsas xidmətlərin hazır paketləri yalnız x86_64 üçün mövcuddur, keçilir.",
       "up_to_date": "-> Xenostium əsas xidmətləri {version} artıq quraşdırılıb."
@@ -3161,22 +3161,22 @@
       "downloading": "Fon şəkilləri paketi endirilir...",
       "installing": "Fon şəkilləri quraşdırılır",
       "up_to_date": "-> Fon şəkilləri paketi {version} artıq quraşdırılıb.",
-      "download_failed": "Fon şəkilləri paketi endirilə bilmədi, keçilir. Sonra github.com/ilyamiro/shell-wallpapers ünvanından endirə bilərsiniz.",
+      "download_failed": "Fon şəkilləri paketi endirilə bilmədi, keçilir. Sonra github.com/Im_hate_coding/shell-wallpapers ünvanından endirə bilərsiniz.",
       "extract_failed": "Fon şəkilləri arxivi açıla bilmədi, keçilir.",
       "checksum_failed": "Fon şəkilləri paketinin endirilməsi yoxlama cəmi yoxlamasından keçmədi, keçilir."
     },
     "gamma": {
       "checksum_failed": "Mavi işıq filtrinin yüklənməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium mavi işıq filtri yüklənə bilmədi, keçilir. Sonra github.com/ilyamiro/serpantinum-gamma ünvanından quraşdıra bilərsiniz.",
+      "download_failed": "Xenostium mavi işıq filtri yüklənə bilmədi, keçilir. Sonra github.com/lenguyentrongnhan42-ops/xenostium-gamma ünvanından quraşdıra bilərsiniz.",
       "installed": "Xenostium mavi işıq filtri {version} quraşdırıldı",
-      "install_failed": "Xenostium mavi işıq filtri quraşdırıla bilmədi. github.com/ilyamiro/serpantinum-gamma ünvanından quraşdırılana qədər işləməyəcək.",
+      "install_failed": "Xenostium mavi işıq filtri quraşdırıla bilmədi. github.com/lenguyentrongnhan42-ops/xenostium-gamma ünvanından quraşdırılana qədər işləməyəcək.",
       "installing": "Xenostium mavi işıq filtri quraşdırılır...",
       "unsupported_arch": "Mavi işıq filtrinin hazır paketləri yalnız x86_64 üçün mövcuddur, keçilir.",
       "up_to_date": "-> Xenostium mavi işıq filtri {version} artıq quraşdırılıb."
     },
     "ski": {
       "checksum_failed": "Ski yüklənməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Ski yüklənə bilmədi, keçilir. Sonra github.com/ilyamiro/Ski ünvanından quraşdıra bilərsiniz.",
+      "download_failed": "Ski yüklənə bilmədi, keçilir. Sonra github.com/Im_hate_coding/Ski ünvanından quraşdıra bilərsiniz.",
       "installed": "Ski {version} quraşdırıldı",
       "install_failed": "Ski quraşdırıla bilmədi",
       "installing": "Ski fayl meneceri quraşdırılır...",

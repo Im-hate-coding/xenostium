@@ -20,7 +20,7 @@
         "uptime": "Waktu aktif",
         "default_os": "Linux"
       },
-      "github_repo": "ilyamiro/serpantinum"
+      "github_repo": "lenguyentrongnhan42-ops/xenostium"
     },
     "tabs": {
       "welcome": "Selamat Datang",
@@ -3124,17 +3124,17 @@
     "audio": {
       "building": "Tidak ada mesin audio prakompilasi untuk sistem ini, membangun dari sumber...",
       "checksum_failed": "Unduhan mesin audio gagal pemeriksaan checksum, dilewati.",
-      "download_failed": "Tidak dapat mengunduh mesin audio Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/ilyamiro/serpantinum-audio.",
+      "download_failed": "Tidak dapat mengunduh mesin audio Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/lenguyentrongnhan42-ops/xenostium-audio.",
       "installed": "Mesin audio Xenostium {version} terpasang",
-      "install_failed": "Gagal memasang mesin audio Xenostium. Equalizer tidak akan berfungsi sampai dipasang dari github.com/ilyamiro/serpantinum-audio.",
+      "install_failed": "Gagal memasang mesin audio Xenostium. Equalizer tidak akan berfungsi sampai dipasang dari github.com/lenguyentrongnhan42-ops/xenostium-audio.",
       "installing": "Memasang mesin audio Xenostium...",
       "up_to_date": "-> Mesin audio Xenostium {version} sudah terpasang."
     },
     "core": {
       "checksum_failed": "Unduhan layanan inti gagal pemeriksaan checksum, dilewati.",
-      "download_failed": "Tidak dapat mengunduh layanan inti Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/ilyamiro/serpantinum-core.",
+      "download_failed": "Tidak dapat mengunduh layanan inti Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/lenguyentrongnhan42-ops/xenostium-core.",
       "installed": "Layanan inti Xenostium {version} terpasang",
-      "install_failed": "Gagal memasang layanan inti Xenostium. Penggunaan sistem, indikator kunci keyboard, dan papan klip tidak akan berfungsi sampai dipasang dari github.com/ilyamiro/serpantinum-core.",
+      "install_failed": "Gagal memasang layanan inti Xenostium. Penggunaan sistem, indikator kunci keyboard, dan papan klip tidak akan berfungsi sampai dipasang dari github.com/lenguyentrongnhan42-ops/xenostium-core.",
       "installing": "Memasang layanan inti Xenostium...",
       "unsupported_arch": "Paket prakompilasi layanan inti hanya tersedia untuk x86_64, dilewati.",
       "up_to_date": "-> Layanan inti Xenostium {version} sudah terpasang."
@@ -3143,22 +3143,22 @@
       "downloading": "Mengunduh paket gambar latar...",
       "installing": "Memasang gambar latar",
       "up_to_date": "-> Paket gambar latar {version} sudah terpasang.",
-      "download_failed": "Tidak dapat mengunduh paket gambar latar, dilewati. Anda dapat mengunduhnya nanti dari github.com/ilyamiro/shell-wallpapers.",
+      "download_failed": "Tidak dapat mengunduh paket gambar latar, dilewati. Anda dapat mengunduhnya nanti dari github.com/Im_hate_coding/shell-wallpapers.",
       "extract_failed": "Tidak dapat membongkar arsip gambar latar, dilewati.",
       "checksum_failed": "Unduhan paket gambar latar gagal pemeriksaan checksum, dilewati."
     },
     "gamma": {
       "checksum_failed": "Unduhan filter cahaya biru gagal pemeriksaan checksum, dilewati.",
-      "download_failed": "Tidak dapat mengunduh filter cahaya biru Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/ilyamiro/serpantinum-gamma.",
+      "download_failed": "Tidak dapat mengunduh filter cahaya biru Xenostium, dilewati. Anda dapat memasangnya nanti dari github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
       "installed": "Filter cahaya biru Xenostium {version} terpasang",
-      "install_failed": "Gagal memasang filter cahaya biru Xenostium. Filter tidak akan berfungsi sampai dipasang dari github.com/ilyamiro/serpantinum-gamma.",
+      "install_failed": "Gagal memasang filter cahaya biru Xenostium. Filter tidak akan berfungsi sampai dipasang dari github.com/lenguyentrongnhan42-ops/xenostium-gamma.",
       "installing": "Memasang filter cahaya biru Xenostium...",
       "unsupported_arch": "Paket prakompilasi filter cahaya biru hanya tersedia untuk x86_64, dilewati.",
       "up_to_date": "-> Filter cahaya biru Xenostium {version} sudah terpasang."
     },
     "ski": {
       "checksum_failed": "Unduhan Ski gagal pemeriksaan checksum, dilewati.",
-      "download_failed": "Tidak dapat mengunduh Ski, dilewati. Anda dapat memasangnya nanti dari github.com/ilyamiro/Ski.",
+      "download_failed": "Tidak dapat mengunduh Ski, dilewati. Anda dapat memasangnya nanti dari github.com/Im_hate_coding/Ski.",
       "installed": "Ski {version} terpasang",
       "install_failed": "Gagal memasang Ski",
       "installing": "Memasang pengelola file Ski...",

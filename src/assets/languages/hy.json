@@ -20,7 +20,7 @@
         "uptime": "Աշխատաժամանակ",
         "default_os": "Linux"
       },
-      "github_repo": "ilyamiro/serpantinum"
+      "github_repo": "lenguyentrongnhan42-ops/xenostium"
     },
     "tabs": {
       "welcome": "Բարի գալուստ",
@@ -3124,17 +3124,17 @@
     "audio": {
       "building": "Այս համակարգի համար պատրաստի աուդիո շարժիչ չկա, կառուցվում է սկզբնական կոդից...",
       "checksum_failed": "Աուդիո շարժիչի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium աուդիո շարժիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/ilyamiro/serpantinum-audio-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել Xenostium աուդիո շարժիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/lenguyentrongnhan42-ops/xenostium-audio-ից։",
       "installed": "Xenostium աուդիո շարժիչ {version} տեղադրվեց",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium աուդիո շարժիչը։ Էկվալայզերը չի աշխատի, մինչև այն չտեղադրվի github.com/ilyamiro/serpantinum-audio-ից։",
+      "install_failed": "Չհաջողվեց տեղադրել Xenostium աուդիո շարժիչը։ Էկվալայզերը չի աշխատի, մինչև այն չտեղադրվի github.com/lenguyentrongnhan42-ops/xenostium-audio-ից։",
       "installing": "Xenostium աուդիո շարժիչը տեղադրվում է...",
       "up_to_date": "-> Xenostium աուդիո շարժիչ {version}-ը արդեն տեղադրված է։"
     },
     "core": {
       "checksum_failed": "Հիմնական ծառայությունների ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium հիմնական ծառայությունները, բաց է թողնվում։ Կարող եք տեղադրել դրանք ավելի ուշ github.com/ilyamiro/serpantinum-core-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել Xenostium հիմնական ծառայությունները, բաց է թողնվում։ Կարող եք տեղադրել դրանք ավելի ուշ github.com/lenguyentrongnhan42-ops/xenostium-core-ից։",
       "installed": "Xenostium հիմնական ծառայություններ {version} տեղադրվեցին",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium հիմնական ծառայությունները։ Համակարգի օգտագործումը, ստեղնաշարի կողպման ցուցիչները և clipboard-ը չեն աշխատի, մինչև դրանք չտեղադրվեն github.com/ilyamiro/serpantinum-core-ից։",
+      "install_failed": "Չհաջողվեց տեղադրել Xenostium հիմնական ծառայությունները։ Համակարգի օգտագործումը, ստեղնաշարի կողպման ցուցիչները և clipboard-ը չեն աշխատի, մինչև դրանք չտեղադրվեն github.com/lenguyentrongnhan42-ops/xenostium-core-ից։",
       "installing": "Xenostium հիմնական ծառայությունները տեղադրվում են...",
       "unsupported_arch": "Հիմնական ծառայությունների պատրաստի փաթեթներ կան միայն x86_64-ի համար, բաց է թողնվում։",
       "up_to_date": "-> Xenostium հիմնական ծառայություններ {version}-ը արդեն տեղադրված են։"
@@ -3143,22 +3143,22 @@
       "downloading": "Պաստառների փաթեթը ներբեռնվում է...",
       "installing": "Պաստառները տեղադրվում են",
       "up_to_date": "-> Պաստառների փաթեթ {version}-ն արդեն տեղադրված է։",
-      "download_failed": "Չհաջողվեց ներբեռնել պաստառների փաթեթը, բաց է թողնվում։ Կարող եք ներբեռնել այն ավելի ուշ github.com/ilyamiro/shell-wallpapers-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել պաստառների փաթեթը, բաց է թողնվում։ Կարող եք ներբեռնել այն ավելի ուշ github.com/Im_hate_coding/shell-wallpapers-ից։",
       "extract_failed": "Չհաջողվեց բացել պաստառների արխիվը, բաց է թողնվում։",
       "checksum_failed": "Պաստառների փաթեթի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։"
     },
     "gamma": {
       "checksum_failed": "Կապույտ լույսի զտիչի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium կապույտ լույսի զտիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/ilyamiro/serpantinum-gamma-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել Xenostium կապույտ լույսի զտիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/lenguyentrongnhan42-ops/xenostium-gamma-ից։",
       "installed": "Xenostium կապույտ լույսի զտիչ {version} տեղադրվեց",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium կապույտ լույսի զտիչը։ Այն չի աշխատի, մինչև չտեղադրվի github.com/ilyamiro/serpantinum-gamma-ից։",
+      "install_failed": "Չհաջողվեց տեղադրել Xenostium կապույտ լույսի զտիչը։ Այն չի աշխատի, մինչև չտեղադրվի github.com/lenguyentrongnhan42-ops/xenostium-gamma-ից։",
       "installing": "Xenostium կապույտ լույսի զտիչը տեղադրվում է...",
       "unsupported_arch": "Կապույտ լույսի զտիչի պատրաստի փաթեթներ կան միայն x86_64-ի համար, բաց է թողնվում։",
       "up_to_date": "-> Xenostium կապույտ լույսի զտիչ {version}-ը արդեն տեղադրված է։"
     },
     "ski": {
       "checksum_failed": "Ski-ի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Ski-ն, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/ilyamiro/Ski-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել Ski-ն, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/Im_hate_coding/Ski-ից։",
       "installed": "Ski {version} տեղադրվեց",
       "install_failed": "Չհաջողվեց տեղադրել Ski-ն",
       "installing": "Ski ֆայլերի կառավարիչը տեղադրվում է...",

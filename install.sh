@@ -1,5 +1,8 @@
 #!/bin/bash
-echo "🛸 Đang cài đặt cấu hình Xenostium..."
-mkdir -p ~/.config
-cp -r .config/* ~/.config/
-echo "✅ Hoàn tất! Khởi động lại Hyprland hoặc reboot để áp dụng."
+echo "🛸 Đang cài đặt chính thức Xenostium..."
+mkdir -p ~/.config ~/.local/bin
+cp -rf .config/* ~/.config/
+cp -rf bin/* ~/.local/bin/ 2>/dev/null
+chmod +x ~/.local/bin/* 2>/dev/null
+rm -rf ~/.cache/quickshell/*
+echo "✅ Cài đặt Xenostium hoàn tất!"
