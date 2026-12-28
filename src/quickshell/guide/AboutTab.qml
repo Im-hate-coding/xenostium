@@ -75,6 +75,7 @@ GuideTab {
 
                         Item {
                             Layout.alignment: Qt.AlignHCenter
+                                horizontalAlignment: Text.AlignHCenter
                             width: rootObj.s(190)
                             height: width
 
@@ -111,6 +112,8 @@ GuideTab {
                                 font.pixelSize: rootObj.s(22)
                                 color: ThemeBackend.text
                                 Layout.alignment: Qt.AlignHCenter
+                                horizontalAlignment: Text.AlignHCenter
+                                horizontalAlignment: Text.AlignHCenter
                             }
 
                             Text {
@@ -122,6 +125,8 @@ GuideTab {
                                 font.pixelSize: rootObj.s(13)
                                 color: ThemeBackend.subtext0
                                 Layout.alignment: Qt.AlignHCenter
+                                horizontalAlignment: Text.AlignHCenter
+                                horizontalAlignment: Text.AlignHCenter
                             }
                         }
                     }
@@ -599,6 +604,7 @@ GuideTab {
 
             RowLayout {
                 Layout.alignment: Qt.AlignHCenter
+                                horizontalAlignment: Text.AlignHCenter
                 spacing: rootObj.s(12)
 
                 ClickButton {
