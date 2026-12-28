@@ -48,6 +48,16 @@
     .card p { color: var(--subtext); font-size: 0.9rem; }
     footer { margin-top: 64px; color: var(--subtext); font-size: 0.85rem; }
     footer a { color: var(--accent); text-decoration: none; }
+  
+    #starfield {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .container { position: relative; z-index: 2; }
   </style>
 </head>
 <body>
@@ -97,6 +107,80 @@
       btn.innerText = 'Copied!';
       setTimeout(() => btn.innerText = 'Copy', 2000);
     }
+  </script>
+  <canvas id="starfield"></canvas>
+  <script>
+    const canvas = document.getElementById('starfield');
+    const ctx = canvas.getContext('2d');
+    let stars = [];
+    let shootingStars = [];
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const count = Math.floor((canvas.width * canvas.height) / 5500);
+      stars = Array.from({ length: count }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 1.9 + 0.6,
+        alpha: Math.random() * 0.8 + 0.2,
+        speed: (Math.random() * 0.02 + 0.006) * (Math.random() < 0.5 ? 1 : -1)
+      }));
+    }
+
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (const s of stars) {
+        s.alpha += s.speed;
+        if (s.alpha >= 1 || s.alpha <= 0.15) s.speed = -s.speed;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = '#ffffff';
+        ctx.shadowBlur = s.r * 5;
+        ctx.globalAlpha = Math.max(0.15, Math.min(1, s.alpha));
+        ctx.fill();
+      }
+      ctx.shadowBlur = 0;
+
+      if (Math.random() < 0.012 && shootingStars.length < 2) {
+        shootingStars.push({
+          x: Math.random() * canvas.width * 0.8,
+          y: Math.random() * canvas.height * 0.4,
+          len: Math.random() * 80 + 50,
+          speed: Math.random() * 7 + 6,
+          alpha: 1
+        });
+      }
+
+      for (let i = shootingStars.length - 1; i >= 0; i--) {
+        const ss = shootingStars[i];
+        ss.x += ss.speed;
+        ss.y += ss.speed * 0.45;
+        ss.alpha -= 0.02;
+
+        const grad = ctx.createLinearGradient(ss.x, ss.y, ss.x - ss.len, ss.y - ss.len * 0.45);
+        grad.addColorStop(0, 'rgba(255, 255, 255, ' + ss.alpha + ')');
+        grad.addColorStop(1, 'rgba(255, 255, 255, 0)');
+
+        ctx.beginPath();
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = 1.8;
+        ctx.moveTo(ss.x, ss.y);
+        ctx.lineTo(ss.x - ss.len, ss.y - ss.len * 0.45);
+        ctx.stroke();
+
+        if (ss.alpha <= 0) shootingStars.splice(i, 1);
+      }
+
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(draw);
+    }
+
+    window.addEventListener('resize', resize);
+    resize();
+    draw();
   </script>
 </body>
 </html>
