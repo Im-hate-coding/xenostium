@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="assets/logo.jpg" alt="Xenostium Logo" width="160" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg" />
+    <img src="assets/logo.svg" alt="Xenostium Logo" width="160" />
+  </picture>
   <h1>🛸 Xenostium</h1>
   <p>Custom Hyprland & Quickshell desktop environment and dotfiles for Arch Linux.</p>
   <br />
