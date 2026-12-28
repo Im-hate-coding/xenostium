@@ -25,8 +25,8 @@ Item {
 
     readonly property var urlPrefixes: {
         let list = [
-            "https://raw.githubusercontent.com/lenguyentrongnhan42-ops/xenostium-presets/",
-            "https://github.com/lenguyentrongnhan42-ops/xenostium-presets/releases/download/"
+            "https://raw.githubusercontent.com/Im-hate-coding/xenostium-presets/",
+            "https://github.com/Im-hate-coding/xenostium-presets/releases/download/"
         ];
         if (root.devApi) list.push(root.apiBase + "/dev-files/");
         return list;
