@@ -58,32 +58,32 @@ PROMPT_RE = re.compile(r"(?:\[[yYnN]/[yYnN]\]|\(y/n\)|password[^:]*:\s*|import[^
 SPINNER_FRAMES = ("⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏")
 
 WORDMARK_6 = (
-    "█████╗ █████╗ █████╗ █████╗  █████╗ ███╗  ██╗██████╗██╗███╗  ██╗██╗  ██╗███╗   ███╗",
-    "██╔══╝ ██╔══╝ ██╔═██╗██╔═██╗██╔══██╗████╗ ██║╚═██╔═╝██║████╗ ██║██║  ██║████╗ ████║",
-    "█████╗ ████╗  █████╔╝█████╔╝███████║██╔██╗██║  ██║  ██║██╔██╗██║██║  ██║██╔████╔██║",
-    "╚══██║ ██╔═╝  ██╔═██╗██╔══╝ ██╔══██║██║╚████║  ██║  ██║██║╚████║██║  ██║██║╚██╔╝██║",
-    "█████║ █████╗ ██║ ██║██║    ██║  ██║██║ ╚███║  ██║  ██║██║ ╚███║╚█████╔╝██║ ╚═╝ ██║",
-    "╚════╝ ╚════╝ ╚═╝ ╚═╝╚═╝    ╚═╝  ╚═╝╚═╝  ╚══╝  ╚═╝  ╚═╝╚═╝  ╚══╝ ╚════╝ ╚═╝     ╚═╝",
+    "██╗  ██╗███████╗███╗   ██╗ ██████╗ ███████╗████████╗██╗██╗   ██╗███╗   ███╗",
+    "╚██╗██╔╝██╔════╝████╗  ██║██╔═══██╗██╔════╝╚══██╔══╝██║██║   ██║████╗ ████║",
+    " ╚███╔╝ █████╗  ██╔██╗ ██║██║   ██║███████╗   ██║   ██║██║   ██║██╔████╔██║",
+    " ██╔██╗ ██╔══╝  ██║╚██╗██║██║   ██║╚════██║   ██║   ██║██║   ██║██║╚██╔╝██║",
+    "██╔╝ ██╗███████╗██║ ╚████║╚██████╔╝███████║   ██║   ██║╚██████╔╝██║ ╚═╝ ██║",
+    "╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝   ╚═╝   ╚═╝ ╚═════╝ ╚═╝     ╚═╝",
 )
 
 WORDMARK_5 = (
-    "█████╗█████╗████╗ ████╗  ███╗ ██╗ ██╗██████╗██╗██╗ ██╗██╗ ██╗███╗ ███╗",
-    "██╔══╝██╔══╝██╔██╗██╔██╗██╔██╗███╗██║╚═██╔═╝██║███╗██║██║ ██║████╗████║",
-    "█████╗████╗ ████╔╝████╔╝█████║██████║  ██║  ██║██████║██║ ██║██╔███╔██║",
-    "╚══██║██╔═╝ ██╔██╗██╔═╝ ██╔██║██╔███║  ██║  ██║██╔███║██║ ██║██║╚█╔╝██║",
-    "█████║█████╗██║██║██║   ██║██║██║╚██║  ██║  ██║██║╚██║╚████╔╝██║ ╚╝ ██║",
-    "╚════╝╚════╝╚═╝╚═╝╚═╝   ╚═╝╚═╝╚═╝ ╚═╝  ╚═╝  ╚═╝╚═╝ ╚═╝ ╚═══╝ ╚═╝    ╚═╝",
+    "██╗ ██╗██████╗███╗  ██╗ █████╗ ██████╗██████╗██╗██╗ ██╗███╗   ███╗",
+    "╚██╗██╔╝██╔══╝████╗ ██║██╔══██╗██╔═══╝╚═██╔═╝██║██║ ██║████╗ ████║",
+    " ╚███╔╝ █████╗██╔██╗██║██║  ██║██████╗  ██║  ██║██║ ██║██╔████╔██║",
+    " ██╔██╗ ██╔══╝██║╚████║██║  ██║╚════██║  ██║  ██║██║ ██║██║╚██╔╝██║",
+    "██╔╝ ██╗██████╗██║ ╚███║╚█████╔╝██████║  ██║  ██║╚████╔╝██║ ╚═╝ ██║",
+    "╚═╝  ╚═╝╚═════╝╚═╝  ╚══╝ ╚════╝ ╚═════╝  ╚═╝  ╚═╝ ╚═══╝ ╚═╝     ╚═╝",
 )
 
 WORDMARK_3 = (
-    "▄████ █████ ████▄ ████▄  ▄██▄  ██▄ ██ ██████ ██ ██▄ ██ ██ ██ ██▄ ▄██",
-    "▀▀██▄ ██▀▀  ██▄█▀ ██▄█▀ ██▄▄██ ██▀███   ██   ██ ██▀███ ██ ██ ██▀█▀██",
-    "████▀ █████ ██ ▀█ ██    ██  ██ ██  ██   ██   ██ ██  ██ ▀███▀ ██   ██",
+    "██  ██ ██████ ██▄  ██  ▄████▄  ▄█████ ██████ ██ ██  ██ ███▄ ▄███",
+    " ████  ██▀▀   ██▀█▄██ ██    ██ ▀▀▀██▄   ██   ██ ██  ██ ██ ▀█▀ ██",
+    "██  ██ ██████ ██  ▀██  ▀████▀  █████▀   ██   ██ ▀████▀ ██     ██",
 )
 
 WORDMARK_2 = (
-    "█▀▀ █▀▀ █▀█ █▀█ ▄▀█ █▄░█ ▀█▀ █ █▄░█ █░█ █▀▄▀█",
-    "▀▀█ █▀▀ █▀▄ █▀▀ █▀█ █░▀█ ░█░ █ █░▀█ █▄█ █░▀░█",
+    "▀▄▀ █▀▀ █▄░█ █▀█ █▀▀ ▀█▀ █ █░█ █▀▄▀█",
+    "█░█ ██▄ █░▀█ █▄█ ▄▄█ ░█░ █ █▄█ █░▀░█",
 )
 
 COMPOSITORS = (
@@ -1519,10 +1519,10 @@ class InstallerTUI:
             ]
 
             gh_url = f"https://github.com/{self.state.repo_slug}"
-            tg_url = "https://t.me/serpantinum_git"
+            tg_url = "https://github.com/Im-hate-coding"
             tw_url = "https://twitter.com/ilyamirox"
             rd_url = "https://reddit.com/u/ilyamiro1"
-            kf_url = "https://ko-fi.com/ilyamiro"
+            kf_url = "https://https://github.com"
 
             def lk(lbl, link_str):
                 l_col = 10
@@ -1536,9 +1536,9 @@ class InstallerTUI:
             )
             link_rows = [
                 lk(self.t("installer.ui.github").rstrip(":"), th.link(gh_url, truncate_plain(f"github.com/{self.state.repo_slug}", max(8, right_in - 13)), fg=th.c_success)),
-                lk(self.t("installer.ui.telegram").rstrip(":"), th.link(tg_url, "t.me/serpantinum_git", fg=th.c_accent)),
+                lk(self.t("installer.ui.telegram").rstrip(":"), th.link(tg_url, "github.com/Im-hate-coding", fg=th.c_accent)),
                 lk(self.t("installer.ui.social").rstrip(":"), social_links),
-                lk(self.t("installer.ui.donate").rstrip(":"), th.link(kf_url, "ko-fi.com/ilyamiro", fg=th.c_lavender, bold=True)),
+                lk(self.t("installer.ui.donate").rstrip(":"), th.link(kf_url, "https://github.com", fg=th.c_lavender, bold=True)),
             ]
 
             sys_box = self.frame_box(sys_rows, left_card_w, border_color=th.c_border, title=th.style(self.t("installer.ui.section_system"), fg=th.c_accent, bold=True))
@@ -2222,7 +2222,7 @@ class InstallerTUI:
                 )
             )
 
-            kf_link = th.link("https://ko-fi.com/ilyamiro", "https://ko-fi.com/ilyamiro", fg=th.c_lavender, bold=True)
+            kf_link = th.link("https://https://github.com", "https://https://github.com", fg=th.c_lavender, bold=True)
             coffee = self.t("installer.ui.buy_coffee")
             sup_lines = [
                 "  " + th.style(truncate_plain(coffee, inner_w - 4), fg=th.c_subtext),
