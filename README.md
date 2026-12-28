@@ -53,14 +53,14 @@
 Run this single command in your terminal to launch the **Xenostium** TUI installer directly:
 
 ```bash
-curl -fsSL https://https://githubusercontent.com/Im-hate-coding/xenostium/main/install/get.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Im-hate-coding/xenostium/main/install/get.sh | bash
 ```
 
 <details>
 <summary>Manual Clone (Alternative)</summary>
 
 ```bash
-git clone https://github.com/Im-hate-coding/xenostium.git ~/xenostium
+git clone https://github.com ~/xenostium
 cd ~/xenostium && ./install.sh
 ```
 </details>
