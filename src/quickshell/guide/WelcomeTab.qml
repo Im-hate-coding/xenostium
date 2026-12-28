@@ -75,13 +75,15 @@ GuideTab {
                 visible: false
                 layer.enabled: welcomeTabRoot.visible
                 layer.smooth: true
+                layer.samples: 4
 
                 Image {
                     anchors.centerIn: parent
                     width: rootObj.s(210)
                     height: rootObj.s(210)
                     source: "file://" + (Caching.serpantinumDir ? Caching.serpantinumDir : (rootObj && rootObj.appPaths ? rootObj.appPaths.serpantinumDir : "")) + "/assets/logo.svg"
-                    sourceSize: Qt.size(width, height)
+                    sourceSize: Qt.size(512, 512)
+                    mipmap: true
                     fillMode: Image.PreserveAspectFit
                     smooth: true
                     antialiasing: true
