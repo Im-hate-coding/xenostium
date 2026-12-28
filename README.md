@@ -60,7 +60,7 @@ curl -fsSL https://raw.githubusercontent.com/Im-hate-coding/xenostium/main/insta
 <summary>Manual Clone (Alternative)</summary>
 
 ```bash
-git clone https://github.com ~/xenostium
+git clone https://github.com/Im-hate-coding/xenostium.git ~/xenostium
 cd ~/xenostium && ./install.sh
 ```
 </details>
