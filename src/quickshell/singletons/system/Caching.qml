@@ -7,7 +7,7 @@ import "DirState.js" as DirState
 QtObject {
     id: root
 
-    readonly property string serpantinumDir: Quickshell.env("SERPANTINUM_DIR") || ""
+    readonly property string serpantinumDir: Qt.resolvedUrl("../../").toString().replace("file://", "").replace(/\/$/, "")
     readonly property string qsDir: Quickshell.env("QS_DIR") || ""
 
     readonly property string home: Quickshell.env("HOME") || ""
