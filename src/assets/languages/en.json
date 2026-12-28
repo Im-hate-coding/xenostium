@@ -20,7 +20,7 @@
         "uptime": "Uptime",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "Welcome",
@@ -3157,8 +3157,8 @@
       "up_to_date": "-> Xenostium audio engine {version} is already installed.",
       "installed": "Installed the Xenostium audio engine {version}",
       "building": "No prebuilt audio engine for this system, building it from source...",
-      "install_failed": "Failed to install the Xenostium audio engine. The equalizer will not work until it is installed from github.com/Im-hate-coding/xenostium-audio.",
-      "download_failed": "Could not download the Xenostium audio engine, skipping. You can install it later from github.com/Im-hate-coding/xenostium-audio.",
+      "install_failed": "Failed to install the Xenostium audio engine. The equalizer will not work until it is installed from github.com/Im_hate_coding/serpantinum-audio.",
+      "download_failed": "Could not download the Xenostium audio engine, skipping. You can install it later from github.com/Im_hate_coding/serpantinum-audio.",
       "checksum_failed": "The audio engine download failed its checksum check, skipping."
     },
     "deploy": {
@@ -3177,8 +3177,8 @@
       "installing": "Installing the Xenostium blue light filter...",
       "up_to_date": "-> Xenostium blue light filter {version} is already installed.",
       "installed": "Installed the Xenostium blue light filter {version}",
-      "install_failed": "Failed to install the Xenostium blue light filter. It will not work until it is installed from github.com/Im-hate-coding/xenostium-gamma.",
-      "download_failed": "Could not download the Xenostium blue light filter, skipping. You can install it later from github.com/Im-hate-coding/xenostium-gamma.",
+      "install_failed": "Failed to install the Xenostium blue light filter. It will not work until it is installed from github.com/Im_hate_coding/serpantinum-gamma.",
+      "download_failed": "Could not download the Xenostium blue light filter, skipping. You can install it later from github.com/Im_hate_coding/serpantinum-gamma.",
       "checksum_failed": "The blue light filter download failed its checksum check, skipping.",
       "unsupported_arch": "Prebuilt blue light filter packages exist only for x86_64, skipping."
     },
@@ -3186,8 +3186,8 @@
       "installing": "Installing the Xenostium core services...",
       "up_to_date": "-> Xenostium core services {version} are already installed.",
       "installed": "Installed the Xenostium core services {version}",
-      "install_failed": "Failed to install the Xenostium core services. System usage, keyboard lock indicators and the clipboard will not work until they are installed from github.com/Im-hate-coding/xenostium-core.",
-      "download_failed": "Could not download the Xenostium core services, skipping. You can install them later from github.com/Im-hate-coding/xenostium-core.",
+      "install_failed": "Failed to install the Xenostium core services. System usage, keyboard lock indicators and the clipboard will not work until they are installed from github.com/Im_hate_coding/serpantinum-core.",
+      "download_failed": "Could not download the Xenostium core services, skipping. You can install them later from github.com/Im_hate_coding/serpantinum-core.",
       "checksum_failed": "The core services download failed its checksum check, skipping.",
       "unsupported_arch": "Prebuilt core services packages exist only for x86_64, skipping."
     },
@@ -3379,10 +3379,9 @@
     "title": "What's new",
     "exit": "Exit",
     "notes": {
-      "plugins": "Plugins: add bar modules, widgets and more from the marketplace on serpantinum.dev",
-      "draw": "Draw on screenshots right in the overlay",
-      "recording": "Quality and frame rate options for screen recordings",
-      "privacy": "Privacy indicator: see which apps use your camera or microphone",
+      "wellbeing": "Redesigned digital wellbeing: clearer charts, easier navigation, and undo for removed limits",
+      "settings_tabs": "Plugins can add their own tabs to the settings",
+      "marketplace": "Open the plugin marketplace right from the welcome tab",
       "fixes": "Bug fixes and performance improvements"
     },
     "christmas": {

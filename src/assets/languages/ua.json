@@ -20,7 +20,7 @@
         "uptime": "Час роботи",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "Ласкаво просимо",
@@ -3141,17 +3141,17 @@
     "audio": {
       "building": "Для цієї системи немає готового аудіодвигуна, збирання з вихідного коду...",
       "checksum_failed": "Завантажений аудіодвигун не пройшов перевірку контрольної суми, пропуск.",
-      "download_failed": "Не вдалося завантажити аудіодвигун Xenostium, пропуск. Ви можете встановити його пізніше з github.com/Im-hate-coding/xenostium-audio.",
+      "download_failed": "Не вдалося завантажити аудіодвигун Xenostium, пропуск. Ви можете встановити його пізніше з github.com/Im_hate_coding/serpantinum-audio.",
       "installed": "Аудіодвигун Xenostium {version} встановлено",
-      "install_failed": "Не вдалося встановити аудіодвигун Xenostium. Еквалайзер не працюватиме, доки його не встановлять із github.com/Im-hate-coding/xenostium-audio.",
+      "install_failed": "Не вдалося встановити аудіодвигун Xenostium. Еквалайзер не працюватиме, доки його не встановлять із github.com/Im_hate_coding/serpantinum-audio.",
       "installing": "Встановлення аудіодвигуна Xenostium...",
       "up_to_date": "-> Аудіодвигун Xenostium {version} уже встановлено."
     },
     "core": {
       "checksum_failed": "Завантажені основні служби не пройшли перевірку контрольної суми, пропуск.",
-      "download_failed": "Не вдалося завантажити основні служби Xenostium, пропуск. Ви можете встановити їх пізніше з github.com/Im-hate-coding/xenostium-core.",
+      "download_failed": "Не вдалося завантажити основні служби Xenostium, пропуск. Ви можете встановити їх пізніше з github.com/Im_hate_coding/serpantinum-core.",
       "installed": "Основні служби Xenostium {version} встановлено",
-      "install_failed": "Не вдалося встановити основні служби Xenostium. Використання системи, індикатори блокування клавіатури та буфер обміну не працюватимуть, доки їх не встановлять із github.com/Im-hate-coding/xenostium-core.",
+      "install_failed": "Не вдалося встановити основні служби Xenostium. Використання системи, індикатори блокування клавіатури та буфер обміну не працюватимуть, доки їх не встановлять із github.com/Im_hate_coding/serpantinum-core.",
       "installing": "Встановлення основних служб Xenostium...",
       "unsupported_arch": "Готові пакети основних служб існують лише для x86_64, пропуск.",
       "up_to_date": "-> Основні служби Xenostium {version} уже встановлено."
@@ -3166,9 +3166,9 @@
     },
     "gamma": {
       "checksum_failed": "Завантажений фільтр синього світла не пройшов перевірку контрольної суми, пропуск.",
-      "download_failed": "Не вдалося завантажити фільтр синього світла Xenostium, пропуск. Ви можете встановити його пізніше з github.com/Im-hate-coding/xenostium-gamma.",
+      "download_failed": "Не вдалося завантажити фільтр синього світла Xenostium, пропуск. Ви можете встановити його пізніше з github.com/Im_hate_coding/serpantinum-gamma.",
       "installed": "Фільтр синього світла Xenostium {version} встановлено",
-      "install_failed": "Не вдалося встановити фільтр синього світла Xenostium. Він не працюватиме, доки його не встановлять із github.com/Im-hate-coding/xenostium-gamma.",
+      "install_failed": "Не вдалося встановити фільтр синього світла Xenostium. Він не працюватиме, доки його не встановлять із github.com/Im_hate_coding/serpantinum-gamma.",
       "installing": "Встановлення фільтра синього світла Xenostium...",
       "unsupported_arch": "Готові пакети фільтра синього світла існують лише для x86_64, пропуск.",
       "up_to_date": "-> Фільтр синього світла Xenostium {version} уже встановлено."
@@ -3380,10 +3380,9 @@
     "title": "Що нового",
     "exit": "Вийти",
     "notes": {
-      "plugins": "Плагіни: додавайте модулі панелі, віджети та інше з магазину на serpantinum.dev",
-      "draw": "Малюйте на знімках екрана просто під час зйомки",
-      "recording": "Налаштування якості та частоти кадрів для запису екрана",
-      "privacy": "Індикатор приватності: видно, які програми використовують камеру або мікрофон",
+      "wellbeing": "Оновлений цифровий добробут: зрозуміліші графіки, зручніша навігація та скасування видалення лімітів",
+      "settings_tabs": "Плагіни можуть додавати власні вкладки до налаштувань",
+      "marketplace": "Відкривайте магазин плагінів просто з вітальної вкладки",
       "fixes": "Виправлення помилок і покращення продуктивності"
     },
     "christmas": {

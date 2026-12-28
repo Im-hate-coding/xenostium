@@ -20,7 +20,7 @@
         "uptime": "İşləmə müddəti",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "Xoş gəlmisiniz",
@@ -3158,17 +3158,17 @@
     "audio": {
       "building": "Bu sistem üçün hazır səs mühərriki yoxdur, mənbədən qurulur...",
       "checksum_failed": "Səs mühərriki yükləməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium səs mühərriki yüklənə bilmədi, keçilir. Sonra github.com/Im-hate-coding/xenostium-audio ünvanından quraşdıra bilərsiniz.",
+      "download_failed": "Xenostium səs mühərriki yüklənə bilmədi, keçilir. Sonra github.com/Im_hate_coding/serpantinum-audio ünvanından quraşdıra bilərsiniz.",
       "installed": "Xenostium səs mühərriki {version} quraşdırıldı",
-      "install_failed": "Xenostium səs mühərriki quraşdırıla bilmədi. Ekvalayzer github.com/Im-hate-coding/xenostium-audio ünvanından quraşdırılana qədər işləməyəcək.",
+      "install_failed": "Xenostium səs mühərriki quraşdırıla bilmədi. Ekvalayzer github.com/Im_hate_coding/serpantinum-audio ünvanından quraşdırılana qədər işləməyəcək.",
       "installing": "Xenostium səs mühərriki quraşdırılır...",
       "up_to_date": "-> Xenostium səs mühərriki {version} artıq quraşdırılıb."
     },
     "core": {
       "checksum_failed": "Əsas xidmətlərin yüklənməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium əsas xidmətləri yüklənə bilmədi, keçilir. Sonra github.com/Im-hate-coding/xenostium-core ünvanından quraşdıra bilərsiniz.",
+      "download_failed": "Xenostium əsas xidmətləri yüklənə bilmədi, keçilir. Sonra github.com/Im_hate_coding/serpantinum-core ünvanından quraşdıra bilərsiniz.",
       "installed": "Xenostium əsas xidmətləri {version} quraşdırıldı",
-      "install_failed": "Xenostium əsas xidmətləri quraşdırıla bilmədi. Sistem istifadəsi, klaviatura kilidi göstəriciləri və mübadilə buferi github.com/Im-hate-coding/xenostium-core ünvanından quraşdırılana qədər işləməyəcək.",
+      "install_failed": "Xenostium əsas xidmətləri quraşdırıla bilmədi. Sistem istifadəsi, klaviatura kilidi göstəriciləri və mübadilə buferi github.com/Im_hate_coding/serpantinum-core ünvanından quraşdırılana qədər işləməyəcək.",
       "installing": "Xenostium əsas xidmətləri quraşdırılır...",
       "unsupported_arch": "Əsas xidmətlərin hazır paketləri yalnız x86_64 üçün mövcuddur, keçilir.",
       "up_to_date": "-> Xenostium əsas xidmətləri {version} artıq quraşdırılıb."
@@ -3183,9 +3183,9 @@
     },
     "gamma": {
       "checksum_failed": "Mavi işıq filtrinin yüklənməsi yoxlama cəmi yoxlamasından keçmədi, keçilir.",
-      "download_failed": "Xenostium mavi işıq filtri yüklənə bilmədi, keçilir. Sonra github.com/Im-hate-coding/xenostium-gamma ünvanından quraşdıra bilərsiniz.",
+      "download_failed": "Xenostium mavi işıq filtri yüklənə bilmədi, keçilir. Sonra github.com/Im_hate_coding/serpantinum-gamma ünvanından quraşdıra bilərsiniz.",
       "installed": "Xenostium mavi işıq filtri {version} quraşdırıldı",
-      "install_failed": "Xenostium mavi işıq filtri quraşdırıla bilmədi. github.com/Im-hate-coding/xenostium-gamma ünvanından quraşdırılana qədər işləməyəcək.",
+      "install_failed": "Xenostium mavi işıq filtri quraşdırıla bilmədi. github.com/Im_hate_coding/serpantinum-gamma ünvanından quraşdırılana qədər işləməyəcək.",
       "installing": "Xenostium mavi işıq filtri quraşdırılır...",
       "unsupported_arch": "Mavi işıq filtrinin hazır paketləri yalnız x86_64 üçün mövcuddur, keçilir.",
       "up_to_date": "-> Xenostium mavi işıq filtri {version} artıq quraşdırılıb."
@@ -3379,10 +3379,9 @@
     "title": "Yeniliklər",
     "exit": "Çıx",
     "notes": {
-      "plugins": "Plaginlər: serpantinum.dev saytındakı mağazadan panel modulları, vidjetlər və daha çoxunu əlavə edin",
-      "draw": "Ekran görüntüsünün üzərində birbaşa çəkin",
-      "recording": "Ekran yazıları üçün keyfiyyət və kadr tezliyi seçimləri",
-      "privacy": "Məxfilik göstəricisi: hansı tətbiqlərin kamera və ya mikrofondan istifadə etdiyini görün",
+      "wellbeing": "Yenilənmiş rəqəmsal rifah: daha aydın qrafiklər, daha asan naviqasiya və silinmiş limitləri geri qaytarmaq imkanı",
+      "settings_tabs": "Plaginlər parametrlərə öz vərəqlərini əlavə edə bilər",
+      "marketplace": "Plagin mağazasını birbaşa salamlama vərəqindən açın",
       "fixes": "Xəta düzəlişləri və performans təkmilləşdirmələri"
     },
     "christmas": {

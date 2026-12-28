@@ -20,7 +20,7 @@
         "uptime": "Vrijeme rada",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "Dobro došli",
@@ -3139,8 +3139,8 @@
       "up_to_date": "-> Audiopogon Xenostium {version} već je instaliran.",
       "installed": "Instaliran je audiopogon Xenostium {version}",
       "building": "Za ovaj sustav nema unaprijed izgrađenog audiopogona; izgradnja iz izvornog koda...",
-      "install_failed": "Instalacija audiopogona Xenostium nije uspjela. Ekvilizator neće raditi dok ga ne instalirate s github.com/Im-hate-coding/xenostium-audio.",
-      "download_failed": "Nije moguće preuzeti audiopogon Xenostium; preskače se. Možete ga naknadno instalirati s github.com/Im-hate-coding/xenostium-audio.",
+      "install_failed": "Instalacija audiopogona Xenostium nije uspjela. Ekvilizator neće raditi dok ga ne instalirate s github.com/Im_hate_coding/serpantinum-audio.",
+      "download_failed": "Nije moguće preuzeti audiopogon Xenostium; preskače se. Možete ga naknadno instalirati s github.com/Im_hate_coding/serpantinum-audio.",
       "checksum_failed": "Provjera kontrolnog zbroja preuzimanja audiopogona nije uspjela."
     },
     "deploy": {
@@ -3159,8 +3159,8 @@
       "installing": "Instaliranje filtra plavog svjetla Xenostium...",
       "up_to_date": "-> Filtar plavog svjetla Xenostium {version} već je instaliran.",
       "installed": "Instaliran je filtar plavog svjetla Xenostium {version}",
-      "install_failed": "Instalacija filtra plavog svjetla Xenostium nije uspjela. Neće raditi dok ga ne instalirate s github.com/Im-hate-coding/xenostium-gamma.",
-      "download_failed": "Nije moguće preuzeti filtar plavog svjetla Xenostium; preskače se. Možete ga naknadno instalirati s github.com/Im-hate-coding/xenostium-gamma.",
+      "install_failed": "Instalacija filtra plavog svjetla Xenostium nije uspjela. Neće raditi dok ga ne instalirate s github.com/Im_hate_coding/serpantinum-gamma.",
+      "download_failed": "Nije moguće preuzeti filtar plavog svjetla Xenostium; preskače se. Možete ga naknadno instalirati s github.com/Im_hate_coding/serpantinum-gamma.",
       "checksum_failed": "Provjera kontrolnog zbroja preuzimanja filtra plavog svjetla nije uspjela.",
       "unsupported_arch": "Unaprijed izgrađeni filtri plavog svjetla dostupni su samo za x86_64; preskače se."
     },
@@ -3168,8 +3168,8 @@
       "installing": "Instaliranje osnovnih servisa Xenostium...",
       "up_to_date": "-> Osnovni servisi Xenostium {version} već su instalirani.",
       "installed": "Instalirani su osnovni servisi Xenostium {version}",
-      "install_failed": "Instalacija osnovnih servisa Xenostium nije uspjela. Korištenje sustava, pokazatelji zaključavanja tipkovnice i međuspremnik neće raditi dok ih ne instalirate s github.com/Im-hate-coding/xenostium-core.",
-      "download_failed": "Nije moguće preuzeti osnovne servise Xenostium; preskače se. Možete ih naknadno instalirati s github.com/Im-hate-coding/xenostium-core.",
+      "install_failed": "Instalacija osnovnih servisa Xenostium nije uspjela. Korištenje sustava, pokazatelji zaključavanja tipkovnice i međuspremnik neće raditi dok ih ne instalirate s github.com/Im_hate_coding/serpantinum-core.",
+      "download_failed": "Nije moguće preuzeti osnovne servise Xenostium; preskače se. Možete ih naknadno instalirati s github.com/Im_hate_coding/serpantinum-core.",
       "checksum_failed": "Provjera kontrolnog zbroja preuzimanja osnovnih servisa nije uspjela.",
       "unsupported_arch": "Unaprijed izgrađeni osnovni servisi dostupni su samo za x86_64; preskače se."
     },
@@ -3379,10 +3379,9 @@
     "title": "Što je novo",
     "exit": "Izlaz",
     "notes": {
-      "plugins": "Dodaci: dodajte module trake, widgete i još mnogo toga iz trgovine na serpantinum.dev",
-      "draw": "Crtajte po snimkama zaslona već pri snimanju",
-      "recording": "Opcije kvalitete i broja sličica za snimanje zaslona",
-      "privacy": "Pokazatelj privatnosti: vidite koje aplikacije koriste kameru ili mikrofon",
+      "wellbeing": "Redizajnirana digitalna dobrobit: jasniji grafikoni, lakša navigacija i vraćanje uklonjenih ograničenja",
+      "settings_tabs": "Dodaci mogu dodati vlastite kartice u postavke",
+      "marketplace": "Otvorite trgovinu dodataka izravno s kartice dobrodošlice",
       "fixes": "Ispravci grešaka i poboljšanja performansi"
     },
     "christmas": {

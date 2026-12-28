@@ -20,7 +20,7 @@
         "uptime": "開機時間",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "歡迎",
@@ -3140,17 +3140,17 @@
     "audio": {
       "building": "此系統沒有預先編譯的音訊引擎，正在從原始碼建置...",
       "checksum_failed": "音訊引擎下載未通過檢查碼驗證，已略過。",
-      "download_failed": "無法下載 Xenostium 音訊引擎，已略過。您可以稍後從 github.com/Im-hate-coding/xenostium-audio 安裝。",
+      "download_failed": "無法下載 Xenostium 音訊引擎，已略過。您可以稍後從 github.com/Im_hate_coding/serpantinum-audio 安裝。",
       "installed": "已安裝 Xenostium 音訊引擎 {version}",
-      "install_failed": "安裝 Xenostium 音訊引擎失敗。在從 github.com/Im-hate-coding/xenostium-audio 安裝之前，等化器將無法運作。",
+      "install_failed": "安裝 Xenostium 音訊引擎失敗。在從 github.com/Im_hate_coding/serpantinum-audio 安裝之前，等化器將無法運作。",
       "installing": "正在安裝 Xenostium 音訊引擎...",
       "up_to_date": "-> Xenostium 音訊引擎 {version} 已安裝。"
     },
     "core": {
       "checksum_failed": "核心服務下載未通過檢查碼驗證，已略過。",
-      "download_failed": "無法下載 Xenostium 核心服務，已略過。您可以稍後從 github.com/Im-hate-coding/xenostium-core 安裝。",
+      "download_failed": "無法下載 Xenostium 核心服務，已略過。您可以稍後從 github.com/Im_hate_coding/serpantinum-core 安裝。",
       "installed": "已安裝 Xenostium 核心服務 {version}",
-      "install_failed": "安裝 Xenostium 核心服務失敗。在從 github.com/Im-hate-coding/xenostium-core 安裝之前，系統使用情況、鍵盤鎖定指示器和剪貼簿將無法運作。",
+      "install_failed": "安裝 Xenostium 核心服務失敗。在從 github.com/Im_hate_coding/serpantinum-core 安裝之前，系統使用情況、鍵盤鎖定指示器和剪貼簿將無法運作。",
       "installing": "正在安裝 Xenostium 核心服務...",
       "unsupported_arch": "預先編譯的核心服務套件僅提供 x86_64 版本，已略過。",
       "up_to_date": "-> Xenostium 核心服務 {version} 已安裝。"
@@ -3165,9 +3165,9 @@
     },
     "gamma": {
       "checksum_failed": "藍光濾鏡下載未通過檢查碼驗證，已略過。",
-      "download_failed": "無法下載 Xenostium 藍光濾鏡，已略過。您可以稍後從 github.com/Im-hate-coding/xenostium-gamma 安裝。",
+      "download_failed": "無法下載 Xenostium 藍光濾鏡，已略過。您可以稍後從 github.com/Im_hate_coding/serpantinum-gamma 安裝。",
       "installed": "已安裝 Xenostium 藍光濾鏡 {version}",
-      "install_failed": "安裝 Xenostium 藍光濾鏡失敗。在從 github.com/Im-hate-coding/xenostium-gamma 安裝之前，它將無法運作。",
+      "install_failed": "安裝 Xenostium 藍光濾鏡失敗。在從 github.com/Im_hate_coding/serpantinum-gamma 安裝之前，它將無法運作。",
       "installing": "正在安裝 Xenostium 藍光濾鏡...",
       "unsupported_arch": "預先編譯的藍光濾鏡套件僅提供 x86_64 版本，已略過。",
       "up_to_date": "-> Xenostium 藍光濾鏡 {version} 已安裝。"
@@ -3379,10 +3379,9 @@
     "title": "新功能",
     "exit": "退出",
     "notes": {
-      "plugins": "外掛：從 serpantinum.dev 的外掛市集新增列模組、小工具等",
-      "draw": "截圖時直接在畫面上繪製",
-      "recording": "螢幕錄影的畫質和影格率選項",
-      "privacy": "隱私指示器：查看哪些應用程式正在使用相機或麥克風",
+      "wellbeing": "全新設計的數位健康：圖表更清晰、導覽更輕鬆，並可復原已移除的限制",
+      "settings_tabs": "外掛可以在設定中加入自己的分頁",
+      "marketplace": "直接從歡迎分頁開啟外掛市集",
       "fixes": "錯誤修正與效能改善"
     },
     "christmas": {

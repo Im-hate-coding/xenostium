@@ -20,7 +20,7 @@
         "uptime": "Thời gian hoạt động",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "Chào mừng",
@@ -3140,17 +3140,17 @@
     "audio": {
       "building": "Không có công cụ âm thanh dựng sẵn cho hệ thống này, đang biên dịch từ mã nguồn...",
       "checksum_failed": "Bản tải xuống công cụ âm thanh không qua được bước kiểm tra checksum, bỏ qua.",
-      "download_failed": "Không thể tải xuống công cụ âm thanh Xenostium, bỏ qua. Bạn có thể cài đặt sau từ github.com/Im-hate-coding/xenostium-audio.",
+      "download_failed": "Không thể tải xuống công cụ âm thanh Xenostium, bỏ qua. Bạn có thể cài đặt sau từ github.com/Im_hate_coding/serpantinum-audio.",
       "installed": "Đã cài đặt công cụ âm thanh Xenostium {version}",
-      "install_failed": "Cài đặt công cụ âm thanh Xenostium thất bại. Bộ cân bằng âm sẽ không hoạt động cho đến khi được cài đặt từ github.com/Im-hate-coding/xenostium-audio.",
+      "install_failed": "Cài đặt công cụ âm thanh Xenostium thất bại. Bộ cân bằng âm sẽ không hoạt động cho đến khi được cài đặt từ github.com/Im_hate_coding/serpantinum-audio.",
       "installing": "Đang cài đặt công cụ âm thanh Xenostium...",
       "up_to_date": "-> Công cụ âm thanh Xenostium {version} đã được cài đặt."
     },
     "core": {
       "checksum_failed": "Bản tải xuống các dịch vụ lõi không qua được bước kiểm tra checksum, bỏ qua.",
-      "download_failed": "Không thể tải xuống các dịch vụ lõi Xenostium, bỏ qua. Bạn có thể cài đặt sau từ github.com/Im-hate-coding/xenostium-core.",
+      "download_failed": "Không thể tải xuống các dịch vụ lõi Xenostium, bỏ qua. Bạn có thể cài đặt sau từ github.com/Im_hate_coding/serpantinum-core.",
       "installed": "Đã cài đặt các dịch vụ lõi Xenostium {version}",
-      "install_failed": "Cài đặt các dịch vụ lõi Xenostium thất bại. Mức sử dụng hệ thống, chỉ báo khóa bàn phím và bộ nhớ tạm sẽ không hoạt động cho đến khi được cài đặt từ github.com/Im-hate-coding/xenostium-core.",
+      "install_failed": "Cài đặt các dịch vụ lõi Xenostium thất bại. Mức sử dụng hệ thống, chỉ báo khóa bàn phím và bộ nhớ tạm sẽ không hoạt động cho đến khi được cài đặt từ github.com/Im_hate_coding/serpantinum-core.",
       "installing": "Đang cài đặt các dịch vụ lõi Xenostium...",
       "unsupported_arch": "Gói dựng sẵn của các dịch vụ lõi chỉ có cho x86_64, bỏ qua.",
       "up_to_date": "-> Các dịch vụ lõi Xenostium {version} đã được cài đặt."
@@ -3165,9 +3165,9 @@
     },
     "gamma": {
       "checksum_failed": "Bản tải xuống bộ lọc ánh sáng xanh không qua được bước kiểm tra checksum, bỏ qua.",
-      "download_failed": "Không thể tải xuống bộ lọc ánh sáng xanh Xenostium, bỏ qua. Bạn có thể cài đặt sau từ github.com/Im-hate-coding/xenostium-gamma.",
+      "download_failed": "Không thể tải xuống bộ lọc ánh sáng xanh Xenostium, bỏ qua. Bạn có thể cài đặt sau từ github.com/Im_hate_coding/serpantinum-gamma.",
       "installed": "Đã cài đặt bộ lọc ánh sáng xanh Xenostium {version}",
-      "install_failed": "Cài đặt bộ lọc ánh sáng xanh Xenostium thất bại. Bộ lọc sẽ không hoạt động cho đến khi được cài đặt từ github.com/Im-hate-coding/xenostium-gamma.",
+      "install_failed": "Cài đặt bộ lọc ánh sáng xanh Xenostium thất bại. Bộ lọc sẽ không hoạt động cho đến khi được cài đặt từ github.com/Im_hate_coding/serpantinum-gamma.",
       "installing": "Đang cài đặt bộ lọc ánh sáng xanh Xenostium...",
       "unsupported_arch": "Gói dựng sẵn của bộ lọc ánh sáng xanh chỉ có cho x86_64, bỏ qua.",
       "up_to_date": "-> Bộ lọc ánh sáng xanh Xenostium {version} đã được cài đặt."
@@ -3379,10 +3379,9 @@
     "title": "Có gì mới",
     "exit": "Thoát",
     "notes": {
-      "plugins": "Plugin: thêm mô-đun thanh, widget và nhiều thứ khác từ kho trên serpantinum.dev",
-      "draw": "Vẽ lên ảnh chụp màn hình ngay khi chụp",
-      "recording": "Tùy chọn chất lượng và tốc độ khung hình khi quay màn hình",
-      "privacy": "Chỉ báo quyền riêng tư: xem ứng dụng nào đang dùng camera hoặc micro",
+      "wellbeing": "Sức khỏe số được thiết kế lại: biểu đồ rõ ràng hơn, điều hướng dễ hơn và hoàn tác khi xóa giới hạn",
+      "settings_tabs": "Plugin có thể thêm thẻ riêng vào phần cài đặt",
+      "marketplace": "Mở kho plugin ngay từ thẻ chào mừng",
       "fixes": "Sửa lỗi và cải thiện hiệu năng"
     },
     "christmas": {

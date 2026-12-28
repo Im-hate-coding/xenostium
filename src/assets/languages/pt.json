@@ -20,7 +20,7 @@
         "uptime": "Tempo ligado",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "Boas-vindas",
@@ -3158,17 +3158,17 @@
     "audio": {
       "building": "Não há mecanismo de áudio pré-compilado para este sistema, compilando a partir do código-fonte...",
       "checksum_failed": "O download do mecanismo de áudio falhou na verificação de checksum, ignorado.",
-      "download_failed": "Não foi possível baixar o mecanismo de áudio do Xenostium, ignorado. Você pode instalá-lo depois em github.com/Im-hate-coding/xenostium-audio.",
+      "download_failed": "Não foi possível baixar o mecanismo de áudio do Xenostium, ignorado. Você pode instalá-lo depois em github.com/Im_hate_coding/serpantinum-audio.",
       "installed": "Mecanismo de áudio do Xenostium {version} instalado",
-      "install_failed": "Falha ao instalar o mecanismo de áudio do Xenostium. O equalizador não funcionará até que seja instalado em github.com/Im-hate-coding/xenostium-audio.",
+      "install_failed": "Falha ao instalar o mecanismo de áudio do Xenostium. O equalizador não funcionará até que seja instalado em github.com/Im_hate_coding/serpantinum-audio.",
       "installing": "Instalando o mecanismo de áudio do Xenostium...",
       "up_to_date": "-> O mecanismo de áudio do Xenostium {version} já está instalado."
     },
     "core": {
       "checksum_failed": "O download dos serviços principais falhou na verificação de checksum, ignorado.",
-      "download_failed": "Não foi possível baixar os serviços principais do Xenostium, ignorado. Você pode instalá-los depois em github.com/Im-hate-coding/xenostium-core.",
+      "download_failed": "Não foi possível baixar os serviços principais do Xenostium, ignorado. Você pode instalá-los depois em github.com/Im_hate_coding/serpantinum-core.",
       "installed": "Serviços principais do Xenostium {version} instalados",
-      "install_failed": "Falha ao instalar os serviços principais do Xenostium. O uso do sistema, os indicadores de bloqueio do teclado e a área de transferência não funcionarão até que sejam instalados em github.com/Im-hate-coding/xenostium-core.",
+      "install_failed": "Falha ao instalar os serviços principais do Xenostium. O uso do sistema, os indicadores de bloqueio do teclado e a área de transferência não funcionarão até que sejam instalados em github.com/Im_hate_coding/serpantinum-core.",
       "installing": "Instalando os serviços principais do Xenostium...",
       "unsupported_arch": "Pacotes pré-compilados dos serviços principais existem apenas para x86_64, ignorado.",
       "up_to_date": "-> Os serviços principais do Xenostium {version} já estão instalados."
@@ -3183,9 +3183,9 @@
     },
     "gamma": {
       "checksum_failed": "O download do filtro de luz azul falhou na verificação de checksum, ignorado.",
-      "download_failed": "Não foi possível baixar o filtro de luz azul do Xenostium, ignorado. Você pode instalá-lo depois em github.com/Im-hate-coding/xenostium-gamma.",
+      "download_failed": "Não foi possível baixar o filtro de luz azul do Xenostium, ignorado. Você pode instalá-lo depois em github.com/Im_hate_coding/serpantinum-gamma.",
       "installed": "Filtro de luz azul do Xenostium {version} instalado",
-      "install_failed": "Falha ao instalar o filtro de luz azul do Xenostium. Ele não funcionará até que seja instalado em github.com/Im-hate-coding/xenostium-gamma.",
+      "install_failed": "Falha ao instalar o filtro de luz azul do Xenostium. Ele não funcionará até que seja instalado em github.com/Im_hate_coding/serpantinum-gamma.",
       "installing": "Instalando o filtro de luz azul do Xenostium...",
       "unsupported_arch": "Pacotes pré-compilados do filtro de luz azul existem apenas para x86_64, ignorado.",
       "up_to_date": "-> O filtro de luz azul do Xenostium {version} já está instalado."
@@ -3379,10 +3379,9 @@
     "title": "Novidades",
     "exit": "Sair",
     "notes": {
-      "plugins": "Plugins: adicione módulos da barra, widgets e mais pela loja em serpantinum.dev",
-      "draw": "Desenhe nas capturas de tela enquanto as faz",
-      "recording": "Opções de qualidade e taxa de quadros para gravações de tela",
-      "privacy": "Indicador de privacidade: veja quais apps usam a câmera ou o microfone",
+      "wellbeing": "Bem-estar digital redesenhado: gráficos mais claros, navegação mais fácil e opção de desfazer a remoção de limites",
+      "settings_tabs": "Plugins podem adicionar suas próprias abas às configurações",
+      "marketplace": "Abra a loja de plugins direto da aba de boas-vindas",
       "fixes": "Correções de bugs e melhorias de desempenho"
     },
     "christmas": {

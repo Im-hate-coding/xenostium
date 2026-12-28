@@ -20,7 +20,7 @@
         "uptime": "আপটাইম",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "স্বাগতম",
@@ -3157,8 +3157,8 @@
       "up_to_date": "-> Xenostium অডিও ইঞ্জিন {version} আগেই ইনস্টল করা আছে।",
       "installed": "Xenostium অডিও ইঞ্জিন {version} ইনস্টল হয়েছে",
       "building": "এই সিস্টেমের জন্য প্রিবিল্ট অডিও ইঞ্জিন নেই, সোর্স থেকে বিল্ড করা হচ্ছে...",
-      "install_failed": "Xenostium অডিও ইঞ্জিন ইনস্টল করা যায়নি। github.com/Im-hate-coding/xenostium-audio থেকে ইনস্টল না করা পর্যন্ত ইকুয়ালাইজার কাজ করবে না।",
-      "download_failed": "Xenostium অডিও ইঞ্জিন ডাউনলোড করা যায়নি, স্কিপ করা হচ্ছে। পরে github.com/Im-hate-coding/xenostium-audio থেকে ইনস্টল করতে পারবেন।",
+      "install_failed": "Xenostium অডিও ইঞ্জিন ইনস্টল করা যায়নি। github.com/Im_hate_coding/serpantinum-audio থেকে ইনস্টল না করা পর্যন্ত ইকুয়ালাইজার কাজ করবে না।",
+      "download_failed": "Xenostium অডিও ইঞ্জিন ডাউনলোড করা যায়নি, স্কিপ করা হচ্ছে। পরে github.com/Im_hate_coding/serpantinum-audio থেকে ইনস্টল করতে পারবেন।",
       "checksum_failed": "অডিও ইঞ্জিন ডাউনলোডের চেকসাম ভেরিফিকেশন ব্যর্থ হয়েছে, স্কিপ করা হচ্ছে।"
     },
     "deploy": {
@@ -3177,8 +3177,8 @@
       "installing": "Xenostium ব্লু লাইট ফিল্টার ইনস্টল হচ্ছে...",
       "up_to_date": "-> Xenostium ব্লু লাইট ফিল্টার {version} আগেই ইনস্টল করা আছে।",
       "installed": "Xenostium ব্লু লাইট ফিল্টার {version} ইনস্টল হয়েছে",
-      "install_failed": "Xenostium ব্লু লাইট ফিল্টার ইনস্টল করা যায়নি। github.com/Im-hate-coding/xenostium-gamma থেকে ইনস্টল না করা পর্যন্ত এটি কাজ করবে না।",
-      "download_failed": "Xenostium ব্লু লাইট ফিল্টার ডাউনলোড করা যায়নি, স্কিপ করা হচ্ছে। পরে github.com/Im-hate-coding/xenostium-gamma থেকে ইনস্টল করতে পারবেন।",
+      "install_failed": "Xenostium ব্লু লাইট ফিল্টার ইনস্টল করা যায়নি। github.com/Im_hate_coding/serpantinum-gamma থেকে ইনস্টল না করা পর্যন্ত এটি কাজ করবে না।",
+      "download_failed": "Xenostium ব্লু লাইট ফিল্টার ডাউনলোড করা যায়নি, স্কিপ করা হচ্ছে। পরে github.com/Im_hate_coding/serpantinum-gamma থেকে ইনস্টল করতে পারবেন।",
       "checksum_failed": "ব্লু লাইট ফিল্টার ডাউনলোডের চেকসাম ভেরিফিকেশন ব্যর্থ হয়েছে, স্কিপ করা হচ্ছে।",
       "unsupported_arch": "প্রিবিল্ট ব্লু লাইট ফিল্টার প্যাকেজ শুধু x86_64-এর জন্য আছে, স্কিপ করা হচ্ছে।"
     },
@@ -3186,8 +3186,8 @@
       "installing": "Xenostium কোর সার্ভিস ইনস্টল হচ্ছে...",
       "up_to_date": "-> Xenostium কোর সার্ভিস {version} আগেই ইনস্টল করা আছে।",
       "installed": "Xenostium কোর সার্ভিস {version} ইনস্টল হয়েছে",
-      "install_failed": "Xenostium কোর সার্ভিস ইনস্টল করা যায়নি। github.com/Im-hate-coding/xenostium-core থেকে ইনস্টল না করা পর্যন্ত সিস্টেম ব্যবহার, কীবোর্ড লক ইন্ডিকেটর ও ক্লিপবোর্ড কাজ করবে না।",
-      "download_failed": "Xenostium কোর সার্ভিস ডাউনলোড করা যায়নি, স্কিপ করা হচ্ছে। পরে github.com/Im-hate-coding/xenostium-core থেকে ইনস্টল করতে পারবেন।",
+      "install_failed": "Xenostium কোর সার্ভিস ইনস্টল করা যায়নি। github.com/Im_hate_coding/serpantinum-core থেকে ইনস্টল না করা পর্যন্ত সিস্টেম ব্যবহার, কীবোর্ড লক ইন্ডিকেটর ও ক্লিপবোর্ড কাজ করবে না।",
+      "download_failed": "Xenostium কোর সার্ভিস ডাউনলোড করা যায়নি, স্কিপ করা হচ্ছে। পরে github.com/Im_hate_coding/serpantinum-core থেকে ইনস্টল করতে পারবেন।",
       "checksum_failed": "কোর সার্ভিস ডাউনলোডের চেকসাম ভেরিফিকেশন ব্যর্থ হয়েছে, স্কিপ করা হচ্ছে।",
       "unsupported_arch": "প্রিবিল্ট কোর সার্ভিস প্যাকেজ শুধু x86_64-এর জন্য আছে, স্কিপ করা হচ্ছে।"
     },
@@ -3379,10 +3379,9 @@
     "title": "নতুন কী আছে",
     "exit": "বের হন",
     "notes": {
-      "plugins": "প্লাগইন: serpantinum.dev-এর মার্কেটপ্লেস থেকে বার মডিউল, উইজেট এবং আরও অনেক কিছু যোগ করুন",
-      "draw": "স্ক্রিনশট নেওয়ার সময়ই তার উপর আঁকুন",
-      "recording": "স্ক্রিন রেকর্ডিংয়ের জন্য গুণমান ও ফ্রেম রেটের বিকল্প",
-      "privacy": "গোপনীয়তা নির্দেশক: কোন অ্যাপ ক্যামেরা বা মাইক্রোফোন ব্যবহার করছে দেখুন",
+      "wellbeing": "নতুন সাজে ডিজিটাল ওয়েলবিয়িং: আরও স্পষ্ট চার্ট, সহজ নেভিগেশন এবং সরানো সীমা ফিরিয়ে আনার সুবিধা",
+      "settings_tabs": "প্লাগইন এখন সেটিংসে নিজস্ব ট্যাব যোগ করতে পারে",
+      "marketplace": "স্বাগতম ট্যাব থেকেই সরাসরি প্লাগইন মার্কেটপ্লেস খুলুন",
       "fixes": "বাগ সংশোধন ও পারফরম্যান্সের উন্নতি"
     },
     "christmas": {

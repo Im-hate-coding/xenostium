@@ -20,7 +20,7 @@
         "uptime": "Temps d'activité",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "Bienvenue",
@@ -3140,17 +3140,17 @@
     "audio": {
       "building": "Aucun moteur audio précompilé pour ce système, compilation depuis les sources...",
       "checksum_failed": "Le téléchargement du moteur audio a échoué à la vérification de la somme de contrôle, ignoré.",
-      "download_failed": "Impossible de télécharger le moteur audio Xenostium, ignoré. Vous pourrez l'installer plus tard depuis github.com/Im-hate-coding/xenostium-audio.",
+      "download_failed": "Impossible de télécharger le moteur audio Xenostium, ignoré. Vous pourrez l'installer plus tard depuis github.com/Im_hate_coding/serpantinum-audio.",
       "installed": "Moteur audio Xenostium {version} installé",
-      "install_failed": "Échec de l'installation du moteur audio Xenostium. L'égaliseur ne fonctionnera pas tant qu'il ne sera pas installé depuis github.com/Im-hate-coding/xenostium-audio.",
+      "install_failed": "Échec de l'installation du moteur audio Xenostium. L'égaliseur ne fonctionnera pas tant qu'il ne sera pas installé depuis github.com/Im_hate_coding/serpantinum-audio.",
       "installing": "Installation du moteur audio Xenostium...",
       "up_to_date": "-> Le moteur audio Xenostium {version} est déjà installé."
     },
     "core": {
       "checksum_failed": "Le téléchargement des services principaux a échoué à la vérification de la somme de contrôle, ignoré.",
-      "download_failed": "Impossible de télécharger les services principaux Xenostium, ignoré. Vous pourrez les installer plus tard depuis github.com/Im-hate-coding/xenostium-core.",
+      "download_failed": "Impossible de télécharger les services principaux Xenostium, ignoré. Vous pourrez les installer plus tard depuis github.com/Im_hate_coding/serpantinum-core.",
       "installed": "Services principaux Xenostium {version} installés",
-      "install_failed": "Échec de l'installation des services principaux Xenostium. L'utilisation du système, les indicateurs de verrouillage du clavier et le presse-papiers ne fonctionneront pas tant qu'ils ne seront pas installés depuis github.com/Im-hate-coding/xenostium-core.",
+      "install_failed": "Échec de l'installation des services principaux Xenostium. L'utilisation du système, les indicateurs de verrouillage du clavier et le presse-papiers ne fonctionneront pas tant qu'ils ne seront pas installés depuis github.com/Im_hate_coding/serpantinum-core.",
       "installing": "Installation des services principaux Xenostium...",
       "unsupported_arch": "Les paquets précompilés des services principaux n'existent que pour x86_64, ignoré.",
       "up_to_date": "-> Les services principaux Xenostium {version} sont déjà installés."
@@ -3165,9 +3165,9 @@
     },
     "gamma": {
       "checksum_failed": "Le téléchargement du filtre de lumière bleue a échoué à la vérification de la somme de contrôle, ignoré.",
-      "download_failed": "Impossible de télécharger le filtre de lumière bleue Xenostium, ignoré. Vous pourrez l'installer plus tard depuis github.com/Im-hate-coding/xenostium-gamma.",
+      "download_failed": "Impossible de télécharger le filtre de lumière bleue Xenostium, ignoré. Vous pourrez l'installer plus tard depuis github.com/Im_hate_coding/serpantinum-gamma.",
       "installed": "Filtre de lumière bleue Xenostium {version} installé",
-      "install_failed": "Échec de l'installation du filtre de lumière bleue Xenostium. Il ne fonctionnera pas tant qu'il ne sera pas installé depuis github.com/Im-hate-coding/xenostium-gamma.",
+      "install_failed": "Échec de l'installation du filtre de lumière bleue Xenostium. Il ne fonctionnera pas tant qu'il ne sera pas installé depuis github.com/Im_hate_coding/serpantinum-gamma.",
       "installing": "Installation du filtre de lumière bleue Xenostium...",
       "unsupported_arch": "Les paquets précompilés du filtre de lumière bleue n'existent que pour x86_64, ignoré.",
       "up_to_date": "-> Le filtre de lumière bleue Xenostium {version} est déjà installé."
@@ -3379,10 +3379,9 @@
     "title": "Nouveautés",
     "exit": "Quitter",
     "notes": {
-      "plugins": "Plugins : ajoutez des modules de barre, des widgets et plus depuis la boutique sur serpantinum.dev",
-      "draw": "Dessinez sur les captures d'écran au moment de les prendre",
-      "recording": "Options de qualité et d'images par seconde pour les enregistrements d'écran",
-      "privacy": "Indicateur de confidentialité : voyez quelles applications utilisent la caméra ou le micro",
+      "wellbeing": "Bien-être numérique repensé : graphiques plus clairs, navigation plus simple et annulation après la suppression d'une limite",
+      "settings_tabs": "Les plugins peuvent ajouter leurs propres onglets aux paramètres",
+      "marketplace": "Ouvrez la boutique de plugins directement depuis l'onglet d'accueil",
       "fixes": "Corrections de bugs et améliorations des performances"
     },
     "christmas": {

@@ -20,7 +20,7 @@
         "uptime": "Աշխատաժամանակ",
         "default_os": "Linux"
       },
-      "github_repo": "Im-hate-coding/xenostium"
+      "github_repo": "Im_hate_coding/serpantinum"
     },
     "tabs": {
       "welcome": "Բարի գալուստ",
@@ -3140,17 +3140,17 @@
     "audio": {
       "building": "Այս համակարգի համար պատրաստի աուդիո շարժիչ չկա, կառուցվում է սկզբնական կոդից...",
       "checksum_failed": "Աուդիո շարժիչի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium աուդիո շարժիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/Im-hate-coding/xenostium-audio-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել Xenostium աուդիո շարժիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/Im_hate_coding/serpantinum-audio-ից։",
       "installed": "Xenostium աուդիո շարժիչ {version} տեղադրվեց",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium աուդիո շարժիչը։ Էկվալայզերը չի աշխատի, մինչև այն չտեղադրվի github.com/Im-hate-coding/xenostium-audio-ից։",
+      "install_failed": "Չհաջողվեց տեղադրել Xenostium աուդիո շարժիչը։ Էկվալայզերը չի աշխատի, մինչև այն չտեղադրվի github.com/Im_hate_coding/serpantinum-audio-ից։",
       "installing": "Xenostium աուդիո շարժիչը տեղադրվում է...",
       "up_to_date": "-> Xenostium աուդիո շարժիչ {version}-ը արդեն տեղադրված է։"
     },
     "core": {
       "checksum_failed": "Հիմնական ծառայությունների ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium հիմնական ծառայությունները, բաց է թողնվում։ Կարող եք տեղադրել դրանք ավելի ուշ github.com/Im-hate-coding/xenostium-core-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել Xenostium հիմնական ծառայությունները, բաց է թողնվում։ Կարող եք տեղադրել դրանք ավելի ուշ github.com/Im_hate_coding/serpantinum-core-ից։",
       "installed": "Xenostium հիմնական ծառայություններ {version} տեղադրվեցին",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium հիմնական ծառայությունները։ Համակարգի օգտագործումը, ստեղնաշարի կողպման ցուցիչները և clipboard-ը չեն աշխատի, մինչև դրանք չտեղադրվեն github.com/Im-hate-coding/xenostium-core-ից։",
+      "install_failed": "Չհաջողվեց տեղադրել Xenostium հիմնական ծառայությունները։ Համակարգի օգտագործումը, ստեղնաշարի կողպման ցուցիչները և clipboard-ը չեն աշխատի, մինչև դրանք չտեղադրվեն github.com/Im_hate_coding/serpantinum-core-ից։",
       "installing": "Xenostium հիմնական ծառայությունները տեղադրվում են...",
       "unsupported_arch": "Հիմնական ծառայությունների պատրաստի փաթեթներ կան միայն x86_64-ի համար, բաց է թողնվում։",
       "up_to_date": "-> Xenostium հիմնական ծառայություններ {version}-ը արդեն տեղադրված են։"
@@ -3165,9 +3165,9 @@
     },
     "gamma": {
       "checksum_failed": "Կապույտ լույսի զտիչի ներբեռնումը չանցավ վերահսկիչ գումարի ստուգումը, բաց է թողնվում։",
-      "download_failed": "Չհաջողվեց ներբեռնել Xenostium կապույտ լույսի զտիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/Im-hate-coding/xenostium-gamma-ից։",
+      "download_failed": "Չհաջողվեց ներբեռնել Xenostium կապույտ լույսի զտիչը, բաց է թողնվում։ Կարող եք տեղադրել այն ավելի ուշ github.com/Im_hate_coding/serpantinum-gamma-ից։",
       "installed": "Xenostium կապույտ լույսի զտիչ {version} տեղադրվեց",
-      "install_failed": "Չհաջողվեց տեղադրել Xenostium կապույտ լույսի զտիչը։ Այն չի աշխատի, մինչև չտեղադրվի github.com/Im-hate-coding/xenostium-gamma-ից։",
+      "install_failed": "Չհաջողվեց տեղադրել Xenostium կապույտ լույսի զտիչը։ Այն չի աշխատի, մինչև չտեղադրվի github.com/Im_hate_coding/serpantinum-gamma-ից։",
       "installing": "Xenostium կապույտ լույսի զտիչը տեղադրվում է...",
       "unsupported_arch": "Կապույտ լույսի զտիչի պատրաստի փաթեթներ կան միայն x86_64-ի համար, բաց է թողնվում։",
       "up_to_date": "-> Xenostium կապույտ լույսի զտիչ {version}-ը արդեն տեղադրված է։"
@@ -3379,10 +3379,9 @@
     "title": "Ինչն է նոր",
     "exit": "Ելք",
     "notes": {
-      "plugins": "Պլագիններ. ավելացրեք վահանակի մոդուլներ, վիջեթներ և ավելին serpantinum.dev-ի խանութից",
-      "draw": "Նկարեք էկրանի պատկերի վրա հենց նկարահանելիս",
-      "recording": "Էկրանի տեսագրման որակի և կադրերի հաճախականության կարգավորումներ",
-      "privacy": "Գաղտնիության ցուցիչ. տեսեք, թե որ հավելվածներն են օգտագործում տեսախցիկը կամ խոսափողը",
+      "wellbeing": "Վերափոխված թվային բարեկեցություն. ավելի հստակ գծապատկերներ, ավելի հեշտ նավարկում և հեռացված սահմանաչափերի հետարկում",
+      "settings_tabs": "Պլագինները կարող են իրենց ներդիրներն ավելացնել կարգավորումներում",
+      "marketplace": "Բացեք պլագինների խանութը անմիջապես ողջույնի ներդիրից",
       "fixes": "Սխալների ուղղումներ և արտադրողականության բարելավումներ"
     },
     "christmas": {
