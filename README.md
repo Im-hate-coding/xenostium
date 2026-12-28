@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="Xenostium Logo" width="180" />
+  <img src="assets/logo.jpg" alt="Xenostium Logo" width="180" />
   <h1>🛸 Xenostium</h1>
   <p>Custom Hyprland & Quickshell dotfiles for Arch Linux — forked and rebranded from Serpantinum / end-4.</p>
 </div>
