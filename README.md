@@ -48,18 +48,22 @@
 | `Super + L` | Lock screen |
 | `Super + 1..9` | Switch workspaces |
 
-## 🚀 Installation
+## 🚀 One-Line Installation
 
-### Option 1: One-Line Quick Installer (Recommended)
+Run this single command in your terminal to launch the **Xenostium** TUI installer directly:
+
 ```bash
 curl -fsSL https://https://githubusercontent.com/Im-hate-coding/xenostium/main/install/get.sh | bash
 ```
 
-### Option 2: Manual Clone
+<details>
+<summary>Manual Clone (Alternative)</summary>
+
 ```bash
 git clone https://github.com/Im-hate-coding/xenostium.git ~/xenostium
 cd ~/xenostium && ./install.sh
 ```
+</details>
 
 ## 🙏 Credits & Attribution
 - Forked and customized from **[Serpantinum](https://github.com/ilyamiro/serpantinum)** created by **Illia Miroshnichenko (`@ilyamiro`)**.
