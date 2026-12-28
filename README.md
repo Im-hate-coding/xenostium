@@ -12,13 +12,13 @@
 
 ## 🚀 Installation
 ```bash
-git clone https://github.com/lenguyentrongnhan42-ops/xenostium.git ~/xenostium
+git clone https://github.com/Im-hate-coding/xenostium.git ~/xenostium
 cd ~/xenostium && chmod +x install.sh && ./install.sh
 ```
 
 ## 🙏 Credits & Attribution
 - Forked and customized from **[Serpantinum](https://github.com/ilyamiro/serpantinum)** created by **Illia Miroshnichenko (`@ilyamiro`)**.
-- Custom Xenostium branding, UFO artwork, and Arch Linux configurations by **`@Im_hate_coding`** (`lenguyentrongnhan42-ops`).
+- Custom Xenostium branding, UFO artwork, and Arch Linux configurations by **`@Im_hate_coding`** (`Im-hate-coding`).
 
 ## 📄 License
 This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see the [LICENSE.md](LICENSE.md) file for details.

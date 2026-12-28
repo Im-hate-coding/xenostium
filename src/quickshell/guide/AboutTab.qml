@@ -241,8 +241,8 @@ GuideTab {
 
                                 onTriggered: {
                                     let url = Updater.remoteVersion
-                                        ? ("https://github.com/lenguyentrongnhan42-ops/xenostium/releases/tag/v" + Updater.remoteVersion)
-                                        : "https://github.com/lenguyentrongnhan42-ops/xenostium/blob/master/CHANGELOG.md";
+                                        ? ("https://github.com/Im-hate-coding/xenostium/releases/tag/v" + Updater.remoteVersion)
+                                        : "https://github.com/Im-hate-coding/xenostium/blob/master/CHANGELOG.md";
                                     AppMatcher.execDetached(["xdg-open", url]);
                                 }
                             }
@@ -613,7 +613,7 @@ GuideTab {
                     accentColor: ThemeBackend.surface0
                     textColor: ThemeBackend.text
 
-                    onTriggered: AppMatcher.execDetached(["xdg-open", "https://github.com/lenguyentrongnhan42-ops/xenostium"])
+                    onTriggered: AppMatcher.execDetached(["xdg-open", "https://github.com/Im-hate-coding/xenostium"])
                 }
             }
         }
