@@ -44,6 +44,8 @@ tracked = subprocess.check_output(["git", "ls-files"]).decode("utf-8").splitline
 
 allowed_prefixes = ("bin/", "compositors/", "config/", "install/", "src/")
 allowed_exact = ("LICENSE.md", "version.txt")
+allowed_prefixes = ("bin/", "compositors/", "config/", "install/", "src/")
+allowed_exact = ("LICENSE.md", "version.txt")
 for rel in sorted(tracked):
     if not (rel in allowed_exact or rel.startswith(allowed_prefixes)):
         continue
