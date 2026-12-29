@@ -110,7 +110,7 @@ manifest = {
     "version": ver
 }
 
-with open("/tmp/xenostium-manifest.json", "w", encoding="utf-8") as f:
+with open("/tmp/manifest.json", "w", encoding="utf-8") as f:
     json.dump(manifest, f, indent=2, sort_keys=True)
 PYEOF
 
@@ -118,10 +118,10 @@ PYEOF
 gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
 git push --delete origin "$TAG" 2>/dev/null || true
 
-gh release create "$TAG" /tmp/xenostium-manifest.json#manifest.json \
+gh release create "$TAG" /tmp/manifest.json \
   --target main \
   --title "🛸 Xenostium $TAG" \
   --notes "$NOTES"
 
-rm -f /tmp/xenostium-manifest.json
+rm -f /tmp/manifest.json
 echo "✅ Đã phát hành Xenostium $TAG thành công! Tab About trên máy sẽ tự động nhận diện bản cập nhật này."
