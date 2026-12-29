@@ -199,7 +199,7 @@ Singleton {
     function applyStatusObject(data) {
         if (!data || typeof data !== "object") return;
         if (data.kind) root.kind = String(data.kind);
-        if (data.current) root.localVersion = String(data.current);
+        // Keep Xenostium release version
         if (data.log_path) root.logPath = String(data.log_path);
 
         let target = data.target || data.available || "";
