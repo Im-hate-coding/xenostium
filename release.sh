@@ -17,6 +17,7 @@ echo "🚀 Đang đóng gói bản phát hành Xenostium $TAG..."
 
 # Cập nhật version.txt
 echo "$VER" > version.txt
+sed -i -E "s/localVersion: \"[0-9.]+\"/localVersion: \"$VER\"/g; s/localVersion = \"[0-9.]+\"/localVersion = \"$VER\"/g" src/quickshell/singletons/system/Updater.qml
 rm -f src/version.txt
 ln -s ../version.txt src/version.txt
 
