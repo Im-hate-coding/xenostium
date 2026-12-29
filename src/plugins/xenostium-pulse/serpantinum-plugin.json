@@ -1,0 +1,13 @@
+{
+  "id": "xenostium-pulse",
+  "name": "Xenostium Pulse",
+  "version": "1.0.0",
+  "author": "Im_hate_coding",
+  "description": "Custom Xenostium status pill showing live CPU temperature, uptime, and quick reload controls.",
+  "entry": "Main.qml",
+  "surfaces": {
+    "bar": "BarFace.qml",
+    "popup": "PulsePopup.qml"
+  },
+  "permissions": ["system"]
+}

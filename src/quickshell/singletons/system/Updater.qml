@@ -8,7 +8,7 @@ Singleton {
     id: root
 
     property bool isChecking: false
-    property string localVersion: "2.9.1"
+    property string localVersion: "1.2.1"
     property string remoteVersion: ""
     property bool updateAvailable: false
     property string lastNotifiedVersion: ""
@@ -76,9 +76,9 @@ Singleton {
 
     function syncLocalVersion() {
         if (root.stateVersion !== "") {
-            root.localVersion = "2.9.1";
+            root.localVersion = "1.2.1";
         } else if (root.packageVersion !== "") {
-            root.localVersion = "2.9.1";
+            root.localVersion = "1.2.1";
         }
     }
 
