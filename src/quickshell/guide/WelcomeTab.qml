@@ -100,7 +100,7 @@ GuideTab {
                 spacing: 0
 
                 property string mainTitle: I18n.t("guide.about.title")
-                property string verText: " v1.2.1"
+                property string verText: " v" + (Updater.localVersion !== "..." ? Updater.localVersion : "1.2.1")
                 property string fullText: mainTitle + verText
 
                 Repeater {

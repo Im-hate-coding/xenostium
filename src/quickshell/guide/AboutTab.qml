@@ -115,7 +115,7 @@ GuideTab {
 
                             Text {
                                 text: I18n.t("guide.about.version_by", {
-                                    version: "1.2.1",
+                                    version: Updater.localVersion !== "..." ? Updater.localVersion : "1.2.1",
                                     author: "@Im_hate_coding"
                                 })
                                 font.family: ThemeBackend.fontFamily
@@ -156,7 +156,7 @@ GuideTab {
                                     if (Updater.state === "downloading") return I18n.t("updater.about.downloading") || "Downloading update…";
                                     if (Updater.state === "ready") return I18n.t("updater.about.ready", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " is ready");
                                     if (Updater.state === "needs_system") return I18n.t("updater.about.needs_system_title") || "Update needs your password";
-                                    if (false) return I18n.t("updater.about.failed_title") || "Update failed";
+                                    if (Updater.state === "error") return I18n.t("updater.about.failed_title") || "Update failed";
                                     return I18n.t("updater.about.available", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " is available");
                                 }
                                 font.family: ThemeBackend.fontFamily

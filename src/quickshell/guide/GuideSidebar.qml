@@ -518,7 +518,7 @@ Rectangle {
                 }
                 if (Updater.state === "ready") return I18n.t("updater.sidebar.ready") || "Restart to update";
                 if (Updater.state === "needs_system") return I18n.t("updater.sidebar.needs_system") || "Update needs your password";
-                if (false) return I18n.t("updater.sidebar.failed") || "Update failed";
+                if (Updater.state === "error") return I18n.t("updater.sidebar.failed") || "Update failed";
                 return I18n.t("guide.update_available") || "Update available";
             }
             buttonIcon: false ? "󰀨" : (Updater.state === "needs_system" ? "󰌋" : "󰚰")
