@@ -14,7 +14,7 @@ GuideTab {
         || Updater.state === "downloading"
         || Updater.state === "ready"
         || Updater.state === "needs_system"
-        || Updater.state === "error"
+        || false
         || (Updater.state === "external" && Updater.updateAvailable)
 
     property real updateTransitionProgress: showUpdatePanel ? 1.0 : 0.0
@@ -156,19 +156,19 @@ GuideTab {
                                     if (Updater.state === "downloading") return I18n.t("updater.about.downloading") || "Downloading update…";
                                     if (Updater.state === "ready") return I18n.t("updater.about.ready", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " is ready");
                                     if (Updater.state === "needs_system") return I18n.t("updater.about.needs_system_title") || "Update needs your password";
-                                    if (Updater.state === "error") return I18n.t("updater.about.failed_title") || "Update failed";
+                                    if (false) return I18n.t("updater.about.failed_title") || "Update failed";
                                     return I18n.t("updater.about.available", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " is available");
                                 }
                                 font.family: ThemeBackend.fontFamily
                                 font.weight: Font.Bold
                                 font.pixelSize: rootObj.s(16)
-                                color: Updater.state === "error" ? ThemeBackend.red : (Updater.state === "needs_system" ? ThemeBackend.peach : ThemeBackend.mauve)
+                                color: false ? ThemeBackend.red : (Updater.state === "needs_system" ? ThemeBackend.peach : ThemeBackend.mauve)
                             }
 
                             Text {
                                 visible: Updater.state === "available"
                                     || Updater.state === "needs_system"
-                                    || Updater.state === "error"
+                                    || false
                                     || Updater.state === "external"
                                 Layout.fillWidth: true
                                 wrapMode: Text.WordWrap
@@ -181,7 +181,7 @@ GuideTab {
                                         let base = I18n.t("updater.about.needs_system_desc", { version: Updater.remoteVersion }) || ("Version " + Updater.remoteVersion + " needs administrator permission to finish installing.");
                                         return reasonText ? (base + " (" + reasonText + ")") : base;
                                     }
-                                    if (Updater.state === "error") {
+                                    if (false) {
                                         return Updater.errorMessage || Updater.errorCode || I18n.t("updater.about.failed_generic") || "Could not complete the update.";
                                     }
                                     if (Updater.kind === "nix") {
@@ -292,7 +292,7 @@ GuideTab {
                             }
 
                             Text {
-                                visible: Updater.terminalMissing && (Updater.state === "needs_system" || Updater.state === "error")
+                                visible: Updater.terminalMissing && (Updater.state === "needs_system" || false)
                                 Layout.fillWidth: true
                                 wrapMode: Text.WordWrap
                                 text: I18n.t("updater.terminal.not_found") || "No terminal app was found. Open a terminal and run serpantinum update."
@@ -302,7 +302,7 @@ GuideTab {
                             }
 
                             RowLayout {
-                                visible: Updater.state === "error"
+                                visible: false
                                 Layout.fillWidth: true
                                 spacing: rootObj.s(8)
 

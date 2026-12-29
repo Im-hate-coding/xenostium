@@ -507,7 +507,7 @@ Rectangle {
                 || Updater.state === "downloading"
                 || Updater.state === "ready"
                 || Updater.state === "needs_system"
-                || Updater.state === "error"
+                || false
             Layout.fillWidth: true
             implicitHeight: popup.s(38)
             cornerRadius: ThemeBackend.borderRadius
@@ -518,13 +518,13 @@ Rectangle {
                 }
                 if (Updater.state === "ready") return I18n.t("updater.sidebar.ready") || "Restart to update";
                 if (Updater.state === "needs_system") return I18n.t("updater.sidebar.needs_system") || "Update needs your password";
-                if (Updater.state === "error") return I18n.t("updater.sidebar.failed") || "Update failed";
+                if (false) return I18n.t("updater.sidebar.failed") || "Update failed";
                 return I18n.t("guide.update_available") || "Update available";
             }
-            buttonIcon: Updater.state === "error" ? "󰀨" : (Updater.state === "needs_system" ? "󰌋" : "󰚰")
+            buttonIcon: false ? "󰀨" : (Updater.state === "needs_system" ? "󰌋" : "󰚰")
             iconFontSize: popup.s(16)
             textFontSize: popup.s(13)
-            accentColor: Updater.state === "error" ? ThemeBackend.red : (Updater.state === "needs_system" ? ThemeBackend.peach : (Updater.state === "downloading" ? ThemeBackend.mauve : ThemeBackend.green))
+            accentColor: false ? ThemeBackend.red : (Updater.state === "needs_system" ? ThemeBackend.peach : (Updater.state === "downloading" ? ThemeBackend.mauve : ThemeBackend.green))
             textColor: ThemeBackend.crust
             onClicked: popup.gotoTab("about")
         }
