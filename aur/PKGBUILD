@@ -1,0 +1,44 @@
+# Maintainer: Im_hate_coding <https://github.com/Im-hate-coding>
+pkgname=xenostium-git
+pkgver=1.2.1
+pkgrel=1
+pkgdesc="Sleek, custom-branded Hyprland & Quickshell desktop environment with UFO artwork and self-hosted OTA updates"
+arch=('x86_64')
+url="https://github.com/Im-hate-coding/xenostium"
+license=('AGPL-3.0-or-later')
+depends=(
+  'hyprland'
+  'quickshell-git'
+  'python'
+  'jq'
+  'curl'
+  'git'
+  'grim'
+  'slurp'
+  'wl-clipboard'
+  'matugen-bin'
+)
+makedepends=('git')
+provides=('xenostium')
+conflicts=('xenostium')
+source=("${pkgname}::git+https://github.com/Im-hate-coding/xenostium.git")
+sha256sums=('SKIP')
+
+pkgver() {
+  cd "${srcdir}/${pkgname}"
+  printf "1.2.1.r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short HEAD)"
+}
+
+package() {
+  cd "${srcdir}/${pkgname}"
+  install -dm755 "${pkgdir}/usr/share/xenostium"
+  cp -r bin compositors config install src assets "${pkgdir}/usr/share/xenostium/"
+
+  install -dm755 "${pkgdir}/usr/bin"
+  ln -sf /usr/share/xenostium/bin/xenostium "${pkgdir}/usr/bin/xenostium"
+  ln -sf /usr/share/xenostium/bin/xenostiumd "${pkgdir}/usr/bin/xenostiumd"
+  ln -sf /usr/share/xenostium/bin/xenostium "${pkgdir}/usr/bin/serpantinum"
+  ln -sf /usr/share/xenostium/bin/xenostiumd "${pkgdir}/usr/bin/serpantinumd"
+
+  install -Dm644 LICENSE.md "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE.md"
+}
