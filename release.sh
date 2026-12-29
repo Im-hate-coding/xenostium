@@ -6,7 +6,6 @@ NOTES="${2:-Update and improvements for Xenostium}"
 
 if [ -z "$VER" ]; then
     echo "Cách dùng: ./release.sh <số-phiên-bản> [ghi-chú]"
-    echo "Ví dụ:     ./release.sh 1.2.2 \"Cập nhật giao diện và tối ưu hiệu năng\""
     exit 1
 fi
 
@@ -15,22 +14,24 @@ TAG="v$VER"
 
 echo "🚀 Đang đóng gói bản phát hành Xenostium $TAG..."
 
-# Cập nhật version.txt
+# Cập nhật version.txt & Updater.qml
 echo "$VER" > version.txt
-sed -i -E "s/localVersion: \"[0-9.]+\"/localVersion: \"$VER\"/g; s/localVersion = \"[0-9.]+\"/localVersion = \"$VER\"/g" src/quickshell/singletons/system/Updater.qml
 rm -f src/version.txt
 ln -s ../version.txt src/version.txt
+sed -i -E "s/localVersion: \"[0-9.]+\"/localVersion: \"$VER\"/g; s/localVersion = \"[0-9.]+\"/localVersion = \"$VER\"/g" src/quickshell/singletons/system/Updater.qml
 
-# Commit và đẩy code mới lên GitHub
+# Đẩy code mới lên GitHub
 git add -A
 git commit -m "release($TAG): $NOTES" || true
 git push origin main
 
 COMMIT_SHA=$(git rev-parse HEAD)
 
-# Tự động sinh file manifest.json chuẩn định dạng CAS của Xenostium
+# Sinh manifest.json bằng chính hàm is_in_scope() của hệ thống update
 python3 - << PYEOF
-import datetime, hashlib, json, os, subprocess
+import datetime, hashlib, json, os, subprocess, sys
+sys.path.insert(0, os.path.abspath("src/scripts/update"))
+from manifest import is_in_scope
 
 ver = "$VER"
 tag = "$TAG"
@@ -42,12 +43,8 @@ files_base = f"https://{raw_host}/Im-hate-coding/xenostium/{tag}/"
 files_map = {}
 tracked = subprocess.check_output(["git", "ls-files"]).decode("utf-8").splitlines()
 
-allowed_prefixes = ("bin/", "compositors/", "config/", "install/", "src/")
-allowed_exact = ("LICENSE.md", "version.txt")
-allowed_prefixes = ("bin/", "compositors/", "config/", "install/", "src/")
-allowed_exact = ("LICENSE.md", "version.txt")
 for rel in sorted(tracked):
-    if not (rel in allowed_exact or rel.startswith(allowed_prefixes)):
+    if not is_in_scope(rel):
         continue
     if os.path.islink(rel):
         files_map[rel] = {"symlink": os.readlink(rel)}
@@ -118,7 +115,6 @@ with open("/tmp/manifest.json", "w", encoding="utf-8") as f:
     json.dump(manifest, f, indent=2, sort_keys=True)
 PYEOF
 
-# Tạo Release trên GitHub và đính kèm manifest.json
 gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
 git push --delete origin "$TAG" 2>/dev/null || true
 
@@ -128,4 +124,4 @@ gh release create "$TAG" /tmp/manifest.json \
   --notes "$NOTES"
 
 rm -f /tmp/manifest.json
-echo "✅ Đã phát hành Xenostium $TAG thành công! Tab About trên máy sẽ tự động nhận diện bản cập nhật này."
+echo "✅ Đã phát hành Xenostium $TAG thành công!"
