@@ -44,7 +44,7 @@ files_map = {}
 tracked = subprocess.check_output(["git", "ls-files"]).decode("utf-8").splitlines()
 
 for rel in sorted(tracked):
-    if not is_in_scope(rel):
+    if not is_in_scope(rel) or rel.startswith("install/tests/"):
         continue
     if os.path.islink(rel):
         files_map[rel] = {"symlink": os.readlink(rel)}
