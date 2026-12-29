@@ -295,14 +295,45 @@ PanelWindow {
             reverse: true
         }
 
-        Snake {
+        Item {
+            id: starfieldLayer
             anchors.fill: parent
             z: 1
-            opacity: window.introPhase * 0.6
-            running: window.introPhase > 0
-            unit: window.s(100) / 100
-            color: window.blue
-            shadowStrength: (0.299 * window.base.r + 0.587 * window.base.g + 0.114 * window.base.b) < 0.5 ? 0.56 : 0.36
+            opacity: window.introPhase
+
+            Repeater {
+                model: 110
+                Rectangle {
+                    required property int index
+                    readonly property real rx: ((index * 197 + 43) % 1000) / 1000.0
+                    readonly property real ry: ((index * 313 + 89) % 1000) / 1000.0
+                    readonly property real sz: window.s(1.6 + (index % 3) * 0.9)
+
+                    x: rx * starfieldLayer.width
+                    y: ry * starfieldLayer.height
+                    width: sz
+                    height: sz
+                    radius: sz / 2
+                    color: "#ffffff"
+                    opacity: 0.15
+
+                    SequentialAnimation on opacity {
+                        loops: Animation.Infinite
+                        running: window.introPhase > 0
+                        PauseAnimation { duration: (index * 137) % 2400 }
+                        NumberAnimation {
+                            to: 0.92
+                            duration: 900 + (index % 5) * 260
+                            easing.type: Easing.InOutSine
+                        }
+                        NumberAnimation {
+                            to: 0.12
+                            duration: 900 + (index % 5) * 260
+                            easing.type: Easing.InOutSine
+                        }
+                    }
+                }
+            }
         }
 
         Wave {
@@ -442,7 +473,7 @@ PanelWindow {
                     anchors.horizontalCenter: parent.horizontalCenter
                     anchors.top: serpText.bottom
                     anchors.topMargin: window.s(12)
-                    text: I18n.t("start.made_by", { "author": "ilyamiro" })
+                    text: I18n.t("start.made_by", { "author": "Im-hate-coding" })
                     font.family: ThemeBackend.fontFamily
                     font.pixelSize: window.s(15)
                     scale: 0.88
@@ -567,7 +598,7 @@ PanelWindow {
 
                     Text {
                         id: introAuthorText
-                        text: I18n.t("start.made_by", { "author": "ilyamiro" })
+                        text: I18n.t("start.made_by", { "author": "Im-hate-coding" })
                         font.family: ThemeBackend.fontFamily
                         font.pixelSize: window.s(14)
                         color: window.subtext0
